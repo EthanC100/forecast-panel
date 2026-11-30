@@ -264,45 +264,8 @@
    },
    "mine": null,
    "ai": {
-    "available": true,
-    "p_yes": 0.05,
-    "date": "2026-11-27",
-    "confidence": "high",
-    "verified": true,
-    "problems": [],
-    "base_rate_used": "The scenario page's base rate: 0 downgrades in 36 recorded S&P actions on EU sovereigns with a stable outlook going in (0%). With an assumed 156 scheduled reviews, 0% is only a lower bound. Agencies almost always move the outlook to negative before they cut, so I start near zero and leave a small tail for a direct cut.",
-    "factors": [
-     {
-      "text": "Going in, the outlook was stable. In the reference class S&P never cut from a stable outlook (0 of 36). The usual sequence is an outlook change first and a cut at a later review, so the realistic bad outcome today is 'affirmed, outlook to negative', which resolves NO.",
-      "effect": "lowers",
-      "source_ids": [
-       "sc:fr-sp-2026-11"
-      ]
-     },
-     {
-      "text": "Market stress has risen sharply. The OAT-Bund spread averaged 147.4 bp in October against 96.7 bp in September, and the France 10-year averaged 4.89% against 4.44%. Rising borrowing costs feed straight into the debt path that S&P scores. Caveat: this is a degraded monthly series and the badge says untested.",
-      "effect": "raises",
-      "source_ids": [
-       "s:fr.spread.oat_bund.ecb_m",
-       "s:fr.oat10y.ecb_m",
-       "badge:series"
-      ]
-     },
-     {
-      "text": "The budget is fragile. Market odds of a 2027 budget by 31 December are 43.5% on Polymarket and 39.0% on Kalshi, and both fell this week. The HCFP calls the 1.0% growth assumption optimistic and judges the 2027 deficit reduction too slow. This is the kind of political risk that points to a negative outlook rather than an immediate cut. Moody's affirmed with a negative outlook on 23 Oct, so S&P faces no peer pressure from a fresh cut.",
-      "effect": "raises",
-      "source_ids": [
-       "pm:1722538",
-       "ks:KXFRANCEBUDGET-27JAN01",
-       "fa:hcfp",
-       "pol:fr-budget-2027",
-       "sc:fr-sp-2026-11"
-      ]
-     }
-    ],
-    "what_would_change_view": "The S&P publication itself, due after the market close today, settles the question. Before then, only one thing would move me materially toward YES: a government collapse on a censure motion, or a formal shift to a special law before the decision. Neither appears in the facts.",
-    "most_likely_wrong": "The crowd at 5.5% and my 5% may share the same mistake: assuming S&P follows its usual outlook-first sequence. A spread that widened by about 50 bp in a month and a stalled budget could push S&P to cut directly, as agencies sometimes do when market access deteriorates fast. The prediction-market signal carries the tested_no_lead badge, so its agreement with me adds little comfort.",
-    "brief": "#brief/2026-11-27"
+    "available": false,
+    "note": "No AI judgement yet for this question."
    },
    "calculator": {
     "instrument": "OATBUND",
@@ -630,7 +593,7 @@
      ],
      "p_mine": null,
      "p_market": null,
-     "p_ai": 0.45
+     "p_ai": 0.4
     },
     {
      "id": "censure_fall",
@@ -668,7 +631,7 @@
      ],
      "p_mine": null,
      "p_market": null,
-     "p_ai": 0.15
+     "p_ai": 0.2
     },
     {
      "id": "ordinance",
@@ -747,45 +710,42 @@
    "ai": {
     "available": true,
     "p_yes": 0.4,
-    "date": "2026-11-27",
-    "confidence": "medium",
+    "date": "2026-11-30",
+    "confidence": "low",
     "verified": true,
     "problems": [],
-    "base_rate_used": "The scenario page's base rate is 19 of 21 budgets promulgated by 31 December (90.5%), for French budget laws from 2006 to 2026. That rate is dominated by years when the government had a majority. The page shows the subset since June 2022, when the government lost its majority, separately but gives no figure for it. In that period the last two cycles ended in a special law rather than a budget, the December 2025 one among them (the special_law analog). So I start well below 90.5%, from the minority-government record, which looks closer to a coin flip.",
+    "base_rate_used": "The scenario page's base rate: 19 of 21 French budgets (90.5%) were promulgated by 31 December over 2006-2026. That class is dominated by years with a governing majority, so I give it limited weight. I lean towards the post-2022 minority period, whose last two cycles (December 2024 and December 2025, per the branch analogs) both ended without a budget by year end. The market prices of 45% and 41% serve as a cross-check.",
     "factors": [
      {
-      "text": "Structure: a minority government since the 2024 dissolution has needed either Article 49.3 or a special law to finish each budget, and the recent cycles fell back on a special law. The 90.5% base rate comes from a regime that no longer exists.",
+      "text": "The government has had no majority since the 2024 dissolution. Under this minority set-up the last two budget cycles failed to produce a budget law by 31 December: in December 2024 the Barnier government fell, and in December 2025 a special law was used. This recent record fits the question far better than the long-run 90.5% figure, and it pulls the probability well down.",
       "effect": "lowers",
       "source_ids": [
-       "sc:fr-budget-2027",
-       "primer:FR"
+       "primer:FR",
+       "sc:fr-budget-2027"
       ]
      },
      {
-      "text": "The bills ask for about 54 billion euros of consolidation, including a freeze of basic pensions except the lowest and of civil-service pay. The HCFP calls the 1.0% growth assumption optimistic. Measures this unpopular, months before a presidential election, make a non-censure deal with the PS or LR harder to get. The October jump in the OAT-Bund spread to 147.4 bp from 96.7 bp shows markets already pricing political strain.",
+      "text": "The bills are politically hard to pass. They contain about 54 billion euros of consolidation, including a freeze of the civil-service pay index and of basic pensions. The fiscal watchdog (HCFP) calls the 1.0% growth assumption optimistic and says the savings depend on Parliament adopting every measure. Unpopular measures in an assembly with no majority make a clean vote unlikely and invite a censure motion if Article 49.3 is used.",
       "effect": "lowers",
       "source_ids": [
        "pol:fr-budget-2027",
        "fa:hcfp",
-       "pol:fr-pensions",
-       "s:fr.spread.oat_bund.ecb_m"
+       "pol:fr-pensions"
       ]
      },
      {
-      "text": "Routes to a YES still exist. Kalshi puts 58.0% on Article 49.3 being used on the budget in 2026, so the government seems ready to force the text through. The Article 47 ordinance route opens after the 10 Dec deadline. But it has never been used under the Fifth Republic and would invite a constitutional fight, so I give it little weight. Budget markets sit at 43.5% (Polymarket) and 39.0% (Kalshi) and are drifting down. Prediction-market series carry a tested_no_lead badge, so I use them only as a cross-check, not as a guide.",
+      "text": "Some routes to YES remain. Kalshi puts 58% on the government using Article 49.3 to force the budget through, which means traders expect an attempt to push it through rather than an early surrender. The 10 December Article 47 deadline also opens an ordinance route, although that has never been used. The spread over German bonds widening to 147.4bp from 96.7bp in monthly data raises the cost of failure for parties weighing a censure vote.",
       "effect": "raises",
       "source_ids": [
        "ks:KXFRANCE493-27JAN01",
        "ev:2026-12-10-fr-budget-plf-2027-article-47-70-day-deadline",
-       "pm:1722538",
-       "ks:KXFRANCEBUDGET-27JAN01",
-       "badge:series"
+       "s:fr.spread.oat_bund.ecb_m"
       ]
      }
     ],
-    "what_would_change_view": "I would move up if the PS or LR publicly commits not to vote censure on a 49.3 text, or if a joint committee (CMP) agreement lands in mid-December. I would also move up if the government signals clearly after 10 Dec that it will use Article 47, which would put the ordinance branch in play. I would move down if a special law is tabled, as in the 2024 and 2025 pattern, or if a censure motion starts gathering PS votes.",
-    "most_likely_wrong": "The shared mistake may be everyone, me included, anchoring on the last two years' special-law outcome. The government could get a 49.3 text through a censure vote with a quiet PS abstention, as happened in earlier minority years. In that case the 35% on adoption is too low and the markets near 40% are too pessimistic. A second risk is that the government breaks precedent and uses an Article 47 ordinance after 10 Dec.",
-    "brief": "#brief/2026-11-27"
+    "what_would_change_view": "I would move up if the PS or LR publicly commit not to back a censure motion, if the joint committee (CMP) agrees a text in mid-December, or if the government says it will use Article 47 after 10 December. I would move down if a special law is tabled, if a censure motion gathers PS votes, or if the government uses 49.3 with no non-censure agreement in place.",
+    "most_likely_wrong": "The crowd and I may be making the same mistake: anchoring on the last two failed cycles. Faced with a spread near 147.4bp and a rating review on 11 December, the parties may decide that a third year without a budget is too costly, accept a 49.3 text without censuring it, and leave adoption well above 40%. On the crowd itself: the two budget markets are thin, with volumes of 31112 and 5973, and the prediction-market badges are tested_no_lead, so I treat the 41-45% prices as a cross-check only. They imply that a 49.3 push (58%) has a sizeable chance of failing, a view I share.",
+    "brief": "#brief/2026-11-30"
    },
    "calculator": {
     "instrument": "OATBUND",
@@ -968,7 +928,7 @@
      ],
      "p_mine": null,
      "p_market": 0.4581,
-     "p_ai": 0.45
+     "p_ai": 0.4
     },
     {
      "id": "centre_right",
@@ -994,7 +954,7 @@
      ],
      "p_mine": null,
      "p_market": 0.3421,
-     "p_ai": 0.35
+     "p_ai": 0.4
     },
     {
      "id": "left",
@@ -1188,46 +1148,49 @@
    "mine": null,
    "ai": {
     "available": true,
-    "p_yes": 0.45,
-    "date": "2026-11-27",
+    "p_yes": 0.4,
+    "date": "2026-11-30",
     "confidence": "low",
     "verified": true,
     "problems": [],
-    "base_rate_used": "The scenario page's base rate (final-poll leader won 4 of 4 run-offs; RMS poll error 5.78 pp) applies to final polls taken just before the vote. We are about five months out, and the snapshot has no run-off polls to apply it to, so it gives no usable number. As a last resort I start from market prices: Le Pen 44.2% on Polymarket and 45.0% on Kalshi, plus Bardella 1.2%, which puts the RN at about 45%.",
+    "base_rate_used": "The page's base rate (final-poll leader won 4 of 4, RMS poll error 5.78 pp) needs final polls, and the snapshot has no run-off polls; the page itself warns the error is larger this far out. So I start from market prices: RN at about 45 (Le Pen 44.1 on Polymarket, 44.0 on Kalshi, Bardella 1.2). Prediction-market gauges are badged tested_no_lead, so the market is a last-resort anchor, not evidence.",
     "factors": [
      {
-      "text": "The fiscal and budget backdrop helps an anti-establishment candidate. Markets give only 43.5% (Polymarket) and 39.0% (Kalshi) to a budget being in place by year-end. The HCFP calls the growth assumption optimistic and expects debt to keep rising. The OAT-Bund spread widened to 147.4 bp in October from 96.7 bp in September. A visible failure to govern tends to feed the RN vote.",
+      "text": "Markets put the RN candidate close to even, with Le Pen at 44.1 and 44.0 and Bardella at 1.2. The centre-right field (Lisnard 26.2, Philippe 3.9, Lagarde 3.2) is split, which keeps RN the single most likely winner. This is why I stay near the market rather than far below it.",
       "effect": "raises",
       "source_ids": [
-       "pm:1722538",
-       "ks:KXFRANCEBUDGET-27JAN01",
+       "pm:679018",
+       "ks:KXFRENCHPRES-27-MLEP",
+       "pm:679019",
+       "pm:679022",
+       "pm:679021",
+       "pm:679060"
+      ]
+     },
+     {
+      "text": "Five months out, poll errors are wider than the 5.78 pp RMS for final polls. Prediction-market and poll-gap gauges carry no tested lead. A two-round system lets a split centre consolidate behind one candidate in the run-off, which first-round-driven pricing may understate. That is the shared-error risk I shade for.",
+      "effect": "lowers",
+      "source_ids": [
+       "sc:fr-pres-2027",
+       "badge:a",
+       "badge:series"
+      ]
+     },
+     {
+      "text": "Fiscal stress feeds an anti-incumbent mood. The OAT-Bund spread widened from 96.7 to 147.4 bp (monthly), the HCFP calls the 2027 growth assumption optimistic, and the budget may not be enacted in 2026 (45 and 41 on the markets). These limit how far below the market I go.",
+      "effect": "raises",
+      "source_ids": [
+       "s:fr.spread.oat_bund.ecb_m",
        "fa:hcfp",
        "pol:fr-budget-2027",
-       "s:fr.spread.oat_bund.ecb_m"
-      ]
-     },
-     {
-      "text": "The centre-right field is starting to concentrate. Lisnard is at 23.9% on Polymarket and 27.0% on Kalshi, both up 1.0 pp, and Philippe rose to 5.7%. If one centre-right candidate gathers the vote, the RN would likely face a stronger opponent in the second round.",
-      "effect": "lowers",
-      "source_ids": [
-       "pm:679022",
-       "ks:KXFRENCHPRES-27-DLIS",
-       "pm:679021"
-      ]
-     },
-     {
-      "text": "Almost all of the RN's market odds sit on one person: Le Pen at 44.2% against Bardella at 1.2%. That only makes sense if markets treat her ineligibility case as settled in her favour. If she is barred late, the RN probably does not keep all of her odds when it switches to Bardella.",
-      "effect": "lowers",
-      "source_ids": [
-       "pm:679018",
-       "pm:679019",
-       "sc:fr-pres-2027"
+       "pm:1722538",
+       "ks:KXFRANCEBUDGET-27JAN01"
       ]
      }
     ],
-    "what_would_change_view": "I would move toward a higher RN probability if published head-to-head second-round polls show the RN ahead of the leading centre-right candidate by more than the 5.78 pp final-poll error, or if the 2027 budget fails and the government falls in December. I would move lower if the centre-right settles on a single candidate (others withdrawing, or the parrainage counts in March 2027), or if a ruling on Le Pen's eligibility forces a late switch to Bardella.",
-    "most_likely_wrong": "I end up close to the market price, so I share whatever mistake the market is making. The evidence badges give little ground to second-guess it: the poll-versus-market gap is tested_no_lead and pollster herding is untested. Final polls have picked the winner, but this vote is five months away. A shock such as an eligibility ruling, a government falling, or a candidate withdrawing could move the outcome further than markets now allow, in either direction.",
-    "brief": "#brief/2026-11-27"
+    "what_would_change_view": "Credible run-off polls showing the RN candidate ahead of a single consolidated centre-right candidate would move me up toward the market. A clear ruling on Le Pen's eligibility would also matter: if she is barred and Bardella runs, the pricing has to be rebuilt. Withdrawals that leave one centre-right candidate with rising parrainages, or a single left candidate splitting the anti-RN vote differently, would move me down.",
+    "most_likely_wrong": "The anti-RN 'republican front' may have eroded more than I allow, so a fragmented centre fails to consolidate and the RN candidate wins at the market's odds or better.",
+    "brief": "#brief/2026-11-30"
    },
    "calculator": {
     "instrument": "OATBUND",
@@ -1449,7 +1412,7 @@
      ],
      "p_mine": null,
      "p_market": null,
-     "p_ai": 0.2
+     "p_ai": 0.25
     },
     {
      "id": "kept_exclusions",
@@ -1546,7 +1509,7 @@
      ],
      "p_mine": null,
      "p_market": null,
-     "p_ai": 0.35
+     "p_ai": 0.3
     }
    ],
    "markets": {
@@ -1558,47 +1521,46 @@
    "mine": null,
    "ai": {
     "available": true,
-    "p_yes": 0.65,
-    "date": "2026-11-23",
+    "p_yes": 0.7,
+    "date": "2026-11-30",
     "confidence": "low",
     "verified": true,
     "problems": [],
-    "base_rate_used": "The scenario page has no computed base rate; em-macro records no Brazilian fiscal-target revisions. I start instead from Brazil's own record as context: the government cut a target it had set itself in July 2015 and in April 2024. Both cuts came mid-year or through the next year's guidelines bill, not in the first quarter. I also note that the tolerance band and exclusions give a cheaper way out than a formal cut. Start: about 70% that the target and rule survive to 31 March.",
+    "base_rate_used": "No computed base rate: em-macro records no Brazilian fiscal-target revisions. My starting point is the two context cases on the scenario page. Brazil cut a self-set target in July 2015 and in April 2024, and both cuts came after March. Revisions tend to arrive with the April budget-guidelines bill or mid-year reports, not in the first quarter. From that timing alone I start around 70% that nothing formal is sent by 31 March.",
     "factors": [
      {
-      "text": "The arithmetic is under strain. IFI projects an effective surplus of only R$18.6 billion (0.1% of GDP), against the government's target-counted R$83.4 billion. In IFI's scenario the counted result is R$0.9 billion, below even the lower tolerance bound, so about R$35.7 billion would need freezing. Focus puts the 2027 primary balance median at -0.4% of GDP. A target the market already doubts is easier to rewrite once a new term starts on 5 January.",
-      "effect": "lowers",
+      "text": "Lula named a Bradesco banker as finance minister, and the pick lifted markets. A market-friendly minister arriving on 5 January is unlikely to open his term by sending a bill to cut the target. He is more likely to defend 0.5% on paper and buy time.",
+      "effect": "raises",
       "source_ids": [
-       "pol:br-ploa-2027",
-       "pol:br-fiscal-framework",
-       "disp:2",
-       "fa:ifi",
+       "h:00ee7192",
+       "h:08150ffd",
+       "h:73abc170",
        "ev:2027-01-05-br-presidential-inauguration-5-jan-not-1-jan"
       ]
      },
      {
-      "text": "The Senate approved the fiscal plan, and the government still claims formal compliance at 0.6% of GDP. That makes 'kept on paper, met through exclusions or one-offs' the path of least resistance before 31 March. That path resolves YES, and it is cheaper politically than sending a bill to a divided lower house.",
-      "effect": "raises",
+      "text": "The numbers do not add up without pain. The budget bill shows R$83.4 billion counted for the target (0.6% of GDP). IFI's scenario gives only R$0.9 billion, which would need a freeze of about R$35.7 billion of discretionary spending. The Focus median for 2027 is -0.4% of GDP, far below the target. That gap is what pushes governments toward exclusions or, eventually, a target change.",
+      "effect": "lowers",
       "source_ids": [
-       "h:fef4e221",
        "pol:br-fiscal-framework",
-       "h:03b5bf6c"
+       "pol:br-ploa-2027",
+       "fc:BR.primary.2027",
+       "disp:2",
+       "fa:ifi"
       ]
      },
      {
-      "text": "Markets are pricing fiscal slippage. Over the week USD/BRL PTAX rose 4.89%, the DI Jan-29 proxy rose 39 bp and the longest fixed-rate bond rose 27 bp. These come after the post-run-off repricing. Selling pressure like this can either force a credibility gesture or signal that insiders expect loosening. The DI data are degraded proxies.",
-      "effect": "lowers",
+      "text": "The resolution window is short and the question counts 'kept on paper through exclusions' as YES. Exclusions, such as the R$33.8 billion state-compensation payment that sits outside the spending cap, are the path of least resistance before the first bimonthly report around 22 March. So a formal bill by 31 March is the less likely way to loosen policy.",
+      "effect": "raises",
       "source_ids": [
-       "s:br.usdbrl.ptax",
-       "s:br.di.f29.proxy",
-       "s:br.td.pre_longest",
-       "em:6"
+       "pol:br-consumption-tax",
+       "ev:2026-12-17-br-2027-budget-ploa-vote-in-congress"
       ]
      }
     ],
-    "what_would_change_view": "I would move toward NO if a PLN or PLP to change the target or LC 200/2023 limits is sent, or if ministers publicly question the 0.5% target. A new finance minister in January who signals a rewrite would do the same, as would a December PLOA vote with new carve-outs plus talk of revising the target. I would move toward YES if the PLOA is voted around 17 December without new exclusions, a framework-keeping finance minister is named, and the Focus 2027 primary median moves toward the target.",
-    "most_likely_wrong": "A re-elected government at the start of a new term may decide to reset the target early, in January to March, to avoid a costly freeze. I may be wrong to assume that historical cuts came mid-year: a new-term finance team has both the motive and the political capital to act quickly. The crowd's risk is the reverse: the sharp BRL and DI selloff may be treating 'exclusions' and 'target cut' as the same thing. Leveraged funds were still at an extreme 99.4 percentile BRL long as of 17 November, but that positioning badge is tested_no_lead, and the Focus fiscal series is untested, so neither should carry much weight.",
-    "brief": "#brief/2026-11-23"
+    "what_would_change_view": "I would lower P(yes) if the 17 December budget vote or the new minister's first statements question the 0.5% target, if a bill to change the target or LC 200/2023 is floated before March, or if the Focus 2027 primary median keeps sliding below -0.4%. I would raise it if the budget passes without new exclusions and the minister commits early to a spending freeze.",
+    "most_likely_wrong": "A new term is the moment governments reset fiscal rules. The new team could send a bill to rewrite the framework in its first weeks, blaming the IFI gap on its predecessor's assumptions, rather than wait for April. The crowd's euphoria over the banker pick may then turn out to be the same mistake I am making. Leveraged funds are long BRL at the 99.4th percentile, though that badge is tested_no_lead. The 25 Nov DI rally, which took the Jan-29 proxy to 14.95%, came after a 255bp run-off shock driven by exactly this fear.",
+    "brief": "#brief/2026-11-30"
    },
    "calculator": {
     "instrument": "DI29",
@@ -1947,45 +1909,42 @@
    "ai": {
     "available": true,
     "p_yes": 0.35,
-    "date": "2026-11-23",
+    "date": "2026-11-30",
     "confidence": "low",
-    "verified": false,
-    "problems": [
-     "number 87 is not a snapshot value"
-    ],
-    "base_rate_used": "The scenario page's computed base rate (final-poll leader won 3 of 3 Mexican midterms; RMS poll error 4.12 pp) answers a different question: who comes first, not whether the coalition clears two-thirds. No computed rate exists for keeping a supermajority, so I start from the page's midterm context instead. In that small reference class (2009, 2015, 2021), the 2021 case is the only one where the governing coalition went in with two-thirds, and it kept its majority but lost the two-thirds. My starting point is therefore well below even odds, about one in three.",
+    "verified": true,
+    "problems": [],
+    "base_rate_used": "The page has no base rate for keeping two-thirds. Its computed base rate covers whether the final-poll leader won (3 of 3 Mexican midterms, RMS poll error 4.12 pp). That says Morena very likely finishes first, not whether the coalition clears 334 of 500 seats. The closest reference class is the page's own note: in the one midterm where the governing coalition held two-thirds (2021), it kept its majority but lost two-thirds. One case is too few to anchor on, so I start a little below even and move from there.",
     "factors": [
      {
-      "text": "Two-thirds is a high bar. The page's signposts say it needs roughly a 55% coalition vote share plus favourable over-representation rulings from the INE, which were already disputed in 2024. Midterms historically trim the governing side, and 2021 is the direct precedent: the majority was kept and two-thirds was lost.",
+      "text": "Midterm history points against keeping a supermajority. In 2021 the coalition kept its majority but lost two-thirds. Two-thirds also needs a high vote share plus favourable handling of the over-representation cap; the page's signpost puts the threshold at above 55% of the vote. Being the largest party is not enough.",
       "effect": "lowers",
       "source_ids": [
-       "sc:mx-midterms-2027"
+       "sc:mx-midterms-2027",
+       "primer:MX"
       ]
      },
      {
-      "text": "Morena's dominance is not in doubt. Polymarket gives 88.3% and Kalshi 86.0% that it wins the most seats, and PAN is a distant second, so the losing-majority branch is small. These markets do not price the two-thirds line, and prediction-market series carry a tested_no_lead badge, so they set a floor for the majority branch rather than informing the supermajority question.",
+      "text": "Markets show Morena in a strong position. Kalshi gives 73% to Morena alone winning at least 230 seats, and Polymarket gives 85.2% to Morena winning the most seats. That makes a simple majority with PVEM and PT the central case, and losing the majority unlikely. These markets do not price two-thirds directly, and prediction-market series are badged tested_no_lead, so I give them little weight on the threshold itself.",
       "effect": "raises",
       "source_ids": [
+       "ks:KXMORENASEATS-27JUN06-AL230",
        "pm:2271403",
        "ks:KXMEXICODEPUTIES-27-MORENA",
-       "pm:2325445",
        "badge:series"
       ]
      },
      {
-      "text": "The economic backdrop going into the campaign is soft. The 2027 package lowers consolidation ambition, with a 3.9% RFSP deficit against the 3.5% planned in April. Pemex is still a fiscal drag, and USMCA uncertainty and new USTR labour cases weigh on investment. This argues mildly against an expanded mandate, though Mexican voters have so far not punished Morena for weak growth.",
-      "effect": "lowers",
+      "text": "The crowd's shared blind spot: in 2024 the presidential margin was well flagged, but the congressional supermajority was not. The peso fell 3.5% on day 1 and 7.2% by day 5. Seat outcomes driven by coalition seat-sharing and a split opposition are poorly captured by headline polls, so consensus may again underprice two-thirds.",
+      "effect": "raises",
       "source_ids": [
-       "pol:mx-paquete-2027",
-       "pol:mx-pemex",
-       "h:33d8dab2",
-       "ks:KXUSMCAOUTCOMES-27-USW"
+       "em:6",
+       "primer:MX"
       ]
      }
     ],
-    "what_would_change_view": "Polls putting the coalition consistently above 55% of the vote, or an INE ruling on coalition over-representation that repeats the 2024 interpretation, would push me towards even odds. Coalition polls drifting toward 45%, or PAN-PRI-MC alliances in key districts, would push me lower. Candidate registration in January 2027 is the first hard signpost.",
-    "most_likely_wrong": "I may be underweighting how the over-representation rules and coalition seat-splitting turn a mid-50s vote share into two-thirds of seats, as they did in 2024. If opposition fragmentation persists, a midterm dip in votes may cost the coalition far fewer seats than the 2021 precedent implies. The crowd's shared error is to read the roughly 87% 'Morena wins most seats' prices as reassurance. Nothing liquid prices the two-thirds line, and in 2024 that line moved MXN −3.5% on day 1 and −7.2% by day 5, even though the presidential poll margin was never in doubt.",
-    "brief": "#brief/2026-11-23"
+    "what_would_change_view": "Upward: coalition vote-share polls above 55%; an INE ruling that leaves coalition seat-sharing as loose as in 2024; weak PAN-PRI-MC district alliances when candidates register in January. Downward: coalition polls in the 45%-55% band; a stricter INE reading of the over-representation cap; opposition alliances in key districts; or a growth or fiscal disappointment (México Evalúa says the 2027 package does not stabilise debt) that dents Morena's vote.",
+    "most_likely_wrong": "I may be anchoring too much on the single 2021 precedent. As in 2024, seat-sharing among Morena, PVEM and PT and a fragmented opposition could turn a comfortable vote lead into 334-plus seats even without a 55% vote share. That would make the supermajority the likelier outcome, which these markets do not price directly.",
+    "brief": "#brief/2026-11-30"
    },
    "calculator": {
     "instrument": "USDMXN",
@@ -2125,7 +2084,7 @@
      ],
      "p_mine": null,
      "p_market": null,
-     "p_ai": 0.55
+     "p_ai": 0.65
     },
     {
      "id": "bilateral",
@@ -2148,7 +2107,7 @@
      ],
      "p_mine": null,
      "p_market": null,
-     "p_ai": 0.2
+     "p_ai": 0.15
     },
     {
      "id": "withdrawal",
@@ -2173,7 +2132,7 @@
      ],
      "p_mine": null,
      "p_market": null,
-     "p_ai": 0.15
+     "p_ai": 0.1
     }
    ],
    "markets": {
@@ -2211,46 +2170,47 @@
    "ai": {
     "available": true,
     "p_yes": 0.1,
-    "date": "2026-11-23",
-    "confidence": "medium",
+    "date": "2026-11-30",
+    "confidence": "low",
     "verified": true,
     "problems": [],
-    "base_rate_used": "The scenario page has no computed base rate: this is the agreement's first review cycle, and em-macro has no trade-agreement events. I start instead from the closest market prices. These are only related, because they cover 2026 rather than the 1 Jul 2027 deadline: Kalshi gives a formal 16-year extension in 2026 4.0%, and Polymarket gives 'USMCA extended in 2026' 2.9%. I then allow a little extra room for the 2027 joint review itself.",
+    "base_rate_used": "The scenario page has no computed base rate: this is the agreement's first review cycle, and em-macro has no trade-agreement events. My starting point is instead the outcome of the nearest comparable case, the 2026 review. It ended without the 16-year extension, which is why annual reviews now follow under art. 34.7. Related markets put an extension in 2026 at only 5.2% (Polymarket) and 5% (Kalshi). I treat a second attempt as somewhat more likely than the first failed one, because the 2027 review has more time and its own consultation. I still start low, near 10-15%.",
     "factors": [
      {
-      "text": "The US is still using USMCA's labour mechanism against Mexico rather than winding disputes down. USTR asked Mexico to review alleged denial of workers' rights at Industrias FG on 13 Nov and at Polygroup on 19 Nov. Ambassador Greer is publicly defending tariffs as a long-term policy. This does not look like an administration ready to sign a clean 16-year renewal.",
+      "text": "US trade policy keeps escalating outside any calendar. USTR proposed actions in 14 Section 301 investigations and invited comment on changing its Section 301 action on Brazil. The administration is reported to be considering higher tariffs on India and China. An administration using tariffs as open-ended leverage has little reason to give up the annual-review lever by agreeing to a 16-year term.",
+      "effect": "lowers",
+      "source_ids": [
+       "h:6145ff93",
+       "h:8d711197",
+       "h:8fcc03d3",
+       "h:51aa543f",
+       "primer:US"
+      ]
+     },
+     {
+      "text": "US-Mexico frictions are active on several fronts. USTR is using the USMCA labour mechanism against a Mexican plant. Mexico filed a formal complaint over the DEA tip line, and the President called it interference. Extension needs all three parties to confirm in writing, so any open dispute is a reason for the US to withhold its signature.",
       "effect": "lowers",
       "source_ids": [
        "h:33d8dab2",
-       "h:78f1303b",
-       "h:964bcb53",
-       "h:c822ac98"
+       "h:eddbfaad",
+       "h:df78a3dc",
+       "h:635cb370"
       ]
      },
      {
-      "text": "Markets see a US withdrawal notice in 2026 (13.0%) as more likely than a formal 16-year extension (4.0%) or a trilateral revised deal (5.0%). Under the treaty, missing the 2026 extension means yearly reviews, so 'no extension, keep reviewing' is the default path.",
-      "effect": "lowers",
-      "source_ids": [
-       "ks:KXUSMCAOUTCOMES-27-USW",
-       "ks:KXUSMCAOUTCOMES-27-16Y",
-       "ks:KXUSMCAOUTCOMES-27-TRI",
-       "pm:2761052"
-      ]
-     },
-     {
-      "text": "The question window runs to 1 Jul 2027, not 31 Dec 2026. A USTR public consultation is expected around February 2027, and a deal could be traded for Mexican concessions at the 2027 review. That leaves more room than the 2026 markets price. Mexico's government is also politically stable, and the IMF has reaffirmed its credit line, so Mexico can negotiate.",
+      "text": "Some things point the other way. A USTR public consultation is expected around February 2027 (an estimated placeholder date). Mexico's midterms on 6 June 2027 give its government a reason to seek a visible trade win before the vote. The 2026-dated outcome markets also price a US withdrawal notice at only 3% and a formal amendment at 9%, so the crowd does not expect a rupture. That keeps the YES branch from being negligible.",
       "effect": "raises",
       "source_ids": [
        "ev:2027-02-01-mx-ustr-public-consultation-for-the-2027-usmca-revi",
-       "ev:2027-07-01-mx-usmca-annual-joint-review",
-       "h:37408d78",
-       "pm:1430556"
+       "ev:2027-06-06-mx-midterm-elections-chamber-of-deputies-governorsh",
+       "ks:KXUSMCAOUTCOMES-27-USW",
+       "ks:KXUSMCAOUTCOMES-27-AMEND"
       ]
      }
     ],
-    "what_would_change_view": "I would move up if USTR's 2027 consultation report recommends extension, if US tariffs on Mexican goods are cut, or if a trilateral revised text is announced. I would move down if the US proposes separate US-Mexico and US-Canada texts, if officials describe withdrawal as leverage, or if more labour-mechanism cases cluster ahead of the review.",
-    "most_likely_wrong": "The crowd and I may both be anchoring on the 2026 review's failure. A US administration that wants a headline 'win' could swap a quick 16-year extension for concessions on rules of origin or China content at the July 2027 review. The 2026 markets would miss that, and the evidence badges say prediction-market prices (pm., ks.) have shown no lead anyway.",
-    "brief": "#brief/2026-11-23"
+    "what_would_change_view": "I would move up if USTR's 2027 consultation report recommended extension, or if US tariffs on Mexican goods were cut below 10%. A public US-Mexico deal settling the labour and security disputes would also push me up. I would move toward the withdrawal or bilateral branches if US officials described withdrawal as leverage, or proposed separate US-Mexico and US-Canada texts.",
+    "most_likely_wrong": "Extension could be traded as a reward inside a broader US-Mexico package, timed for political effect before Mexico's June 2027 midterms. In that case all three written confirmations could arrive quickly at or just before the 1 July review. Also, the only market evidence covers 2026 outcomes, not 2027, and prediction-market signals are badged tested_no_lead, so the crowd gives me no calibrated anchor either way.",
+    "brief": "#brief/2026-11-30"
    },
    "calculator": {
     "instrument": "USDMXN",
