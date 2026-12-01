@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T04:10:34Z",
+ "generated_at": "2026-12-01T02:39:08Z",
  "asymmetry_rules": {
   "gap_pp": 15,
   "reward_risk": 2.0,
@@ -175,7 +175,7 @@
      ],
      "p_mine": null,
      "p_market": null,
-     "p_ai": 0.55
+     "p_ai": null
     },
     {
      "id": "affirm_negative",
@@ -199,7 +199,7 @@
      ],
      "p_mine": null,
      "p_market": null,
-     "p_ai": 0.4
+     "p_ai": null
     },
     {
      "id": "downgrade",
@@ -226,7 +226,7 @@
      ],
      "p_mine": null,
      "p_market": null,
-     "p_ai": 0.05
+     "p_ai": null
     }
    ],
    "markets": {
@@ -352,7 +352,7 @@
     "source": "https://www.senat.fr/dossier-legislatif/pjlf2027.html",
     "importance": 3
    },
-   "days_to_event": 12,
+   "days_to_event": 9,
    "base_rate": {
     "kind": "budget_cycles",
     "reference_class": "Every French budget cycle in em-macro's calendar (budget laws for 2006-2026): was the budget law promulgated by 31 December, and did it need Article 49.3 or a special law? The subset since June 2022, when the government lost its majority, is shown separately.",
@@ -782,7 +782,7 @@
     "yes_is_good": true,
     "market_yes": 0.45,
     "market_source": "prediction market",
-    "days": 12,
+    "days": 9,
     "rules": {
      "gap_pp": 15,
      "reward_risk": 2.0,
@@ -801,7 +801,7 @@
       "why": "needs the gap first"
      },
      "timing": {
-      "value": 12,
+      "value": 9,
       "ok": false
      }
     },
@@ -831,7 +831,7 @@
     "source": "https://www.interieur.gouv.fr/Elections",
     "importance": 3
    },
-   "days_to_event": 148,
+   "days_to_event": 145,
    "base_rate": {
     "kind": "election_polls",
     "reference_class": "Final pre-vote polls in presidential run-offs: France 2012-2022, and all run-offs in em-macro's 13 countries. These are final polls; six months out the error is larger.",
@@ -1227,7 +1227,7 @@
     "yes_is_good": false,
     "market_yes": 0.4581,
     "market_source": "prediction market",
-    "days": 148,
+    "days": 145,
     "rules": {
      "gap_pp": 15,
      "reward_risk": 2.0,
@@ -1246,7 +1246,7 @@
       "why": "needs the gap first"
      },
      "timing": {
-      "value": 148,
+      "value": 145,
       "ok": true
      }
     },
@@ -1279,7 +1279,7 @@
     "source": "https://www12.senado.leg.br/radio/1/noticia/2026/01/05/posse-presidencial-em-2027-sera-em-5-de-janeiro-e-governadores-tomam-posse-no-dia-6",
     "importance": 3
    },
-   "days_to_event": 38,
+   "days_to_event": 35,
    "base_rate": {
     "kind": "none",
     "reference_class": null,
@@ -1597,7 +1597,7 @@
     "yes_is_good": true,
     "market_yes": null,
     "market_source": null,
-    "days": 38,
+    "days": 35,
     "rules": {
      "gap_pp": 15,
      "reward_risk": 2.0,
@@ -1616,7 +1616,7 @@
       "why": "needs the gap first"
      },
      "timing": {
-      "value": 38,
+      "value": 35,
       "ok": true
      }
     },
@@ -1626,7 +1626,7 @@
     {
      "label": "Focus median for the 2027 primary balance (% of GDP)",
      "value": -0.4,
-     "as_of": "2026-11-19",
+     "as_of": "2026-11-27",
      "target": 0.5,
      "three_months_ago": -0.4,
      "series": "br.focus.primary",
@@ -1635,10 +1635,10 @@
     },
     {
      "label": "Focus median for 2027 net public debt (% of GDP)",
-     "value": 74.45,
-     "as_of": "2026-11-19",
+     "value": 74.6,
+     "as_of": "2026-11-27",
      "target": null,
-     "three_months_ago": 73.4,
+     "three_months_ago": 73.6,
      "series": "br.focus.net_debt",
      "source": "BCB Focus (Olinda)",
      "source_url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais"
@@ -1668,7 +1668,7 @@
     "source": "https://www.ine.mx/",
     "importance": 3
    },
-   "days_to_event": 190,
+   "days_to_event": 187,
    "base_rate": {
     "kind": "election_polls",
     "reference_class": "Mexico's midterm legislative elections in em-macro (2009, 2015, 2021): final-poll leader vs result. In 2021 the governing coalition kept its majority but lost two-thirds.",
@@ -1981,7 +1981,7 @@
     "yes_is_good": false,
     "market_yes": null,
     "market_source": null,
-    "days": 190,
+    "days": 187,
     "rules": {
      "gap_pp": 15,
      "reward_risk": 2.0,
@@ -2000,7 +2000,7 @@
       "why": "needs the gap first"
      },
      "timing": {
-      "value": 190,
+      "value": 187,
       "ok": false
      }
     },
@@ -2030,7 +2030,7 @@
     "source": "https://ustr.gov/sites/default/files/files/agreements/FTA/USMCA/Text/34-Final-Provisions.pdf",
     "importance": 3
    },
-   "days_to_event": 215,
+   "days_to_event": 212,
    "base_rate": {
     "kind": "none",
     "reference_class": null,
@@ -2247,7 +2247,7 @@
     "yes_is_good": true,
     "market_yes": null,
     "market_source": null,
-    "days": 215,
+    "days": 212,
     "rules": {
      "gap_pp": 15,
      "reward_risk": 2.0,
@@ -2266,7 +2266,7 @@
       "why": "needs the gap first"
      },
      "timing": {
-      "value": 215,
+      "value": 212,
       "ok": false
      }
     },
