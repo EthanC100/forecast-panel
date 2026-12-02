@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T15:35:46Z",
+ "generated_at": "2026-12-02T17:43:21Z",
  "tiles": [
   {
    "key": "usdbrl",
@@ -10,21 +10,21 @@
    "series_candidates": [
     "br.usdbrl.ptax"
    ],
-   "level": 5.5501,
-   "as_of": "2026-11-30",
-   "chg_1w": -7.046,
-   "chg_1m": 2.378,
-   "chg_1w_from": "2026-11-23",
+   "level": 5.5912,
+   "as_of": "2026-12-02",
+   "chg_1w": -4.952,
+   "chg_1m": 3.136,
+   "chg_1w_from": "2026-11-25",
    "chg_1m_from": "2026-10-30",
-   "z_1y": 1.72,
+   "z_1y": 1.9,
    "n_1y": 249,
    "unit": "BRL per USD",
    "meta": {
     "source": "BCB SGS",
     "source_id": "SGS 1",
     "source_url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados?formato=json",
-    "as_of": "2026-11-30",
-    "fetched_at": "2026-12-01T10:57:08Z",
+    "as_of": "2026-12-02",
+    "fetched_at": "2026-12-02T17:28:29Z",
     "frequency": "daily",
     "series": "br.usdbrl.ptax",
     "evidence": {
@@ -57,7 +57,7 @@
     "source_id": "SIE SF43718",
     "source_url": "https://www.banxico.org.mx/SieInternet/consultaSerieGrafica.do?s=SF43718,CF300,1",
     "as_of": "2026-12-01",
-    "fetched_at": "2026-12-02T15:35:20Z",
+    "fetched_at": "2026-12-02T17:29:41Z",
     "frequency": "daily",
     "series": "mx.usdmxn.fix",
     "evidence": {
@@ -95,7 +95,7 @@
     "source_id": "FRED DEXUSEU",
     "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=DEXUSEU",
     "as_of": "2026-11-23",
-    "fetched_at": "2026-12-01T11:00:52Z",
+    "fetched_at": "2026-12-02T17:30:33Z",
     "frequency": "daily",
     "series": "eu.eurusd",
     "evidence": {
@@ -116,12 +116,12 @@
     "br.di.f27.proxy"
    ],
    "level": 13.6,
-   "as_of": "2026-11-25",
+   "as_of": "2026-12-01",
    "chg_1w": -2.0,
-   "chg_1m": -7.0,
-   "chg_1w_from": "2026-11-18",
-   "chg_1m_from": "2026-10-26",
-   "z_1y": -0.38,
+   "chg_1m": 6.0,
+   "chg_1w_from": "2026-11-24",
+   "chg_1m_from": "2026-10-30",
+   "z_1y": -0.39,
    "n_1y": 247,
    "unit": "% p.a. (252)",
    "proxy": true,
@@ -129,8 +129,8 @@
     "source": "Tesouro Direto (Tesouro Transparente)",
     "source_id": "PrecoTaxaTesouroDireto.csv: Tesouro Prefixado 2027-01-01, mid of Taxa Compra/Venda Manha",
     "source_url": "https://www.tesourotransparente.gov.br/ckan/dataset/df56aa42-484a-4a59-8184-7676580c81e3/resource/796d2059-14e9-44e3-80c9-2d9e30b405c1/download/PrecoTaxaTesouroDireto.csv",
-    "as_of": "2026-11-25",
-    "fetched_at": "2026-11-27T04:19:01Z",
+    "as_of": "2026-12-01",
+    "fetched_at": "2026-12-02T17:29:07Z",
     "frequency": "daily",
     "series": "br.di.f27.proxy",
     "evidence": {
@@ -155,13 +155,13 @@
     "br.di.f29",
     "br.di.f29.proxy"
    ],
-   "level": 14.95,
-   "as_of": "2026-11-25",
-   "chg_1w": -5.0,
-   "chg_1m": -51.0,
-   "chg_1w_from": "2026-11-18",
-   "chg_1m_from": "2026-10-26",
-   "z_1y": 1.68,
+   "level": 13.66,
+   "as_of": "2026-12-01",
+   "chg_1w": -150.0,
+   "chg_1m": -129.0,
+   "chg_1w_from": "2026-11-24",
+   "chg_1m_from": "2026-10-30",
+   "z_1y": -0.19,
    "n_1y": 247,
    "unit": "% p.a. (252)",
    "proxy": true,
@@ -169,8 +169,8 @@
     "source": "Tesouro Direto (Tesouro Transparente)",
     "source_id": "PrecoTaxaTesouroDireto.csv: Tesouro Prefixado 2029-01-01, mid of Taxa Compra/Venda Manha",
     "source_url": "https://www.tesourotransparente.gov.br/ckan/dataset/df56aa42-484a-4a59-8184-7676580c81e3/resource/796d2059-14e9-44e3-80c9-2d9e30b405c1/download/PrecoTaxaTesouroDireto.csv",
-    "as_of": "2026-11-25",
-    "fetched_at": "2026-11-27T04:19:01Z",
+    "as_of": "2026-12-01",
+    "fetched_at": "2026-12-02T17:29:07Z",
     "frequency": "daily",
     "series": "br.di.f29.proxy",
     "evidence": {
@@ -195,13 +195,13 @@
     "br.di.f31",
     "br.di.f31.proxy"
    ],
-   "level": 15.24,
-   "as_of": "2026-11-25",
-   "chg_1w": -2.0,
-   "chg_1m": -57.0,
-   "chg_1w_from": "2026-11-18",
-   "chg_1m_from": "2026-10-26",
-   "z_1y": 1.84,
+   "level": 14.03,
+   "as_of": "2026-12-01",
+   "chg_1w": -139.0,
+   "chg_1m": -133.0,
+   "chg_1w_from": "2026-11-24",
+   "chg_1m_from": "2026-10-30",
+   "z_1y": 0.01,
    "n_1y": 247,
    "unit": "% p.a. (252)",
    "proxy": true,
@@ -209,8 +209,8 @@
     "source": "Tesouro Direto (Tesouro Transparente)",
     "source_id": "PrecoTaxaTesouroDireto.csv: Tesouro Prefixado 2031-01-01, mid of Taxa Compra/Venda Manha",
     "source_url": "https://www.tesourotransparente.gov.br/ckan/dataset/df56aa42-484a-4a59-8184-7676580c81e3/resource/796d2059-14e9-44e3-80c9-2d9e30b405c1/download/PrecoTaxaTesouroDireto.csv",
-    "as_of": "2026-11-25",
-    "fetched_at": "2026-11-27T04:19:01Z",
+    "as_of": "2026-12-01",
+    "fetched_at": "2026-12-02T17:29:07Z",
     "frequency": "daily",
     "series": "br.di.f31.proxy",
     "evidence": {
@@ -234,21 +234,21 @@
    "series_candidates": [
     "br.td.pre_longest"
    ],
-   "level": 15.28,
-   "as_of": "2026-11-25",
-   "chg_1w": 0.0,
-   "chg_1m": -20.0,
-   "chg_1w_from": "2026-11-18",
-   "chg_1m_from": "2026-10-26",
-   "z_1y": 1.92,
+   "level": 14.29,
+   "as_of": "2026-12-01",
+   "chg_1w": -110.0,
+   "chg_1m": -100.0,
+   "chg_1w_from": "2026-11-24",
+   "chg_1m_from": "2026-10-30",
+   "z_1y": 0.21,
    "n_1y": 247,
    "unit": "% p.a.",
    "meta": {
     "source": "Tesouro Direto (Tesouro Transparente)",
     "source_id": "PrecoTaxaTesouroDireto.csv: Tesouro Prefixado / Tesouro Prefixado com Juros Semestrais, longest maturity, mid of Taxa Compra/Venda Manha",
     "source_url": "https://www.tesourotransparente.gov.br/ckan/dataset/df56aa42-484a-4a59-8184-7676580c81e3/resource/796d2059-14e9-44e3-80c9-2d9e30b405c1/download/PrecoTaxaTesouroDireto.csv",
-    "as_of": "2026-11-25",
-    "fetched_at": "2026-11-27T04:19:01Z",
+    "as_of": "2026-12-01",
+    "fetched_at": "2026-12-02T17:29:07Z",
     "frequency": "daily",
     "series": "br.td.pre_longest",
     "evidence": {
@@ -282,7 +282,7 @@
     "source_id": "IRS.M.FR minus IRS.M.DE (L40.CI.0000.EUR.N.Z)",
     "source_url": "https://data-api.ecb.europa.eu/service/data/IRS/M.FR+DE+IT+ES.L.L40.CI.0000.EUR.N.Z",
     "as_of": "2026-10-01",
-    "fetched_at": "2026-12-01T11:00:07Z",
+    "fetched_at": "2026-12-02T17:30:05Z",
     "frequency": "monthly",
     "series": "fr.spread.oat_bund.ecb_m",
     "evidence": {
@@ -306,21 +306,21 @@
    "series_candidates": [
     "us.ust10y"
    ],
-   "level": 4.94,
-   "as_of": "2026-11-27",
-   "chg_1w": 2.0,
-   "chg_1m": -11.0,
-   "chg_1w_from": "2026-11-20",
-   "chg_1m_from": "2026-10-28",
-   "z_1y": 1.21,
+   "level": 4.93,
+   "as_of": "2026-11-30",
+   "chg_1w": 1.0,
+   "chg_1m": -1.0,
+   "chg_1w_from": "2026-11-23",
+   "chg_1m_from": "2026-10-30",
+   "z_1y": 1.17,
    "n_1y": 250,
    "unit": "%",
    "meta": {
     "source": "FRED API",
     "source_id": "FRED DGS10",
     "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=DGS10",
-    "as_of": "2026-11-27",
-    "fetched_at": "2026-12-01T11:00:22Z",
+    "as_of": "2026-11-30",
+    "fetched_at": "2026-12-02T17:30:21Z",
     "frequency": "daily",
     "series": "us.ust10y",
     "evidence": {
@@ -354,7 +354,7 @@
     "source_id": "SIE SF44071",
     "source_url": "https://www.banxico.org.mx/SieInternet/consultaSerieGrafica.do?s=SF44071,CF300,1",
     "as_of": "2026-11-19",
-    "fetched_at": "2026-12-02T15:35:22Z",
+    "fetched_at": "2026-12-02T17:29:43Z",
     "frequency": "per auction",
     "series": "mx.mbono10y.auction",
     "evidence": {
@@ -384,10 +384,10 @@
    "origin": "manual",
    "id": "2026-12-09-br-copom-decision-8-9-dec",
    "attention": {
-    "score": 1.649,
-    "share_30d": 0.00015719579469810024,
-    "share_12m": 9.532199968900659e-05,
-    "as_of": "2026-11-28",
+    "score": 1.325,
+    "share_30d": 0.0001265204265047205,
+    "share_12m": 9.548755425025599e-05,
+    "as_of": "2026-12-02",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "(Copom OR \"Selic rate\")"
    },
@@ -459,7 +459,7 @@
       "source_id": "IRS.M.FR minus IRS.M.DE (L40.CI.0000.EUR.N.Z)",
       "source_url": "https://data-api.ecb.europa.eu/service/data/IRS/M.FR+DE+IT+ES.L.L40.CI.0000.EUR.N.Z",
       "as_of": "2026-10-01",
-      "fetched_at": "2026-12-01T11:00:07Z",
+      "fetched_at": "2026-12-02T17:30:05Z",
       "frequency": "monthly",
       "series": "fr.spread.oat_bund.ecb_m",
       "evidence": {
@@ -485,7 +485,7 @@
       "source_id": "IRS.M.FR.L.L40.CI.0000.EUR.N.Z",
       "source_url": "https://data-api.ecb.europa.eu/service/data/IRS/M.FR+DE+IT+ES.L.L40.CI.0000.EUR.N.Z",
       "as_of": "2026-10-01",
-      "fetched_at": "2026-12-01T11:00:07Z",
+      "fetched_at": "2026-12-02T17:30:05Z",
       "frequency": "monthly",
       "series": "fr.oat10y.ecb_m",
       "evidence": {
@@ -510,8 +510,8 @@
       "source": "Deutsche Bundesbank",
       "source_id": "BBSIS.D.I.ZAR.ZI.EUR.S1311.B.A604.R10XX.R.A.A._Z._Z.A",
       "source_url": "https://api.statistiken.bundesbank.de/rest/download/BBSIS/D.I.ZAR.ZI.EUR.S1311.B.A604.R10XX.R.A.A._Z._Z.A",
-      "as_of": "2026-11-30",
-      "fetched_at": "2026-12-01T11:00:08Z",
+      "as_of": "2026-12-02",
+      "fetched_at": "2026-12-02T17:30:07Z",
       "frequency": "daily",
       "series": "de.bund10y",
       "evidence": {
@@ -532,7 +532,7 @@
       "source_id": "FRED DEXUSEU",
       "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=DEXUSEU",
       "as_of": "2026-11-23",
-      "fetched_at": "2026-12-01T11:00:52Z",
+      "fetched_at": "2026-12-02T17:30:33Z",
       "frequency": "daily",
       "series": "eu.eurusd",
       "evidence": {
@@ -582,14 +582,14 @@
     {
      "venue": "Polymarket",
      "question": "Will David Lisnard win the 2027 French presidential election?",
-     "prob": 0.2225,
-     "volume": 9801564.458001003,
+     "prob": 0.2705,
+     "volume": 9923420.592438001,
      "end_date": "2027-04-19",
      "url": "https://polymarket.com/event/next-french-presidential-election",
      "meta": {
       "source": "Polymarket Gamma API",
       "source_id": "market 679022",
-      "as_of": "2026-12-01T11:01:28Z",
+      "as_of": "2026-12-02T17:30:55Z",
       "evidence": {
        "badge": "tested_no_lead",
        "reason": "em-macro §7 (exploratory): election odds versus FX and 10y yields; no lead or lag conclusion was supported."
@@ -599,14 +599,14 @@
     {
      "venue": "Polymarket",
      "question": "Will Xavier Bertrand win the 2027 French presidential election?",
-     "prob": 0.0005,
-     "volume": 7328318.233839001,
+     "prob": 0.0015,
+     "volume": 7557926.488839002,
      "end_date": "2027-04-19",
      "url": "https://polymarket.com/event/next-french-presidential-election",
      "meta": {
       "source": "Polymarket Gamma API",
       "source_id": "market 679023",
-      "as_of": "2026-12-01T11:01:28Z",
+      "as_of": "2026-12-02T17:30:55Z",
       "evidence": {
        "badge": "tested_no_lead",
        "reason": "em-macro §7 (exploratory): election odds versus FX and 10y yields; no lead or lag conclusion was supported."
@@ -623,7 +623,7 @@
      "meta": {
       "source": "Polymarket Gamma API",
       "source_id": "market 679035",
-      "as_of": "2026-12-01T11:01:28Z",
+      "as_of": "2026-12-02T17:30:55Z",
       "evidence": {
        "badge": "tested_no_lead",
        "reason": "em-macro §7 (exploratory): election odds versus FX and 10y yields; no lead or lag conclusion was supported."
@@ -633,14 +633,14 @@
     {
      "venue": "Polymarket",
      "question": "Will Marine Le Pen win the 2027 French presidential election?",
-     "prob": 0.4545,
-     "volume": 6665969.477484999,
+     "prob": 0.4645,
+     "volume": 6833296.340201,
      "end_date": "2027-04-19",
      "url": "https://polymarket.com/event/next-french-presidential-election",
      "meta": {
       "source": "Polymarket Gamma API",
       "source_id": "market 679018",
-      "as_of": "2026-12-01T11:01:28Z",
+      "as_of": "2026-12-02T17:30:55Z",
       "evidence": {
        "badge": "tested_no_lead",
        "reason": "em-macro §7 (exploratory): election odds versus FX and 10y yields; no lead or lag conclusion was supported."
@@ -657,7 +657,7 @@
      "meta": {
       "source": "Polymarket Gamma API",
       "source_id": "market 679036",
-      "as_of": "2026-12-01T11:01:28Z",
+      "as_of": "2026-12-02T17:30:55Z",
       "evidence": {
        "badge": "tested_no_lead",
        "reason": "em-macro §7 (exploratory): election odds versus FX and 10y yields; no lead or lag conclusion was supported."
@@ -674,7 +674,7 @@
      "meta": {
       "source": "Polymarket Gamma API",
       "source_id": "market 679049",
-      "as_of": "2026-12-01T11:01:28Z",
+      "as_of": "2026-12-02T17:30:55Z",
       "evidence": {
        "badge": "tested_no_lead",
        "reason": "em-macro §7 (exploratory): election odds versus FX and 10y yields; no lead or lag conclusion was supported."
@@ -684,14 +684,31 @@
     {
      "venue": "Kalshi",
      "question": "Next French presidential election winner?: Marine Le Pen",
-     "prob": 0.44,
-     "volume": 731837.97,
+     "prob": 0.46,
+     "volume": 757958.26,
      "end_date": "2028-05-30",
      "url": "https://kalshi.com/markets/kxfrenchpres",
      "meta": {
       "source": "Kalshi trade API",
       "source_id": "KXFRENCHPRES-27-MLEP",
-      "as_of": "2026-12-01T11:01:45Z",
+      "as_of": "2026-12-02T17:31:18Z",
+      "evidence": {
+       "badge": "tested_no_lead",
+       "reason": "As Polymarket: election-odds lead tests in em-macro §7 found no supported lead."
+      }
+     }
+    },
+    {
+     "venue": "Kalshi",
+     "question": "Next French presidential election winner?: David Lisnard",
+     "prob": 0.27,
+     "volume": 571539.4,
+     "end_date": "2028-05-30",
+     "url": "https://kalshi.com/markets/kxfrenchpres",
+     "meta": {
+      "source": "Kalshi trade API",
+      "source_id": "KXFRENCHPRES-27-DLIS",
+      "as_of": "2026-12-02T17:31:18Z",
       "evidence": {
        "badge": "tested_no_lead",
        "reason": "As Polymarket: election-odds lead tests in em-macro §7 found no supported lead."
@@ -708,24 +725,7 @@
      "meta": {
       "source": "Kalshi trade API",
       "source_id": "KXFRENCHPRES-27-MPAN",
-      "as_of": "2026-12-01T11:01:45Z",
-      "evidence": {
-       "badge": "tested_no_lead",
-       "reason": "As Polymarket: election-odds lead tests in em-macro §7 found no supported lead."
-      }
-     }
-    },
-    {
-     "venue": "Kalshi",
-     "question": "Next French presidential election winner?: David Lisnard",
-     "prob": 0.24,
-     "volume": 512175.15,
-     "end_date": "2028-05-30",
-     "url": "https://kalshi.com/markets/kxfrenchpres",
-     "meta": {
-      "source": "Kalshi trade API",
-      "source_id": "KXFRENCHPRES-27-DLIS",
-      "as_of": "2026-12-01T11:01:45Z",
+      "as_of": "2026-12-02T17:31:18Z",
       "evidence": {
        "badge": "tested_no_lead",
        "reason": "As Polymarket: election-odds lead tests in em-macro §7 found no supported lead."
@@ -742,7 +742,7 @@
      "meta": {
       "source": "Kalshi trade API",
       "source_id": "KXFRENCHPRES-27-FBAY",
-      "as_of": "2026-12-01T11:01:45Z",
+      "as_of": "2026-12-02T17:31:18Z",
       "evidence": {
        "badge": "tested_no_lead",
        "reason": "As Polymarket: election-odds lead tests in em-macro §7 found no supported lead."
@@ -759,7 +759,7 @@
      "meta": {
       "source": "Kalshi trade API",
       "source_id": "KXFRENCHPRES-27-FRUF",
-      "as_of": "2026-12-01T11:01:45Z",
+      "as_of": "2026-12-02T17:31:18Z",
       "evidence": {
        "badge": "tested_no_lead",
        "reason": "As Polymarket: election-odds lead tests in em-macro §7 found no supported lead."
@@ -776,7 +776,7 @@
      "meta": {
       "source": "Kalshi trade API",
       "source_id": "KXFRENCHPRES-27-MBOM",
-      "as_of": "2026-12-01T11:01:45Z",
+      "as_of": "2026-12-02T17:31:18Z",
       "evidence": {
        "badge": "tested_no_lead",
        "reason": "As Polymarket: election-odds lead tests in em-macro §7 found no supported lead."
@@ -961,8 +961,8 @@
       "source": "BCB SGS",
       "source_id": "SGS 1",
       "source_url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados?formato=json",
-      "as_of": "2026-11-30",
-      "fetched_at": "2026-12-01T10:57:08Z",
+      "as_of": "2026-12-02",
+      "fetched_at": "2026-12-02T17:28:29Z",
       "frequency": "daily",
       "series": "br.usdbrl.ptax",
       "evidence": {
@@ -982,8 +982,8 @@
       "source": "Tesouro Direto (Tesouro Transparente)",
       "source_id": "PrecoTaxaTesouroDireto.csv: Tesouro Prefixado 2027-01-01, mid of Taxa Compra/Venda Manha",
       "source_url": "https://www.tesourotransparente.gov.br/ckan/dataset/df56aa42-484a-4a59-8184-7676580c81e3/resource/796d2059-14e9-44e3-80c9-2d9e30b405c1/download/PrecoTaxaTesouroDireto.csv",
-      "as_of": "2026-11-25",
-      "fetched_at": "2026-11-27T04:19:01Z",
+      "as_of": "2026-12-01",
+      "fetched_at": "2026-12-02T17:29:07Z",
       "frequency": "daily",
       "series": "br.di.f27.proxy",
       "evidence": {
@@ -1008,8 +1008,8 @@
       "source": "Tesouro Direto (Tesouro Transparente)",
       "source_id": "PrecoTaxaTesouroDireto.csv: Tesouro Prefixado 2029-01-01, mid of Taxa Compra/Venda Manha",
       "source_url": "https://www.tesourotransparente.gov.br/ckan/dataset/df56aa42-484a-4a59-8184-7676580c81e3/resource/796d2059-14e9-44e3-80c9-2d9e30b405c1/download/PrecoTaxaTesouroDireto.csv",
-      "as_of": "2026-11-25",
-      "fetched_at": "2026-11-27T04:19:01Z",
+      "as_of": "2026-12-01",
+      "fetched_at": "2026-12-02T17:29:07Z",
       "frequency": "daily",
       "series": "br.di.f29.proxy",
       "evidence": {
@@ -1034,8 +1034,8 @@
       "source": "Tesouro Direto (Tesouro Transparente)",
       "source_id": "PrecoTaxaTesouroDireto.csv: Tesouro Prefixado 2031-01-01, mid of Taxa Compra/Venda Manha",
       "source_url": "https://www.tesourotransparente.gov.br/ckan/dataset/df56aa42-484a-4a59-8184-7676580c81e3/resource/796d2059-14e9-44e3-80c9-2d9e30b405c1/download/PrecoTaxaTesouroDireto.csv",
-      "as_of": "2026-11-25",
-      "fetched_at": "2026-11-27T04:19:01Z",
+      "as_of": "2026-12-01",
+      "fetched_at": "2026-12-02T17:29:07Z",
       "frequency": "daily",
       "series": "br.di.f31.proxy",
       "evidence": {
@@ -1060,8 +1060,8 @@
       "source": "Tesouro Direto (Tesouro Transparente)",
       "source_id": "PrecoTaxaTesouroDireto.csv: Tesouro Prefixado / Tesouro Prefixado com Juros Semestrais, longest maturity, mid of Taxa Compra/Venda Manha",
       "source_url": "https://www.tesourotransparente.gov.br/ckan/dataset/df56aa42-484a-4a59-8184-7676580c81e3/resource/796d2059-14e9-44e3-80c9-2d9e30b405c1/download/PrecoTaxaTesouroDireto.csv",
-      "as_of": "2026-11-25",
-      "fetched_at": "2026-11-27T04:19:01Z",
+      "as_of": "2026-12-01",
+      "fetched_at": "2026-12-02T17:29:07Z",
       "frequency": "daily",
       "series": "br.td.pre_longest",
       "evidence": {
@@ -1081,8 +1081,8 @@
       "source": "Tesouro Direto (Tesouro Transparente)",
       "source_id": "PrecoTaxaTesouroDireto.csv: Tesouro IPCA+ / Tesouro IPCA+ com Juros Semestrais, longest maturity, mid of Taxa Compra/Venda Manha",
       "source_url": "https://www.tesourotransparente.gov.br/ckan/dataset/df56aa42-484a-4a59-8184-7676580c81e3/resource/796d2059-14e9-44e3-80c9-2d9e30b405c1/download/PrecoTaxaTesouroDireto.csv",
-      "as_of": "2026-11-25",
-      "fetched_at": "2026-11-27T04:19:01Z",
+      "as_of": "2026-12-01",
+      "fetched_at": "2026-12-02T17:29:07Z",
       "frequency": "daily",
       "series": "br.td.ipca_longest",
       "evidence": {
@@ -1102,8 +1102,8 @@
       "source": "BCB SGS",
       "source_id": "SGS 432",
       "source_url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados?formato=json",
-      "as_of": "2026-12-01",
-      "fetched_at": "2026-12-01T10:57:08Z",
+      "as_of": "2026-12-02",
+      "fetched_at": "2026-12-02T17:28:28Z",
       "frequency": "daily",
       "series": "br.selic.target",
       "evidence": {
@@ -1177,7 +1177,7 @@
       "source_id": "ExpectativasMercadoAnuais/IPCA/baseCalculo=0",
       "source_url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais",
       "as_of": "2026-11-27",
-      "fetched_at": "2026-12-01T10:57:10Z",
+      "fetched_at": "2026-12-02T17:28:32Z",
       "frequency": "daily (business days)",
       "series": "br.focus.ipca",
       "evidence": {
@@ -1215,7 +1215,7 @@
       "source_id": "ExpectativasMercadoAnuais/Selic/baseCalculo=0",
       "source_url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais",
       "as_of": "2026-11-27",
-      "fetched_at": "2026-12-01T10:57:11Z",
+      "fetched_at": "2026-12-02T17:28:32Z",
       "frequency": "daily (business days)",
       "series": "br.focus.selic",
       "evidence": {
@@ -1253,7 +1253,7 @@
       "source_id": "ExpectativasMercadoAnuais/Câmbio/baseCalculo=0",
       "source_url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais",
       "as_of": "2026-11-27",
-      "fetched_at": "2026-12-01T10:57:12Z",
+      "fetched_at": "2026-12-02T17:28:33Z",
       "frequency": "daily (business days)",
       "series": "br.focus.brl",
       "evidence": {
@@ -1291,7 +1291,7 @@
       "source_id": "ExpectativasMercadoAnuais/PIB Total/baseCalculo=0",
       "source_url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais",
       "as_of": "2026-11-27",
-      "fetched_at": "2026-12-01T10:57:12Z",
+      "fetched_at": "2026-12-02T17:28:34Z",
       "frequency": "daily (business days)",
       "series": "br.focus.gdp",
       "evidence": {
@@ -1329,7 +1329,7 @@
       "source_id": "ExpectativasMercadoAnuais/Resultado primário/baseCalculo=0",
       "source_url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais",
       "as_of": "2026-11-27",
-      "fetched_at": "2026-12-01T10:57:13Z",
+      "fetched_at": "2026-12-02T17:28:35Z",
       "frequency": "daily (business days)",
       "series": "br.focus.primary",
       "evidence": {
@@ -1367,7 +1367,7 @@
      "source_id": "CFTC contract 102741: TFF gpe5-46if + legacy 6dca-aqww",
      "source_url": "https://publicreporting.cftc.gov/resource/gpe5-46if.json",
      "as_of": "2026-11-24",
-     "fetched_at": "2026-12-01T11:01:24Z",
+     "fetched_at": "2026-12-02T17:30:42Z",
      "frequency": "weekly (Tuesday positions, released Friday)",
      "series": "br.cot.brl",
      "evidence": {
@@ -1402,14 +1402,14 @@
     {
      "venue": "Polymarket",
      "question": "Alexandre de Moraes out as Brazil Supreme Court Justice?",
-     "prob": 0.023,
-     "volume": 274265.364079,
+     "prob": 0.02,
+     "volume": 277942.59890200006,
      "end_date": "2027-01-01",
      "url": "https://polymarket.com/event/alexandre-de-moraes-out-as-brazil-supreme-court-justice",
      "meta": {
       "source": "Polymarket Gamma API",
       "source_id": "market 1544795",
-      "as_of": "2026-12-01T11:01:28Z",
+      "as_of": "2026-12-02T17:30:55Z",
       "evidence": {
        "badge": "tested_no_lead",
        "reason": "em-macro §7 (exploratory): election odds versus FX and 10y yields; no lead or lag conclusion was supported."
@@ -1419,14 +1419,14 @@
     {
      "venue": "Polymarket",
      "question": "Will Trump meet with Flávio Bolsonaro in 2026?",
-     "prob": 0.055,
-     "volume": 235161.900287,
+     "prob": 0.06,
+     "volume": 236609.174573,
      "end_date": "2027-01-01",
      "url": "https://polymarket.com/event/will-trump-meet-with-flavio-bolsonaro-in-2026",
      "meta": {
       "source": "Polymarket Gamma API",
       "source_id": "market 6317343",
-      "as_of": "2026-12-01T11:01:28Z",
+      "as_of": "2026-12-02T17:30:55Z",
       "evidence": {
        "badge": "tested_no_lead",
        "reason": "em-macro §7 (exploratory): election odds versus FX and 10y yields; no lead or lag conclusion was supported."
@@ -1436,14 +1436,14 @@
     {
      "venue": "Polymarket",
      "question": "Will Luiz Inácio Lula da Silva win Brazil, Gadi Eizenkot become Israeli PM, and Democrats win the US Senate?",
-     "prob": 0.8105,
-     "volume": 117564.53202,
+     "prob": 0.8715,
+     "volume": 121259.16917000001,
      "end_date": "2026-11-05",
      "url": "https://polymarket.com/event/fall-elections-three-way-brazil-israel-us-senate-combo",
      "meta": {
       "source": "Polymarket Gamma API",
       "source_id": "market 5336164",
-      "as_of": "2026-12-01T11:01:28Z",
+      "as_of": "2026-12-02T17:30:55Z",
       "evidence": {
        "badge": "tested_no_lead",
        "reason": "em-macro §7 (exploratory): election odds versus FX and 10y yields; no lead or lag conclusion was supported."
@@ -1453,14 +1453,14 @@
     {
      "venue": "Polymarket",
      "question": "Any Brazil STF Justice removed by impeachment before 2027?",
-     "prob": 0.0135,
+     "prob": 0.0145,
      "volume": 109529.40218199999,
      "end_date": "2027-01-01",
      "url": "https://polymarket.com/event/any-brazil-stf-justice-removed-by-impeachment-before-2027",
      "meta": {
       "source": "Polymarket Gamma API",
       "source_id": "market 1125087",
-      "as_of": "2026-12-01T11:01:28Z",
+      "as_of": "2026-12-02T17:30:55Z",
       "evidence": {
        "badge": "tested_no_lead",
        "reason": "em-macro §7 (exploratory): election odds versus FX and 10y yields; no lead or lag conclusion was supported."
@@ -1470,14 +1470,14 @@
     {
      "venue": "Polymarket",
      "question": "Brazil presidential election annulled by December 31?",
-     "prob": 0.0105,
-     "volume": 79120.82876499998,
+     "prob": 0.011,
+     "volume": 79140.99005600001,
      "end_date": "2027-01-01",
      "url": "https://polymarket.com/event/brazil-presidential-election-annulled-by-december-31-20261026114556736",
      "meta": {
       "source": "Polymarket Gamma API",
       "source_id": "market 6257149",
-      "as_of": "2026-12-01T11:01:28Z",
+      "as_of": "2026-12-02T17:30:55Z",
       "evidence": {
        "badge": "tested_no_lead",
        "reason": "em-macro §7 (exploratory): election odds versus FX and 10y yields; no lead or lag conclusion was supported."
@@ -1487,14 +1487,14 @@
     {
      "venue": "Polymarket",
      "question": "Will Luiz Inácio Lula da Silva win Brazil, Benjamin Netanyahu become Israeli PM, and Democrats win the US Senate?",
-     "prob": 0.0895,
-     "volume": 60108.68484700001,
+     "prob": 0.0835,
+     "volume": 60540.007229,
      "end_date": "2026-11-05",
      "url": "https://polymarket.com/event/fall-elections-three-way-brazil-israel-us-senate-combo",
      "meta": {
       "source": "Polymarket Gamma API",
       "source_id": "market 5336170",
-      "as_of": "2026-12-01T11:01:28Z",
+      "as_of": "2026-12-02T17:30:55Z",
       "evidence": {
        "badge": "tested_no_lead",
        "reason": "em-macro §7 (exploratory): election odds versus FX and 10y yields; no lead or lag conclusion was supported."
@@ -1511,7 +1511,7 @@
      "meta": {
       "source": "Kalshi trade API",
       "source_id": "KXBRRATECUT-27JAN01-T7",
-      "as_of": "2026-12-01T11:01:45Z",
+      "as_of": "2026-12-02T17:31:18Z",
       "evidence": {
        "badge": "tested_no_lead",
        "reason": "As Polymarket: election-odds lead tests in em-macro §7 found no supported lead."
@@ -1521,14 +1521,14 @@
     {
      "venue": "Kalshi",
      "question": "Number of Brazil rate cuts in 2026?: Exactly 5 cuts",
-     "prob": 0.94,
-     "volume": 67460.07,
+     "prob": 0.95,
+     "volume": 67460.09,
      "end_date": "2027-01-01",
      "url": "https://kalshi.com/markets/kxbrratecut",
      "meta": {
       "source": "Kalshi trade API",
       "source_id": "KXBRRATECUT-27JAN01-E5",
-      "as_of": "2026-12-01T11:01:45Z",
+      "as_of": "2026-12-02T17:31:18Z",
       "evidence": {
        "badge": "tested_no_lead",
        "reason": "As Polymarket: election-odds lead tests in em-macro §7 found no supported lead."
@@ -1538,14 +1538,14 @@
     {
      "venue": "Kalshi",
      "question": "Number of Brazil rate cuts in 2026?: Exactly 6 cuts",
-     "prob": 0.04,
-     "volume": 61260.06,
+     "prob": 0.03,
+     "volume": 61292.06,
      "end_date": "2027-01-01",
      "url": "https://kalshi.com/markets/kxbrratecut",
      "meta": {
       "source": "Kalshi trade API",
       "source_id": "KXBRRATECUT-27JAN01-E6",
-      "as_of": "2026-12-01T11:01:45Z",
+      "as_of": "2026-12-02T17:31:18Z",
       "evidence": {
        "badge": "tested_no_lead",
        "reason": "As Polymarket: election-odds lead tests in em-macro §7 found no supported lead."
@@ -1562,24 +1562,7 @@
      "meta": {
       "source": "Kalshi trade API",
       "source_id": "KXFLAVIOBRAZIL-26NOV02-DEC01",
-      "as_of": "2026-12-01T11:01:45Z",
-      "evidence": {
-       "badge": "tested_no_lead",
-       "reason": "As Polymarket: election-odds lead tests in em-macro §7 found no supported lead."
-      }
-     }
-    },
-    {
-     "venue": "Kalshi",
-     "question": "Brazil President, Israel PM & U.S. Senate combo: Lula, Netanyahu, Democrats",
-     "prob": 0.07,
-     "volume": 21549.39,
-     "end_date": "2027-10-27",
-     "url": "https://kalshi.com/markets/kxbrisraelsencombo",
-     "meta": {
-      "source": "Kalshi trade API",
-      "source_id": "KXBRISRAELSENCOMBO-27OCT-LULA-BNET-D",
-      "as_of": "2026-12-01T11:01:45Z",
+      "as_of": "2026-12-02T17:31:18Z",
       "evidence": {
        "badge": "tested_no_lead",
        "reason": "As Polymarket: election-odds lead tests in em-macro §7 found no supported lead."
@@ -1589,14 +1572,31 @@
     {
      "venue": "Kalshi",
      "question": "Brazil President, Israel PM & U.S. Senate combo: Lula, Eizenkot, Democrats",
-     "prob": 0.86,
-     "volume": 20770.58,
+     "prob": 0.85,
+     "volume": 21773.18,
      "end_date": "2027-10-27",
      "url": "https://kalshi.com/markets/kxbrisraelsencombo",
      "meta": {
       "source": "Kalshi trade API",
       "source_id": "KXBRISRAELSENCOMBO-27OCT-LULA-GEIZ-D",
-      "as_of": "2026-12-01T11:01:45Z",
+      "as_of": "2026-12-02T17:31:18Z",
+      "evidence": {
+       "badge": "tested_no_lead",
+       "reason": "As Polymarket: election-odds lead tests in em-macro §7 found no supported lead."
+      }
+     }
+    },
+    {
+     "venue": "Kalshi",
+     "question": "Brazil President, Israel PM & U.S. Senate combo: Lula, Netanyahu, Democrats",
+     "prob": 0.03,
+     "volume": 21552.39,
+     "end_date": "2027-10-27",
+     "url": "https://kalshi.com/markets/kxbrisraelsencombo",
+     "meta": {
+      "source": "Kalshi trade API",
+      "source_id": "KXBRISRAELSENCOMBO-27OCT-LULA-BNET-D",
+      "as_of": "2026-12-02T17:31:18Z",
       "evidence": {
        "badge": "tested_no_lead",
        "reason": "As Polymarket: election-odds lead tests in em-macro §7 found no supported lead."
@@ -1618,10 +1618,10 @@
      "origin": "rule:focus",
      "id": "2026-12-07-br-focus-survey-bcb",
      "attention": {
-      "score": 3.36,
-      "share_30d": 1.0740841897876076e-05,
-      "share_12m": 3.1965883086974554e-06,
-      "as_of": "2026-12-01",
+      "score": 3.196,
+      "share_30d": 1.0179804431414295e-05,
+      "share_12m": 3.1852099929891005e-06,
+      "as_of": "2026-12-02",
       "source": "GDELT DOC 2.0 (timelinevolraw)",
       "query": "\"Focus survey\" Brazil"
      },
@@ -1640,10 +1640,10 @@
      "origin": "manual",
      "id": "2026-12-09-br-copom-decision-8-9-dec",
      "attention": {
-      "score": 1.649,
-      "share_30d": 0.00015719579469810024,
-      "share_12m": 9.532199968900659e-05,
-      "as_of": "2026-11-28",
+      "score": 1.325,
+      "share_30d": 0.0001265204265047205,
+      "share_12m": 9.548755425025599e-05,
+      "as_of": "2026-12-02",
       "source": "GDELT DOC 2.0 (timelinevolraw)",
       "query": "(Copom OR \"Selic rate\")"
      },
@@ -1667,10 +1667,10 @@
      "origin": "rule:focus",
      "id": "2026-12-14-br-focus-survey-bcb",
      "attention": {
-      "score": 3.36,
-      "share_30d": 1.0740841897876076e-05,
-      "share_12m": 3.1965883086974554e-06,
-      "as_of": "2026-12-01",
+      "score": 3.196,
+      "share_30d": 1.0179804431414295e-05,
+      "share_12m": 3.1852099929891005e-06,
+      "as_of": "2026-12-02",
       "source": "GDELT DOC 2.0 (timelinevolraw)",
       "query": "\"Focus survey\" Brazil"
      },
@@ -1688,7 +1688,14 @@
      "note": "Consumption-tax reform: the federal CBS starts on 1 Jan 2027; the TCU sends its rate calculations to the Senate by 30 Oct.",
      "origin": "manual",
      "id": "2026-12-15-br-senate-deadline-to-set-the-cbs-reference-rate",
-     "attention": null,
+     "attention": {
+      "score": 2.759,
+      "share_30d": 1.454257775916328e-06,
+      "share_12m": 5.270491355305707e-07,
+      "as_of": "2026-12-02",
+      "source": "GDELT DOC 2.0 (timelinevolraw)",
+      "query": "Brazil CBS rate Senate"
+     },
      "under_attended": false
     },
     {
@@ -1719,10 +1726,10 @@
      "origin": "rule:focus",
      "id": "2026-12-21-br-focus-survey-bcb",
      "attention": {
-      "score": 3.36,
-      "share_30d": 1.0740841897876076e-05,
-      "share_12m": 3.1965883086974554e-06,
-      "as_of": "2026-12-01",
+      "score": 3.196,
+      "share_30d": 1.0179804431414295e-05,
+      "share_12m": 3.1852099929891005e-06,
+      "as_of": "2026-12-02",
       "source": "GDELT DOC 2.0 (timelinevolraw)",
       "query": "\"Focus survey\" Brazil"
      },
@@ -1741,10 +1748,10 @@
      "origin": "rule:focus",
      "id": "2026-12-28-br-focus-survey-bcb",
      "attention": {
-      "score": 3.36,
-      "share_30d": 1.0740841897876076e-05,
-      "share_12m": 3.1965883086974554e-06,
-      "as_of": "2026-12-01",
+      "score": 3.196,
+      "share_30d": 1.0179804431414295e-05,
+      "share_12m": 3.1852099929891005e-06,
+      "as_of": "2026-12-02",
       "source": "GDELT DOC 2.0 (timelinevolraw)",
       "query": "\"Focus survey\" Brazil"
      },
@@ -1763,10 +1770,10 @@
      "origin": "rule:focus",
      "id": "2027-01-04-br-focus-survey-bcb",
      "attention": {
-      "score": 3.36,
-      "share_30d": 1.0740841897876076e-05,
-      "share_12m": 3.1965883086974554e-06,
-      "as_of": "2026-12-01",
+      "score": 3.196,
+      "share_30d": 1.0179804431414295e-05,
+      "share_12m": 3.1852099929891005e-06,
+      "as_of": "2026-12-02",
       "source": "GDELT DOC 2.0 (timelinevolraw)",
       "query": "\"Focus survey\" Brazil"
      },
@@ -1800,10 +1807,10 @@
      "origin": "rule:focus",
      "id": "2027-01-11-br-focus-survey-bcb",
      "attention": {
-      "score": 3.36,
-      "share_30d": 1.0740841897876076e-05,
-      "share_12m": 3.1965883086974554e-06,
-      "as_of": "2026-12-01",
+      "score": 3.196,
+      "share_30d": 1.0179804431414295e-05,
+      "share_12m": 3.1852099929891005e-06,
+      "as_of": "2026-12-02",
       "source": "GDELT DOC 2.0 (timelinevolraw)",
       "query": "\"Focus survey\" Brazil"
      },
@@ -1822,10 +1829,10 @@
      "origin": "rule:focus",
      "id": "2027-01-18-br-focus-survey-bcb",
      "attention": {
-      "score": 3.36,
-      "share_30d": 1.0740841897876076e-05,
-      "share_12m": 3.1965883086974554e-06,
-      "as_of": "2026-12-01",
+      "score": 3.196,
+      "share_30d": 1.0179804431414295e-05,
+      "share_12m": 3.1852099929891005e-06,
+      "as_of": "2026-12-02",
       "source": "GDELT DOC 2.0 (timelinevolraw)",
       "query": "\"Focus survey\" Brazil"
      },
@@ -1844,10 +1851,10 @@
      "origin": "rule:focus",
      "id": "2027-01-25-br-focus-survey-bcb",
      "attention": {
-      "score": 3.36,
-      "share_30d": 1.0740841897876076e-05,
-      "share_12m": 3.1965883086974554e-06,
-      "as_of": "2026-12-01",
+      "score": 3.196,
+      "share_30d": 1.0179804431414295e-05,
+      "share_12m": 3.1852099929891005e-06,
+      "as_of": "2026-12-02",
       "source": "GDELT DOC 2.0 (timelinevolraw)",
       "query": "\"Focus survey\" Brazil"
      },
@@ -1870,7 +1877,7 @@
       "source_id": "SIE SF43718",
       "source_url": "https://www.banxico.org.mx/SieInternet/consultaSerieGrafica.do?s=SF43718,CF300,1",
       "as_of": "2026-12-01",
-      "fetched_at": "2026-12-02T15:35:20Z",
+      "fetched_at": "2026-12-02T17:29:41Z",
       "frequency": "daily",
       "series": "mx.usdmxn.fix",
       "evidence": {
@@ -1896,7 +1903,7 @@
       "source_id": "SIE SF61745",
       "source_url": "https://www.banxico.org.mx/SieInternet/consultaSerieGrafica.do?s=SF61745,CF300,1",
       "as_of": "2026-12-02",
-      "fetched_at": "2026-12-02T15:35:20Z",
+      "fetched_at": "2026-12-02T17:29:42Z",
       "frequency": "daily",
       "series": "mx.policy.target",
       "evidence": {
@@ -1922,7 +1929,7 @@
       "source_id": "SIE SF43783",
       "source_url": "https://www.banxico.org.mx/SieInternet/consultaSerieGrafica.do?s=SF43783,CF300,1",
       "as_of": "2026-12-02",
-      "fetched_at": "2026-12-02T15:35:21Z",
+      "fetched_at": "2026-12-02T17:29:42Z",
       "frequency": "daily",
       "series": "mx.tiie28",
       "evidence": {
@@ -1948,7 +1955,7 @@
       "source_id": "SIE SF44071",
       "source_url": "https://www.banxico.org.mx/SieInternet/consultaSerieGrafica.do?s=SF44071,CF300,1",
       "as_of": "2026-11-19",
-      "fetched_at": "2026-12-02T15:35:22Z",
+      "fetched_at": "2026-12-02T17:29:43Z",
       "frequency": "per auction",
       "series": "mx.mbono10y.auction",
       "evidence": {
@@ -2032,7 +2039,7 @@
       "source_id": "SIE SR14139, SR14144, SR14142, SR14143, SR14146, SR14151, SR14149, SR14150 (median, sd, min, max for years t and t+1)",
       "source_url": "https://www.banxico.org.mx/SieInternet/consultaSerieGrafica.do?s=SR14139,SR14144,SR14142,SR14143,SR14146,SR14151,SR14149,SR14150,CF300,1",
       "as_of": "2026-11-01",
-      "fetched_at": "2026-12-02T15:35:29Z",
+      "fetched_at": "2026-12-02T17:29:45Z",
       "frequency": "monthly",
       "series": "mx.survey.inflation",
       "evidence": {
@@ -2075,7 +2082,7 @@
       "source_id": "SIE SR14448, SR14453, SR14451, SR14452, SR14455, SR14460, SR14458, SR14459 (median, sd, min, max for years t and t+1)",
       "source_url": "https://www.banxico.org.mx/SieInternet/consultaSerieGrafica.do?s=SR14448,SR14453,SR14451,SR14452,SR14455,SR14460,SR14458,SR14459,CF300,1",
       "as_of": "2026-11-01",
-      "fetched_at": "2026-12-02T15:35:34Z",
+      "fetched_at": "2026-12-02T17:29:49Z",
       "frequency": "monthly",
       "series": "mx.survey.gdp",
       "evidence": {
@@ -2118,7 +2125,7 @@
       "source_id": "SIE SR14770, SR14775, SR14773, SR14774, SR14777, SR14782, SR14780, SR14781 (median, sd, min, max for years t and t+1)",
       "source_url": "https://www.banxico.org.mx/SieInternet/consultaSerieGrafica.do?s=SR14770,SR14775,SR14773,SR14774,SR14777,SR14782,SR14780,SR14781,CF300,1",
       "as_of": "2026-11-01",
-      "fetched_at": "2026-12-02T15:35:35Z",
+      "fetched_at": "2026-12-02T17:29:51Z",
       "frequency": "monthly",
       "series": "mx.survey.usdmxn",
       "evidence": {
@@ -2161,7 +2168,7 @@
       "source_id": "SIE SR14938, SR14943, SR14941, SR14942, SR14945, SR14950, SR14948, SR14949 (median, sd, min, max for years t and t+1)",
       "source_url": "https://www.banxico.org.mx/SieInternet/consultaSerieGrafica.do?s=SR14938,SR14943,SR14941,SR14942,SR14945,SR14950,SR14948,SR14949,CF300,1",
       "as_of": "2026-11-01",
-      "fetched_at": "2026-12-02T15:35:37Z",
+      "fetched_at": "2026-12-02T17:29:53Z",
       "frequency": "monthly",
       "series": "mx.survey.balance",
       "evidence": {
@@ -2204,7 +2211,7 @@
      "source_id": "CFTC contract 095741: TFF gpe5-46if + legacy 6dca-aqww",
      "source_url": "https://publicreporting.cftc.gov/resource/gpe5-46if.json",
      "as_of": "2026-11-24",
-     "fetched_at": "2026-12-01T11:01:26Z",
+     "fetched_at": "2026-12-02T17:30:50Z",
      "frequency": "weekly (Tuesday positions, released Friday)",
      "series": "mx.cot.mxn",
      "evidence": {
@@ -2239,14 +2246,14 @@
     {
      "venue": "Polymarket",
      "question": "Will Ricardo Ruiz Velasco be arrested in 2026?",
-     "prob": 0.055,
+     "prob": 0.056,
      "volume": 64760.40815499999,
      "end_date": "2027-01-01",
      "url": "https://polymarket.com/event/which-cartel-leaders-will-be-arrested-in-2026",
      "meta": {
       "source": "Polymarket Gamma API",
       "source_id": "market 1419324",
-      "as_of": "2026-12-01T11:01:28Z",
+      "as_of": "2026-12-02T17:30:55Z",
       "evidence": {
        "badge": "tested_no_lead",
        "reason": "em-macro §7 (exploratory): election odds versus FX and 10y yields; no lead or lag conclusion was supported."
@@ -2256,14 +2263,14 @@
     {
      "venue": "Polymarket",
      "question": "Will Juan Carlos Valencia Gonzalez be arrested in 2026?",
-     "prob": 0.075,
-     "volume": 60813.83302700001,
+     "prob": 0.0335,
+     "volume": 60850.613027,
      "end_date": "2027-01-01",
      "url": "https://polymarket.com/event/which-cartel-leaders-will-be-arrested-in-2026",
      "meta": {
       "source": "Polymarket Gamma API",
       "source_id": "market 1419327",
-      "as_of": "2026-12-01T11:01:28Z",
+      "as_of": "2026-12-02T17:30:55Z",
       "evidence": {
        "badge": "tested_no_lead",
        "reason": "em-macro §7 (exploratory): election odds versus FX and 10y yields; no lead or lag conclusion was supported."
@@ -2273,14 +2280,14 @@
     {
      "venue": "Polymarket",
      "question": "Will the National Regeneration Movement (Morena) win the most seats in the 2027 Mexico legislative election?",
-     "prob": 0.844,
+     "prob": 0.8625,
      "volume": 60675.394061000006,
      "end_date": "2027-06-07",
      "url": "https://polymarket.com/event/mexico-legislative-election-winner",
      "meta": {
       "source": "Polymarket Gamma API",
       "source_id": "market 2271403",
-      "as_of": "2026-12-01T11:01:28Z",
+      "as_of": "2026-12-02T17:30:55Z",
       "evidence": {
        "badge": "tested_no_lead",
        "reason": "em-macro §7 (exploratory): election odds versus FX and 10y yields; no lead or lag conclusion was supported."
@@ -2290,14 +2297,14 @@
     {
      "venue": "Polymarket",
      "question": "Will Mexico’s 2026 Annual Inflation be between 3.00% and 3.49%?",
-     "prob": 0.024,
-     "volume": 48235.282058,
+     "prob": 0.0155,
+     "volume": 48245.28205799999,
      "end_date": "2027-01-09",
      "url": "https://polymarket.com/event/mexico-annual-inflation-2026",
      "meta": {
       "source": "Polymarket Gamma API",
       "source_id": "market 1353323",
-      "as_of": "2026-12-01T11:01:28Z",
+      "as_of": "2026-12-02T17:30:55Z",
       "evidence": {
        "badge": "tested_no_lead",
        "reason": "em-macro §7 (exploratory): election odds versus FX and 10y yields; no lead or lag conclusion was supported."
@@ -2307,14 +2314,14 @@
     {
      "venue": "Polymarket",
      "question": "Claudia Sheinbaum out as President of Mexico by December 31?",
-     "prob": 0.018,
-     "volume": 42123.72576599999,
+     "prob": 0.0175,
+     "volume": 42202.105765999986,
      "end_date": "2027-01-01",
      "url": "https://polymarket.com/event/claudia-sheinbaum-out-as-president-of-mexico-by-june-30",
      "meta": {
       "source": "Polymarket Gamma API",
       "source_id": "market 1430556",
-      "as_of": "2026-12-01T11:01:28Z",
+      "as_of": "2026-12-02T17:30:55Z",
       "evidence": {
        "badge": "tested_no_lead",
        "reason": "em-macro §7 (exploratory): election odds versus FX and 10y yields; no lead or lag conclusion was supported."
@@ -2324,14 +2331,14 @@
     {
      "venue": "Polymarket",
      "question": "Will the National Action Party (PAN) win the second most seats in the 2027 Mexico legislative election?",
-     "prob": 0.725,
+     "prob": 0.68,
      "volume": 41638.870491999995,
      "end_date": "2027-06-07",
      "url": "https://polymarket.com/event/mexico-legislative-election-2nd-place",
      "meta": {
       "source": "Polymarket Gamma API",
       "source_id": "market 2325445",
-      "as_of": "2026-12-01T11:01:28Z",
+      "as_of": "2026-12-02T17:30:55Z",
       "evidence": {
        "badge": "tested_no_lead",
        "reason": "em-macro §7 (exploratory): election odds versus FX and 10y yields; no lead or lag conclusion was supported."
@@ -2348,7 +2355,7 @@
      "meta": {
       "source": "Kalshi trade API",
       "source_id": "KXUSMCAOUTCOMES-27-16Y",
-      "as_of": "2026-12-01T11:01:45Z",
+      "as_of": "2026-12-02T17:31:18Z",
       "evidence": {
        "badge": "tested_no_lead",
        "reason": "As Polymarket: election-odds lead tests in em-macro §7 found no supported lead."
@@ -2365,7 +2372,7 @@
      "meta": {
       "source": "Kalshi trade API",
       "source_id": "KXMORENASEATS-27JUN06-AL230",
-      "as_of": "2026-12-01T11:01:45Z",
+      "as_of": "2026-12-02T17:31:18Z",
       "evidence": {
        "badge": "tested_no_lead",
        "reason": "As Polymarket: election-odds lead tests in em-macro §7 found no supported lead."
@@ -2382,7 +2389,7 @@
      "meta": {
       "source": "Kalshi trade API",
       "source_id": "KXUSMCAOUTCOMES-27-USW",
-      "as_of": "2026-12-01T11:01:45Z",
+      "as_of": "2026-12-02T17:31:18Z",
       "evidence": {
        "badge": "tested_no_lead",
        "reason": "As Polymarket: election-odds lead tests in em-macro §7 found no supported lead."
@@ -2399,7 +2406,7 @@
      "meta": {
       "source": "Kalshi trade API",
       "source_id": "KXUSMCAOUTCOMES-27-AMEND",
-      "as_of": "2026-12-01T11:01:45Z",
+      "as_of": "2026-12-02T17:31:18Z",
       "evidence": {
        "badge": "tested_no_lead",
        "reason": "As Polymarket: election-odds lead tests in em-macro §7 found no supported lead."
@@ -2416,7 +2423,7 @@
      "meta": {
       "source": "Kalshi trade API",
       "source_id": "KXUSMCAOUTCOMES-27-CANW",
-      "as_of": "2026-12-01T11:01:45Z",
+      "as_of": "2026-12-02T17:31:18Z",
       "evidence": {
        "badge": "tested_no_lead",
        "reason": "As Polymarket: election-odds lead tests in em-macro §7 found no supported lead."
@@ -2433,7 +2440,7 @@
      "meta": {
       "source": "Kalshi trade API",
       "source_id": "KXMORENASEATS-27JUN06-AL200",
-      "as_of": "2026-12-01T11:01:45Z",
+      "as_of": "2026-12-02T17:31:18Z",
       "evidence": {
        "badge": "tested_no_lead",
        "reason": "As Polymarket: election-odds lead tests in em-macro §7 found no supported lead."
@@ -2714,7 +2721,7 @@
     "country": "FR",
     "error": "RuntimeError: https://www.aft.gouv.fr/en/frances-credit-ratings: 403 Client Error: Forbidden for url: https://www.aft.gouv.fr/en/frances-credit-ratings | https://www.aft.gouv.fr/fr/notations-souveraines: 403 Client Error: Forbidden for url: https://www.aft.gouv.fr/fr/notations-souveraines (the site shows the hand-maintained table in data/terminal/inputs/france_ratings.yaml)",
     "fallback_for": null,
-    "last_attempt": "2026-12-01T11:00:08Z",
+    "last_attempt": "2026-12-02T17:30:07Z",
     "last_success": "2026-11-07T01:58:12Z",
     "n_series": 1,
     "name": "AFT France credit ratings table",
@@ -2729,9 +2736,9 @@
    },
    "b3_di": {
     "country": "BR",
-    "error": "RuntimeError: B3 unreachable (TxRef1.asp: 404 Client Error: Not Found for url: https://www2.bmf.com.br/pages/portal/bmfbovespa/boletim1/TxRef1.asp?Data=24%2F11%2F2026&Data1=20261124&slcTaxa=PRE)",
+    "error": "RuntimeError: B3 unreachable (TxRef1.asp: 404 Client Error: Not Found for url: https://www2.bmf.com.br/pages/portal/bmfbovespa/boletim1/TxRef1.asp?Data=25%2F11%2F2026&Data1=20261125&slcTaxa=PRE)",
     "fallback_for": null,
-    "last_attempt": "2026-12-01T10:58:22Z",
+    "last_attempt": "2026-12-02T17:29:07Z",
     "name": "B3 DI x pré reference rates",
     "note": null,
     "release": "daily after B3 close",
@@ -2743,7 +2750,7 @@
     "country": "MX",
     "error": "HTTPError: 413 Client Error: Request Entity Too Large for url: https://www.banxico.org.mx/SieAPIRest/service/v1/series/SR14659,SR14664,SR14662,SR14663,SR14666,SR14671,SR14669,SR14670,SR14673,SR14678,SR14676,SR14677,SR14680,SR14685,SR14683,SR14684,SR14687,SR14692,SR14690,SR14691,SR14694,SR14699,SR14697,SR14698,SR14701,SR14706,SR14704,SR14705,SR14708,SR14713,SR14711,SR14712/datos",
     "fallback_for": null,
-    "last_attempt": "2026-12-02T15:34:53Z",
+    "last_attempt": "2026-12-02T17:29:15Z",
     "last_success": "2026-10-30T04:17:37Z",
     "n_series": 9,
     "name": "Banxico SIE API",
@@ -2768,8 +2775,8 @@
     "country": "MX",
     "error": null,
     "fallback_for": "banxico_api",
-    "last_attempt": "2026-12-02T15:35:19Z",
-    "last_success": "2026-12-02T15:35:19Z",
+    "last_attempt": "2026-12-02T17:29:41Z",
+    "last_success": "2026-12-02T17:29:41Z",
     "n_series": 9,
     "name": "Banxico SIE public chart data (fallback)",
     "note": null,
@@ -2793,8 +2800,8 @@
     "country": "BR",
     "error": null,
     "fallback_for": null,
-    "last_attempt": "2026-12-01T10:57:09Z",
-    "last_success": "2026-12-01T10:57:09Z",
+    "last_attempt": "2026-12-02T17:28:31Z",
+    "last_success": "2026-12-02T17:28:31Z",
     "n_series": 8,
     "name": "BCB Focus survey (Olinda)",
     "note": null,
@@ -2817,8 +2824,8 @@
     "country": "BR",
     "error": null,
     "fallback_for": null,
-    "last_attempt": "2026-12-01T10:57:07Z",
-    "last_success": "2026-12-01T10:57:07Z",
+    "last_attempt": "2026-12-02T17:28:27Z",
+    "last_success": "2026-12-02T17:28:27Z",
     "n_series": 4,
     "name": "BCB SGS (Selic, PTAX, IPCA)",
     "note": null,
@@ -2837,8 +2844,8 @@
     "country": "DE",
     "error": null,
     "fallback_for": null,
-    "last_attempt": "2026-12-01T11:00:07Z",
-    "last_success": "2026-12-01T11:00:07Z",
+    "last_attempt": "2026-12-02T17:30:05Z",
+    "last_success": "2026-12-02T17:30:05Z",
     "n_series": 1,
     "name": "Bundesbank daily Bund 10y",
     "note": null,
@@ -2854,9 +2861,9 @@
     "country": "GLOBAL",
     "error": "GDELT attention refresh stopped at its 9-minute budget; remaining queries keep their last values.",
     "fallback_for": null,
-    "last_attempt": "2026-12-01T11:13:28Z",
-    "last_success": "2026-12-01T11:13:28Z",
-    "n_series": 115,
+    "last_attempt": "2026-12-02T17:43:19Z",
+    "last_success": "2026-12-02T17:43:19Z",
+    "n_series": 114,
     "name": "Catalyst calendar (events.yaml, Fed, ECB, em-macro, GDELT)",
     "release": "daily",
     "secret": null,
@@ -2870,8 +2877,8 @@
     "country": "GLOBAL",
     "error": null,
     "fallback_for": null,
-    "last_attempt": "2026-12-01T11:01:12Z",
-    "last_success": "2026-12-01T11:01:12Z",
+    "last_attempt": "2026-12-02T17:30:39Z",
+    "last_success": "2026-12-02T17:30:39Z",
     "n_series": 3,
     "name": "CFTC Commitments of Traders (BRL, MXN, ZAR)",
     "note": null,
@@ -2889,8 +2896,8 @@
     "country": "FR",
     "error": null,
     "fallback_for": null,
-    "last_attempt": "2026-12-01T11:00:03Z",
-    "last_success": "2026-12-01T11:00:03Z",
+    "last_attempt": "2026-12-02T17:30:03Z",
+    "last_success": "2026-12-02T17:30:03Z",
     "n_series": 5,
     "name": "ECB monthly long-term rates (FR, DE, IT, ES)",
     "note": null,
@@ -2910,8 +2917,8 @@
     "country": "US",
     "error": null,
     "fallback_for": null,
-    "last_attempt": "2026-12-01T11:01:11Z",
-    "last_success": "2026-12-01T11:01:11Z",
+    "last_attempt": "2026-12-02T17:30:37Z",
+    "last_success": "2026-12-02T17:30:37Z",
     "n_series": 1,
     "name": "Federal Reserve FOMC meeting calendar",
     "note": null,
@@ -2927,8 +2934,8 @@
     "country": "FR",
     "error": null,
     "fallback_for": null,
-    "last_attempt": "2026-12-01T11:00:09Z",
-    "last_success": "2026-12-01T11:00:09Z",
+    "last_attempt": "2026-12-02T17:30:08Z",
+    "last_success": "2026-12-02T17:30:08Z",
     "n_series": 10,
     "name": "IMF, OECD and European Commission forecasts for France",
     "note": null,
@@ -2953,8 +2960,8 @@
     "country": "US",
     "error": null,
     "fallback_for": null,
-    "last_attempt": "2026-12-01T11:00:17Z",
-    "last_success": "2026-12-01T11:00:17Z",
+    "last_attempt": "2026-12-02T17:30:20Z",
+    "last_success": "2026-12-02T17:30:20Z",
     "n_series": 13,
     "name": "FRED API (US rates, real yield, dollar, EUR/USD, VIX, Brent, iron ore, soy, Fed/ECB rates)",
     "note": null,
@@ -2982,7 +2989,7 @@
     "country": "US",
     "error": null,
     "fallback_for": "fred_api",
-    "last_attempt": "2026-12-01T11:01:10Z",
+    "last_attempt": "2026-12-02T17:30:36Z",
     "last_success": "2026-10-29T15:57:52Z",
     "n_series": 4,
     "name": "FRED public graph CSV (fallback)",
@@ -3002,7 +3009,7 @@
     "country": "GLOBAL",
     "error": null,
     "fallback_for": "gold_stooq",
-    "last_attempt": "2026-12-01T11:01:10Z",
+    "last_attempt": "2026-12-02T17:30:36Z",
     "name": "LBMA gold and silver benchmark prices (fallback)",
     "note": "not needed: gold_stooq was covered by its own primary this run",
     "release": "daily, after the London price auctions",
@@ -3014,7 +3021,7 @@
     "country": "GLOBAL",
     "error": null,
     "fallback_for": "gold_yahoo",
-    "last_attempt": "2026-12-01T11:01:10Z",
+    "last_attempt": "2026-12-02T17:30:36Z",
     "name": "Stooq daily CSV (gold and silver spot, fallback)",
     "note": "not needed: gold_yahoo succeeded this run",
     "release": "daily",
@@ -3026,8 +3033,8 @@
     "country": "GLOBAL",
     "error": null,
     "fallback_for": null,
-    "last_attempt": "2026-12-01T11:01:10Z",
-    "last_success": "2026-12-01T11:01:10Z",
+    "last_attempt": "2026-12-02T17:30:36Z",
+    "last_success": "2026-12-02T17:30:36Z",
     "n_series": 2,
     "name": "Yahoo Finance chart data (gold and silver COMEX front-month futures, GC=F and SI=F)",
     "note": null,
@@ -3044,8 +3051,8 @@
     "country": "GLOBAL",
     "error": null,
     "fallback_for": null,
-    "last_attempt": "2026-12-01T11:01:11Z",
-    "last_success": "2026-12-01T11:01:11Z",
+    "last_attempt": "2026-12-02T17:30:37Z",
+    "last_success": "2026-12-02T17:30:37Z",
     "n_series": 1,
     "name": "Geopolitical Risk index (Caldara and Iacoviello, daily)",
     "note": null,
@@ -3096,8 +3103,8 @@
     "country": "GLOBAL",
     "error": null,
     "fallback_for": null,
-    "last_attempt": "2026-12-01T11:01:11Z",
-    "last_success": "2026-12-01T11:01:11Z",
+    "last_attempt": "2026-12-02T17:30:37Z",
+    "last_success": "2026-12-02T17:30:37Z",
     "n_series": 1,
     "name": "IMF IRFCL official gold holdings (central-bank buying)",
     "note": null,
@@ -3113,8 +3120,8 @@
     "country": "GLOBAL",
     "error": null,
     "fallback_for": null,
-    "last_attempt": "2026-12-01T11:01:45Z",
-    "last_success": "2026-12-01T11:01:45Z",
+    "last_attempt": "2026-12-02T17:31:18Z",
+    "last_success": "2026-12-02T17:31:18Z",
     "n_series": 40,
     "name": "Kalshi (titles matching FR/BR/MX)",
     "note": null,
@@ -3123,15 +3130,15 @@
     "secret_present": null,
     "series": [
      "ks.KXFRENCHPRES-27-MLEP",
-     "ks.KXFRENCHPRES-27-MPAN",
      "ks.KXFRENCHPRES-27-DLIS",
+     "ks.KXFRENCHPRES-27-MPAN",
      "ks.KXFRENCHPRES-27-FBAY",
      "ks.KXFRENCHPRES-27-FRUF",
      "ks.KXFRENCHPRES-27-MBOM",
      "ks.KXFRENCHPRES-27-GDAR",
+     "ks.KXFRENCHPRES-27-JBAR",
      "ks.KXFRENCHPRES-27-XBER",
      "ks.KXFRENCHPRES-27-BCAZ",
-     "ks.KXFRENCHPRES-27-JBAR",
      "ks.KXFRENCHPRES-27-EZEM",
      "ks.KXFRENCHPRES-27-VPEC",
      "ks.KXFRENCHPRES-27-JMEL",
@@ -3139,8 +3146,8 @@
      "ks.KXFRENCHPRES-27-MBAR",
      "ks.KXFRENCHPRES-27-SKNA",
      "ks.KXFRENCHPRES-27-SLEC",
-     "ks.KXFRENCHPRES-27-OFAU",
      "ks.KXFRENCHPRES-27-FHOL",
+     "ks.KXFRENCHPRES-27-OFAU",
      "ks.KXFRENCHPRES-27-GATT",
      "ks.KXFRENCHPRES-27-YBRA",
      "ks.KXFRENCHPRES-27-CLAG",
@@ -3160,8 +3167,8 @@
      "ks.KXFRANCEEMERGENCY-27-27JAN01",
      "ks.KXFLAVIOBRAZIL-26NOV02-DEC01",
      "ks.KXMACRONOWENSLONG-28",
-     "ks.KXBRISRAELSENCOMBO-27OCT-LULA-BNET-D",
-     "ks.KXBRISRAELSENCOMBO-27OCT-LULA-GEIZ-D"
+     "ks.KXBRISRAELSENCOMBO-27OCT-LULA-GEIZ-D",
+     "ks.KXBRISRAELSENCOMBO-27OCT-LULA-BNET-D"
     ],
     "state": "ok"
    },
@@ -3169,8 +3176,8 @@
     "country": "GLOBAL",
     "error": null,
     "fallback_for": null,
-    "last_attempt": "2026-12-01T11:01:28Z",
-    "last_success": "2026-12-01T11:01:28Z",
+    "last_attempt": "2026-12-02T17:30:55Z",
+    "last_success": "2026-12-02T17:30:55Z",
     "n_series": 45,
     "name": "Polymarket (tags france, brazil, mexico)",
     "note": null,
@@ -3191,8 +3198,8 @@
      "pm.679039",
      "pm.679048",
      "pm.679027",
+     "pm.679034",
      "pm.679032",
-     "pm.679038",
      "pm.1544795",
      "pm.6317343",
      "pm.5336164",
@@ -3202,9 +3209,9 @@
      "pm.1243901",
      "pm.1243900",
      "pm.4713379",
+     "pm.4713378",
      "pm.1243902",
      "pm.4713377",
-     "pm.4713378",
      "pm.6317326",
      "pm.4713380",
      "pm.1243899",
@@ -3228,10 +3235,10 @@
    },
    "tesouro": {
     "country": "BR",
-    "error": "ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
+    "error": null,
     "fallback_for": null,
-    "last_attempt": "2026-12-01T10:57:16Z",
-    "last_success": "2026-11-27T04:17:48Z",
+    "last_attempt": "2026-12-02T17:28:39Z",
+    "last_success": "2026-12-02T17:28:39Z",
     "n_series": 5,
     "name": "Tesouro Direto daily CSV",
     "note": null,
@@ -3245,13 +3252,13 @@
      "br.di.f29.proxy",
      "br.di.f31.proxy"
     ],
-    "state": "error"
+    "state": "ok"
    },
    "webstat": {
     "country": "FR",
     "error": "secret WEBSTAT_CLIENT_ID is not set",
     "fallback_for": null,
-    "last_attempt": "2026-12-01T11:00:03Z",
+    "last_attempt": "2026-12-02T17:30:03Z",
     "name": "Banque de France Webstat (OAT, Bund)",
     "note": "skipped; add the secret under Settings > Secrets and variables > Actions",
     "release": "daily, next morning",
@@ -3263,8 +3270,8 @@
     "country": "GLOBAL",
     "error": null,
     "fallback_for": null,
-    "last_attempt": "2026-12-01T11:01:10Z",
-    "last_success": "2026-12-01T11:01:10Z",
+    "last_attempt": "2026-12-02T17:30:36Z",
+    "last_success": "2026-12-02T17:30:36Z",
     "n_series": 2,
     "name": "World Bank Pink Sheet (gold and silver, monthly since 1960)",
     "note": null,
@@ -3278,7 +3285,7 @@
     "state": "ok"
    }
   },
-  "updated_at": "2026-12-02T15:35:44Z"
+  "updated_at": "2026-12-02T17:43:19Z"
  },
  "series_index": [
   "br.cot.brl",
@@ -3456,6 +3463,7 @@
   "pm.679027",
   "pm.679032",
   "pm.679033",
+  "pm.679034",
   "pm.679035",
   "pm.679036",
   "pm.679037",
@@ -3509,7 +3517,7 @@
    "primary": "b3_di",
    "primary_state": "error",
    "fallback_name": "Tesouro Direto daily CSV",
-   "fallback_state": "error"
+   "fallback_state": "ok"
   }
  ],
  "evidence_legend": {

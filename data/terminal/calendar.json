@@ -1,29 +1,7 @@
 {
- "generated_at": "2026-12-01T11:13:28Z",
- "horizon": "2027-12-02",
+ "generated_at": "2026-12-02T17:43:19Z",
+ "horizon": "2027-12-03",
  "events": [
-  {
-   "date": "2026-12-01",
-   "country": "MX",
-   "type": "survey",
-   "title": "Banxico survey of private-sector economists",
-   "importance": 1,
-   "status": "estimated",
-   "source": "https://www.banxico.org.mx/publicaciones-y-prensa/encuestas-sobre-las-expectativas-de-los-especialistas-en-economia-del-sector-privado/",
-   "query": "Banxico survey analysts",
-   "note": "Usually the first business day of the month at 12:00 CDMX; holidays not adjusted.",
-   "origin": "rule:banxico_survey",
-   "id": "2026-12-01-mx-banxico-survey-of-private-sector-economists",
-   "attention": {
-    "score": 1.901,
-    "share_30d": 1.0479719646540016e-05,
-    "share_12m": 5.5137457568266125e-06,
-    "as_of": "2026-11-28",
-    "source": "GDELT DOC 2.0 (timelinevolraw)",
-    "query": "Banxico survey analysts"
-   },
-   "under_attended": false
-  },
   {
    "date": "2026-12-07",
    "country": "BR",
@@ -37,10 +15,10 @@
    "origin": "rule:focus",
    "id": "2026-12-07-br-focus-survey-bcb",
    "attention": {
-    "score": 3.36,
-    "share_30d": 1.0740841897876076e-05,
-    "share_12m": 3.1965883086974554e-06,
-    "as_of": "2026-12-01",
+    "score": 3.196,
+    "share_30d": 1.0179804431414295e-05,
+    "share_12m": 3.1852099929891005e-06,
+    "as_of": "2026-12-02",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -59,10 +37,10 @@
    "origin": "manual",
    "id": "2026-12-09-br-copom-decision-8-9-dec",
    "attention": {
-    "score": 1.649,
-    "share_30d": 0.00015719579469810024,
-    "share_12m": 9.532199968900659e-05,
-    "as_of": "2026-11-28",
+    "score": 1.325,
+    "share_30d": 0.0001265204265047205,
+    "share_12m": 9.548755425025599e-05,
+    "as_of": "2026-12-02",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "(Copom OR \"Selic rate\")"
    },
@@ -145,10 +123,10 @@
    "origin": "rule:focus",
    "id": "2026-12-14-br-focus-survey-bcb",
    "attention": {
-    "score": 3.36,
-    "share_30d": 1.0740841897876076e-05,
-    "share_12m": 3.1965883086974554e-06,
-    "as_of": "2026-12-01",
+    "score": 3.196,
+    "share_30d": 1.0179804431414295e-05,
+    "share_12m": 3.1852099929891005e-06,
+    "as_of": "2026-12-02",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -166,7 +144,14 @@
    "note": "Consumption-tax reform: the federal CBS starts on 1 Jan 2027; the TCU sends its rate calculations to the Senate by 30 Oct.",
    "origin": "manual",
    "id": "2026-12-15-br-senate-deadline-to-set-the-cbs-reference-rate",
-   "attention": null,
+   "attention": {
+    "score": 2.759,
+    "share_30d": 1.454257775916328e-06,
+    "share_12m": 5.270491355305707e-07,
+    "as_of": "2026-12-02",
+    "source": "GDELT DOC 2.0 (timelinevolraw)",
+    "query": "Brazil CBS rate Senate"
+   },
    "under_attended": false
   },
   {
@@ -239,10 +224,10 @@
    "origin": "rule:focus",
    "id": "2026-12-21-br-focus-survey-bcb",
    "attention": {
-    "score": 3.36,
-    "share_30d": 1.0740841897876076e-05,
-    "share_12m": 3.1965883086974554e-06,
-    "as_of": "2026-12-01",
+    "score": 3.196,
+    "share_30d": 1.0179804431414295e-05,
+    "share_12m": 3.1852099929891005e-06,
+    "as_of": "2026-12-02",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -261,10 +246,10 @@
    "origin": "rule:focus",
    "id": "2026-12-28-br-focus-survey-bcb",
    "attention": {
-    "score": 3.36,
-    "share_30d": 1.0740841897876076e-05,
-    "share_12m": 3.1965883086974554e-06,
-    "as_of": "2026-12-01",
+    "score": 3.196,
+    "share_30d": 1.0179804431414295e-05,
+    "share_12m": 3.1852099929891005e-06,
+    "as_of": "2026-12-02",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -305,10 +290,10 @@
    "origin": "rule:focus",
    "id": "2027-01-04-br-focus-survey-bcb",
    "attention": {
-    "score": 3.36,
-    "share_30d": 1.0740841897876076e-05,
-    "share_12m": 3.1965883086974554e-06,
-    "as_of": "2026-12-01",
+    "score": 3.196,
+    "share_30d": 1.0179804431414295e-05,
+    "share_12m": 3.1852099929891005e-06,
+    "as_of": "2026-12-02",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -342,10 +327,10 @@
    "origin": "rule:focus",
    "id": "2027-01-11-br-focus-survey-bcb",
    "attention": {
-    "score": 3.36,
-    "share_30d": 1.0740841897876076e-05,
-    "share_12m": 3.1965883086974554e-06,
-    "as_of": "2026-12-01",
+    "score": 3.196,
+    "share_30d": 1.0179804431414295e-05,
+    "share_12m": 3.1852099929891005e-06,
+    "as_of": "2026-12-02",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -379,10 +364,10 @@
    "origin": "rule:focus",
    "id": "2027-01-18-br-focus-survey-bcb",
    "attention": {
-    "score": 3.36,
-    "share_30d": 1.0740841897876076e-05,
-    "share_12m": 3.1965883086974554e-06,
-    "as_of": "2026-12-01",
+    "score": 3.196,
+    "share_30d": 1.0179804431414295e-05,
+    "share_12m": 3.1852099929891005e-06,
+    "as_of": "2026-12-02",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -401,10 +386,10 @@
    "origin": "rule:focus",
    "id": "2027-01-25-br-focus-survey-bcb",
    "attention": {
-    "score": 3.36,
-    "share_30d": 1.0740841897876076e-05,
-    "share_12m": 3.1965883086974554e-06,
-    "as_of": "2026-12-01",
+    "score": 3.196,
+    "share_30d": 1.0179804431414295e-05,
+    "share_12m": 3.1852099929891005e-06,
+    "as_of": "2026-12-02",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -423,10 +408,10 @@
    "origin": "manual",
    "id": "2027-01-27-br-copom-decision-26-27-jan",
    "attention": {
-    "score": 1.649,
-    "share_30d": 0.00015719579469810024,
-    "share_12m": 9.532199968900659e-05,
-    "as_of": "2026-11-28",
+    "score": 1.325,
+    "share_30d": 0.0001265204265047205,
+    "share_12m": 9.548755425025599e-05,
+    "as_of": "2026-12-02",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "(Copom OR \"Selic rate\")"
    },
@@ -472,10 +457,10 @@
    "origin": "rule:focus",
    "id": "2027-02-01-br-focus-survey-bcb",
    "attention": {
-    "score": 3.36,
-    "share_30d": 1.0740841897876076e-05,
-    "share_12m": 3.1965883086974554e-06,
-    "as_of": "2026-12-01",
+    "score": 3.196,
+    "share_30d": 1.0179804431414295e-05,
+    "share_12m": 3.1852099929891005e-06,
+    "as_of": "2026-12-02",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -573,10 +558,10 @@
    "origin": "rule:focus",
    "id": "2027-02-08-br-focus-survey-bcb",
    "attention": {
-    "score": 3.36,
-    "share_30d": 1.0740841897876076e-05,
-    "share_12m": 3.1965883086974554e-06,
-    "as_of": "2026-12-01",
+    "score": 3.196,
+    "share_30d": 1.0179804431414295e-05,
+    "share_12m": 3.1852099929891005e-06,
+    "as_of": "2026-12-02",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -595,10 +580,10 @@
    "origin": "rule:focus",
    "id": "2027-02-15-br-focus-survey-bcb",
    "attention": {
-    "score": 3.36,
-    "share_30d": 1.0740841897876076e-05,
-    "share_12m": 3.1965883086974554e-06,
-    "as_of": "2026-12-01",
+    "score": 3.196,
+    "share_30d": 1.0179804431414295e-05,
+    "share_12m": 3.1852099929891005e-06,
+    "as_of": "2026-12-02",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -617,10 +602,10 @@
    "origin": "rule:focus",
    "id": "2027-02-22-br-focus-survey-bcb",
    "attention": {
-    "score": 3.36,
-    "share_30d": 1.0740841897876076e-05,
-    "share_12m": 3.1965883086974554e-06,
-    "as_of": "2026-12-01",
+    "score": 3.196,
+    "share_30d": 1.0179804431414295e-05,
+    "share_12m": 3.1852099929891005e-06,
+    "as_of": "2026-12-02",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -639,10 +624,10 @@
    "origin": "rule:focus",
    "id": "2027-03-01-br-focus-survey-bcb",
    "attention": {
-    "score": 3.36,
-    "share_30d": 1.0740841897876076e-05,
-    "share_12m": 3.1965883086974554e-06,
-    "as_of": "2026-12-01",
+    "score": 3.196,
+    "share_30d": 1.0179804431414295e-05,
+    "share_12m": 3.1852099929891005e-06,
+    "as_of": "2026-12-02",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -683,10 +668,10 @@
    "origin": "rule:focus",
    "id": "2027-03-08-br-focus-survey-bcb",
    "attention": {
-    "score": 3.36,
-    "share_30d": 1.0740841897876076e-05,
-    "share_12m": 3.1965883086974554e-06,
-    "as_of": "2026-12-01",
+    "score": 3.196,
+    "share_30d": 1.0179804431414295e-05,
+    "share_12m": 3.1852099929891005e-06,
+    "as_of": "2026-12-02",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -705,10 +690,10 @@
    "origin": "rule:focus",
    "id": "2027-03-15-br-focus-survey-bcb",
    "attention": {
-    "score": 3.36,
-    "share_30d": 1.0740841897876076e-05,
-    "share_12m": 3.1965883086974554e-06,
-    "as_of": "2026-12-01",
+    "score": 3.196,
+    "share_30d": 1.0179804431414295e-05,
+    "share_12m": 3.1852099929891005e-06,
+    "as_of": "2026-12-02",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -727,10 +712,10 @@
    "origin": "manual",
    "id": "2027-03-17-br-copom-decision-16-17-mar",
    "attention": {
-    "score": 1.649,
-    "share_30d": 0.00015719579469810024,
-    "share_12m": 9.532199968900659e-05,
-    "as_of": "2026-11-28",
+    "score": 1.325,
+    "share_30d": 0.0001265204265047205,
+    "share_12m": 9.548755425025599e-05,
+    "as_of": "2026-12-02",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "(Copom OR \"Selic rate\")"
    },
@@ -813,10 +798,10 @@
    "origin": "rule:focus",
    "id": "2027-03-22-br-focus-survey-bcb",
    "attention": {
-    "score": 3.36,
-    "share_30d": 1.0740841897876076e-05,
-    "share_12m": 3.1965883086974554e-06,
-    "as_of": "2026-12-01",
+    "score": 3.196,
+    "share_30d": 1.0179804431414295e-05,
+    "share_12m": 3.1852099929891005e-06,
+    "as_of": "2026-12-02",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -862,10 +847,10 @@
    "origin": "rule:focus",
    "id": "2027-03-29-br-focus-survey-bcb",
    "attention": {
-    "score": 3.36,
-    "share_30d": 1.0740841897876076e-05,
-    "share_12m": 3.1965883086974554e-06,
-    "as_of": "2026-12-01",
+    "score": 3.196,
+    "share_30d": 1.0179804431414295e-05,
+    "share_12m": 3.1852099929891005e-06,
+    "as_of": "2026-12-02",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -921,10 +906,10 @@
    "origin": "rule:focus",
    "id": "2027-04-05-br-focus-survey-bcb",
    "attention": {
-    "score": 3.36,
-    "share_30d": 1.0740841897876076e-05,
-    "share_12m": 3.1965883086974554e-06,
-    "as_of": "2026-12-01",
+    "score": 3.196,
+    "share_30d": 1.0179804431414295e-05,
+    "share_12m": 3.1852099929891005e-06,
+    "as_of": "2026-12-02",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -958,10 +943,10 @@
    "origin": "rule:focus",
    "id": "2027-04-12-br-focus-survey-bcb",
    "attention": {
-    "score": 3.36,
-    "share_30d": 1.0740841897876076e-05,
-    "share_12m": 3.1965883086974554e-06,
-    "as_of": "2026-12-01",
+    "score": 3.196,
+    "share_30d": 1.0179804431414295e-05,
+    "share_12m": 3.1852099929891005e-06,
+    "as_of": "2026-12-02",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -995,10 +980,10 @@
    "origin": "rule:focus",
    "id": "2027-04-19-br-focus-survey-bcb",
    "attention": {
-    "score": 3.36,
-    "share_30d": 1.0740841897876076e-05,
-    "share_12m": 3.1965883086974554e-06,
-    "as_of": "2026-12-01",
+    "score": 3.196,
+    "share_30d": 1.0179804431414295e-05,
+    "share_12m": 3.1852099929891005e-06,
+    "as_of": "2026-12-02",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -1032,10 +1017,10 @@
    "origin": "rule:focus",
    "id": "2027-04-26-br-focus-survey-bcb",
    "attention": {
-    "score": 3.36,
-    "share_30d": 1.0740841897876076e-05,
-    "share_12m": 3.1965883086974554e-06,
-    "as_of": "2026-12-01",
+    "score": 3.196,
+    "share_30d": 1.0179804431414295e-05,
+    "share_12m": 3.1852099929891005e-06,
+    "as_of": "2026-12-02",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -1054,10 +1039,10 @@
    "origin": "manual",
    "id": "2027-04-28-br-copom-decision-27-28-apr",
    "attention": {
-    "score": 1.649,
-    "share_30d": 0.00015719579469810024,
-    "share_12m": 9.532199968900659e-05,
-    "as_of": "2026-11-28",
+    "score": 1.325,
+    "share_30d": 0.0001265204265047205,
+    "share_12m": 9.548755425025599e-05,
+    "as_of": "2026-12-02",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "(Copom OR \"Selic rate\")"
    },
@@ -1118,10 +1103,10 @@
    "origin": "rule:focus",
    "id": "2027-05-03-br-focus-survey-bcb",
    "attention": {
-    "score": 3.36,
-    "share_30d": 1.0740841897876076e-05,
-    "share_12m": 3.1965883086974554e-06,
-    "as_of": "2026-12-01",
+    "score": 3.196,
+    "share_30d": 1.0179804431414295e-05,
+    "share_12m": 3.1852099929891005e-06,
+    "as_of": "2026-12-02",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -1189,10 +1174,10 @@
    "origin": "rule:focus",
    "id": "2027-05-10-br-focus-survey-bcb",
    "attention": {
-    "score": 3.36,
-    "share_30d": 1.0740841897876076e-05,
-    "share_12m": 3.1965883086974554e-06,
-    "as_of": "2026-12-01",
+    "score": 3.196,
+    "share_30d": 1.0179804431414295e-05,
+    "share_12m": 3.1852099929891005e-06,
+    "as_of": "2026-12-02",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -1211,10 +1196,10 @@
    "origin": "rule:focus",
    "id": "2027-05-17-br-focus-survey-bcb",
    "attention": {
-    "score": 3.36,
-    "share_30d": 1.0740841897876076e-05,
-    "share_12m": 3.1965883086974554e-06,
-    "as_of": "2026-12-01",
+    "score": 3.196,
+    "share_30d": 1.0179804431414295e-05,
+    "share_12m": 3.1852099929891005e-06,
+    "as_of": "2026-12-02",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -1255,10 +1240,10 @@
    "origin": "rule:focus",
    "id": "2027-05-24-br-focus-survey-bcb",
    "attention": {
-    "score": 3.36,
-    "share_30d": 1.0740841897876076e-05,
-    "share_12m": 3.1965883086974554e-06,
-    "as_of": "2026-12-01",
+    "score": 3.196,
+    "share_30d": 1.0179804431414295e-05,
+    "share_12m": 3.1852099929891005e-06,
+    "as_of": "2026-12-02",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -1277,10 +1262,10 @@
    "origin": "rule:focus",
    "id": "2027-05-31-br-focus-survey-bcb",
    "attention": {
-    "score": 3.36,
-    "share_30d": 1.0740841897876076e-05,
-    "share_12m": 3.1965883086974554e-06,
-    "as_of": "2026-12-01",
+    "score": 3.196,
+    "share_30d": 1.0179804431414295e-05,
+    "share_12m": 3.1852099929891005e-06,
+    "as_of": "2026-12-02",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -1336,10 +1321,10 @@
    "origin": "rule:focus",
    "id": "2027-06-07-br-focus-survey-bcb",
    "attention": {
-    "score": 3.36,
-    "share_30d": 1.0740841897876076e-05,
-    "share_12m": 3.1965883086974554e-06,
-    "as_of": "2026-12-01",
+    "score": 3.196,
+    "share_30d": 1.0179804431414295e-05,
+    "share_12m": 3.1852099929891005e-06,
+    "as_of": "2026-12-02",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -1395,10 +1380,10 @@
    "origin": "rule:focus",
    "id": "2027-06-14-br-focus-survey-bcb",
    "attention": {
-    "score": 3.36,
-    "share_30d": 1.0740841897876076e-05,
-    "share_12m": 3.1965883086974554e-06,
-    "as_of": "2026-12-01",
+    "score": 3.196,
+    "share_30d": 1.0179804431414295e-05,
+    "share_12m": 3.1852099929891005e-06,
+    "as_of": "2026-12-02",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -1417,10 +1402,10 @@
    "origin": "manual",
    "id": "2027-06-16-br-copom-decision-15-16-jun",
    "attention": {
-    "score": 1.649,
-    "share_30d": 0.00015719579469810024,
-    "share_12m": 9.532199968900659e-05,
-    "as_of": "2026-11-28",
+    "score": 1.325,
+    "share_30d": 0.0001265204265047205,
+    "share_12m": 9.548755425025599e-05,
+    "as_of": "2026-12-02",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "(Copom OR \"Selic rate\")"
    },
@@ -1444,10 +1429,10 @@
    "origin": "rule:focus",
    "id": "2027-06-21-br-focus-survey-bcb",
    "attention": {
-    "score": 3.36,
-    "share_30d": 1.0740841897876076e-05,
-    "share_12m": 3.1965883086974554e-06,
-    "as_of": "2026-12-01",
+    "score": 3.196,
+    "share_30d": 1.0179804431414295e-05,
+    "share_12m": 3.1852099929891005e-06,
+    "as_of": "2026-12-02",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -1493,10 +1478,10 @@
    "origin": "rule:focus",
    "id": "2027-06-28-br-focus-survey-bcb",
    "attention": {
-    "score": 3.36,
-    "share_30d": 1.0740841897876076e-05,
-    "share_12m": 3.1965883086974554e-06,
-    "as_of": "2026-12-01",
+    "score": 3.196,
+    "share_30d": 1.0179804431414295e-05,
+    "share_12m": 3.1852099929891005e-06,
+    "as_of": "2026-12-02",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -1552,10 +1537,10 @@
    "origin": "rule:focus",
    "id": "2027-07-05-br-focus-survey-bcb",
    "attention": {
-    "score": 3.36,
-    "share_30d": 1.0740841897876076e-05,
-    "share_12m": 3.1965883086974554e-06,
-    "as_of": "2026-12-01",
+    "score": 3.196,
+    "share_30d": 1.0179804431414295e-05,
+    "share_12m": 3.1852099929891005e-06,
+    "as_of": "2026-12-02",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -1574,10 +1559,10 @@
    "origin": "rule:focus",
    "id": "2027-07-12-br-focus-survey-bcb",
    "attention": {
-    "score": 3.36,
-    "share_30d": 1.0740841897876076e-05,
-    "share_12m": 3.1965883086974554e-06,
-    "as_of": "2026-12-01",
+    "score": 3.196,
+    "share_30d": 1.0179804431414295e-05,
+    "share_12m": 3.1852099929891005e-06,
+    "as_of": "2026-12-02",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -1596,10 +1581,10 @@
    "origin": "rule:focus",
    "id": "2027-07-19-br-focus-survey-bcb",
    "attention": {
-    "score": 3.36,
-    "share_30d": 1.0740841897876076e-05,
-    "share_12m": 3.1965883086974554e-06,
-    "as_of": "2026-12-01",
+    "score": 3.196,
+    "share_30d": 1.0179804431414295e-05,
+    "share_12m": 3.1852099929891005e-06,
+    "as_of": "2026-12-02",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -1655,10 +1640,10 @@
    "origin": "rule:focus",
    "id": "2027-07-26-br-focus-survey-bcb",
    "attention": {
-    "score": 3.36,
-    "share_30d": 1.0740841897876076e-05,
-    "share_12m": 3.1965883086974554e-06,
-    "as_of": "2026-12-01",
+    "score": 3.196,
+    "share_30d": 1.0179804431414295e-05,
+    "share_12m": 3.1852099929891005e-06,
+    "as_of": "2026-12-02",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -1699,10 +1684,10 @@
    "origin": "rule:focus",
    "id": "2027-08-02-br-focus-survey-bcb",
    "attention": {
-    "score": 3.36,
-    "share_30d": 1.0740841897876076e-05,
-    "share_12m": 3.1965883086974554e-06,
-    "as_of": "2026-12-01",
+    "score": 3.196,
+    "share_30d": 1.0179804431414295e-05,
+    "share_12m": 3.1852099929891005e-06,
+    "as_of": "2026-12-02",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -1743,10 +1728,10 @@
    "origin": "manual",
    "id": "2027-08-04-br-copom-decision-3-4-aug",
    "attention": {
-    "score": 1.649,
-    "share_30d": 0.00015719579469810024,
-    "share_12m": 9.532199968900659e-05,
-    "as_of": "2026-11-28",
+    "score": 1.325,
+    "share_30d": 0.0001265204265047205,
+    "share_12m": 9.548755425025599e-05,
+    "as_of": "2026-12-02",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "(Copom OR \"Selic rate\")"
    },
@@ -1797,10 +1782,10 @@
    "origin": "rule:focus",
    "id": "2027-08-09-br-focus-survey-bcb",
    "attention": {
-    "score": 3.36,
-    "share_30d": 1.0740841897876076e-05,
-    "share_12m": 3.1965883086974554e-06,
-    "as_of": "2026-12-01",
+    "score": 3.196,
+    "share_30d": 1.0179804431414295e-05,
+    "share_12m": 3.1852099929891005e-06,
+    "as_of": "2026-12-02",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -1819,10 +1804,10 @@
    "origin": "rule:focus",
    "id": "2027-08-16-br-focus-survey-bcb",
    "attention": {
-    "score": 3.36,
-    "share_30d": 1.0740841897876076e-05,
-    "share_12m": 3.1965883086974554e-06,
-    "as_of": "2026-12-01",
+    "score": 3.196,
+    "share_30d": 1.0179804431414295e-05,
+    "share_12m": 3.1852099929891005e-06,
+    "as_of": "2026-12-02",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -1841,10 +1826,10 @@
    "origin": "rule:focus",
    "id": "2027-08-23-br-focus-survey-bcb",
    "attention": {
-    "score": 3.36,
-    "share_30d": 1.0740841897876076e-05,
-    "share_12m": 3.1965883086974554e-06,
-    "as_of": "2026-12-01",
+    "score": 3.196,
+    "share_30d": 1.0179804431414295e-05,
+    "share_12m": 3.1852099929891005e-06,
+    "as_of": "2026-12-02",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -1863,10 +1848,10 @@
    "origin": "rule:focus",
    "id": "2027-08-30-br-focus-survey-bcb",
    "attention": {
-    "score": 3.36,
-    "share_30d": 1.0740841897876076e-05,
-    "share_12m": 3.1965883086974554e-06,
-    "as_of": "2026-12-01",
+    "score": 3.196,
+    "share_30d": 1.0179804431414295e-05,
+    "share_12m": 3.1852099929891005e-06,
+    "as_of": "2026-12-02",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -1907,10 +1892,10 @@
    "origin": "rule:focus",
    "id": "2027-09-06-br-focus-survey-bcb",
    "attention": {
-    "score": 3.36,
-    "share_30d": 1.0740841897876076e-05,
-    "share_12m": 3.1965883086974554e-06,
-    "as_of": "2026-12-01",
+    "score": 3.196,
+    "share_30d": 1.0179804431414295e-05,
+    "share_12m": 3.1852099929891005e-06,
+    "as_of": "2026-12-02",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -1944,10 +1929,10 @@
    "origin": "rule:focus",
    "id": "2027-09-13-br-focus-survey-bcb",
    "attention": {
-    "score": 3.36,
-    "share_30d": 1.0740841897876076e-05,
-    "share_12m": 3.1965883086974554e-06,
-    "as_of": "2026-12-01",
+    "score": 3.196,
+    "share_30d": 1.0179804431414295e-05,
+    "share_12m": 3.1852099929891005e-06,
+    "as_of": "2026-12-02",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -1988,10 +1973,10 @@
    "origin": "rule:focus",
    "id": "2027-09-20-br-focus-survey-bcb",
    "attention": {
-    "score": 3.36,
-    "share_30d": 1.0740841897876076e-05,
-    "share_12m": 3.1965883086974554e-06,
-    "as_of": "2026-12-01",
+    "score": 3.196,
+    "share_30d": 1.0179804431414295e-05,
+    "share_12m": 3.1852099929891005e-06,
+    "as_of": "2026-12-02",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -2010,10 +1995,10 @@
    "origin": "manual",
    "id": "2027-09-22-br-copom-decision-21-22-sep",
    "attention": {
-    "score": 1.649,
-    "share_30d": 0.00015719579469810024,
-    "share_12m": 9.532199968900659e-05,
-    "as_of": "2026-11-28",
+    "score": 1.325,
+    "share_30d": 0.0001265204265047205,
+    "share_12m": 9.548755425025599e-05,
+    "as_of": "2026-12-02",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "(Copom OR \"Selic rate\")"
    },
@@ -2086,10 +2071,10 @@
    "origin": "rule:focus",
    "id": "2027-09-27-br-focus-survey-bcb",
    "attention": {
-    "score": 3.36,
-    "share_30d": 1.0740841897876076e-05,
-    "share_12m": 3.1965883086974554e-06,
-    "as_of": "2026-12-01",
+    "score": 3.196,
+    "share_30d": 1.0179804431414295e-05,
+    "share_12m": 3.1852099929891005e-06,
+    "as_of": "2026-12-02",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -2130,10 +2115,10 @@
    "origin": "rule:focus",
    "id": "2027-10-04-br-focus-survey-bcb",
    "attention": {
-    "score": 3.36,
-    "share_30d": 1.0740841897876076e-05,
-    "share_12m": 3.1965883086974554e-06,
-    "as_of": "2026-12-01",
+    "score": 3.196,
+    "share_30d": 1.0179804431414295e-05,
+    "share_12m": 3.1852099929891005e-06,
+    "as_of": "2026-12-02",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -2152,10 +2137,10 @@
    "origin": "rule:focus",
    "id": "2027-10-11-br-focus-survey-bcb",
    "attention": {
-    "score": 3.36,
-    "share_30d": 1.0740841897876076e-05,
-    "share_12m": 3.1965883086974554e-06,
-    "as_of": "2026-12-01",
+    "score": 3.196,
+    "share_30d": 1.0179804431414295e-05,
+    "share_12m": 3.1852099929891005e-06,
+    "as_of": "2026-12-02",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -2174,10 +2159,10 @@
    "origin": "rule:focus",
    "id": "2027-10-18-br-focus-survey-bcb",
    "attention": {
-    "score": 3.36,
-    "share_30d": 1.0740841897876076e-05,
-    "share_12m": 3.1965883086974554e-06,
-    "as_of": "2026-12-01",
+    "score": 3.196,
+    "share_30d": 1.0179804431414295e-05,
+    "share_12m": 3.1852099929891005e-06,
+    "as_of": "2026-12-02",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -2196,10 +2181,10 @@
    "origin": "rule:focus",
    "id": "2027-10-25-br-focus-survey-bcb",
    "attention": {
-    "score": 3.36,
-    "share_30d": 1.0740841897876076e-05,
-    "share_12m": 3.1965883086974554e-06,
-    "as_of": "2026-12-01",
+    "score": 3.196,
+    "share_30d": 1.0179804431414295e-05,
+    "share_12m": 3.1852099929891005e-06,
+    "as_of": "2026-12-02",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -2218,10 +2203,10 @@
    "origin": "manual",
    "id": "2027-10-27-br-copom-decision-26-27-oct",
    "attention": {
-    "score": 1.649,
-    "share_30d": 0.00015719579469810024,
-    "share_12m": 9.532199968900659e-05,
-    "as_of": "2026-11-28",
+    "score": 1.325,
+    "share_30d": 0.0001265204265047205,
+    "share_12m": 9.548755425025599e-05,
+    "as_of": "2026-12-02",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "(Copom OR \"Selic rate\")"
    },
@@ -2282,10 +2267,10 @@
    "origin": "rule:focus",
    "id": "2027-11-01-br-focus-survey-bcb",
    "attention": {
-    "score": 3.36,
-    "share_30d": 1.0740841897876076e-05,
-    "share_12m": 3.1965883086974554e-06,
-    "as_of": "2026-12-01",
+    "score": 3.196,
+    "share_30d": 1.0179804431414295e-05,
+    "share_12m": 3.1852099929891005e-06,
+    "as_of": "2026-12-02",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -2326,10 +2311,10 @@
    "origin": "rule:focus",
    "id": "2027-11-08-br-focus-survey-bcb",
    "attention": {
-    "score": 3.36,
-    "share_30d": 1.0740841897876076e-05,
-    "share_12m": 3.1965883086974554e-06,
-    "as_of": "2026-12-01",
+    "score": 3.196,
+    "share_30d": 1.0179804431414295e-05,
+    "share_12m": 3.1852099929891005e-06,
+    "as_of": "2026-12-02",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -2348,10 +2333,10 @@
    "origin": "rule:focus",
    "id": "2027-11-15-br-focus-survey-bcb",
    "attention": {
-    "score": 3.36,
-    "share_30d": 1.0740841897876076e-05,
-    "share_12m": 3.1965883086974554e-06,
-    "as_of": "2026-12-01",
+    "score": 3.196,
+    "share_30d": 1.0179804431414295e-05,
+    "share_12m": 3.1852099929891005e-06,
+    "as_of": "2026-12-02",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -2414,10 +2399,10 @@
    "origin": "rule:focus",
    "id": "2027-11-22-br-focus-survey-bcb",
    "attention": {
-    "score": 3.36,
-    "share_30d": 1.0740841897876076e-05,
-    "share_12m": 3.1965883086974554e-06,
-    "as_of": "2026-12-01",
+    "score": 3.196,
+    "share_30d": 1.0179804431414295e-05,
+    "share_12m": 3.1852099929891005e-06,
+    "as_of": "2026-12-02",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -2436,10 +2421,10 @@
    "origin": "rule:focus",
    "id": "2027-11-29-br-focus-survey-bcb",
    "attention": {
-    "score": 3.36,
-    "share_30d": 1.0740841897876076e-05,
-    "share_12m": 3.1965883086974554e-06,
-    "as_of": "2026-12-01",
+    "score": 3.196,
+    "share_30d": 1.0179804431414295e-05,
+    "share_12m": 3.1852099929891005e-06,
+    "as_of": "2026-12-02",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
