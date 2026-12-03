@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T17:43:22Z",
+ "generated_at": "2026-12-03T20:10:23Z",
  "asymmetry_rules": {
   "gap_pp": 15,
   "reward_risk": 2.0,
@@ -237,7 +237,7 @@
       "prob": 0.0,
       "question": "Moody's or S&P downgrades France by November 30, 2026?",
       "volume": 13268.651659000001,
-      "as_of": "2026-12-02T17:43:22Z",
+      "as_of": "2026-12-03T20:10:22Z",
       "url": null,
       "note": "Moody's or S&P by 30 Nov 2026; Moody's already reviewed on 23 Oct, so this is mostly S&P",
       "related": false,
@@ -352,7 +352,7 @@
     "source": "https://www.senat.fr/dossier-legislatif/pjlf2027.html",
     "importance": 3
    },
-   "days_to_event": 8,
+   "days_to_event": 7,
    "base_rate": {
     "kind": "budget_cycles",
     "reference_class": "Every French budget cycle in em-macro's calendar (budget laws for 2006-2026): was the budget law promulgated by 31 December, and did it need Article 49.3 or a special law? The subset since June 2022, when the government lost its majority, is shown separately.",
@@ -782,7 +782,7 @@
     "yes_is_good": true,
     "market_yes": 0.41,
     "market_source": "prediction market",
-    "days": 8,
+    "days": 7,
     "rules": {
      "gap_pp": 15,
      "reward_risk": 2.0,
@@ -801,7 +801,7 @@
       "why": "needs the gap first"
      },
      "timing": {
-      "value": 8,
+      "value": 7,
       "ok": false
      }
     },
@@ -831,7 +831,7 @@
     "source": "https://www.interieur.gouv.fr/Elections",
     "importance": 3
    },
-   "days_to_event": 144,
+   "days_to_event": 143,
    "base_rate": {
     "kind": "election_polls",
     "reference_class": "Final pre-vote polls in presidential run-offs: France 2012-2022, and all run-offs in em-macro's 13 countries. These are final polls; six months out the error is larger.",
@@ -1227,7 +1227,7 @@
     "yes_is_good": false,
     "market_yes": 0.4866,
     "market_source": "prediction market",
-    "days": 144,
+    "days": 143,
     "rules": {
      "gap_pp": 15,
      "reward_risk": 2.0,
@@ -1246,7 +1246,7 @@
       "why": "needs the gap first"
      },
      "timing": {
-      "value": 144,
+      "value": 143,
       "ok": true
      }
     },
@@ -1279,7 +1279,7 @@
     "source": "https://www12.senado.leg.br/radio/1/noticia/2026/01/05/posse-presidencial-em-2027-sera-em-5-de-janeiro-e-governadores-tomam-posse-no-dia-6",
     "importance": 3
    },
-   "days_to_event": 34,
+   "days_to_event": 33,
    "base_rate": {
     "kind": "none",
     "reference_class": null,
@@ -1597,7 +1597,7 @@
     "yes_is_good": true,
     "market_yes": null,
     "market_source": null,
-    "days": 34,
+    "days": 33,
     "rules": {
      "gap_pp": 15,
      "reward_risk": 2.0,
@@ -1616,7 +1616,7 @@
       "why": "needs the gap first"
      },
      "timing": {
-      "value": 34,
+      "value": 33,
       "ok": true
      }
     },
@@ -1668,7 +1668,7 @@
     "source": "https://www.ine.mx/",
     "importance": 3
    },
-   "days_to_event": 186,
+   "days_to_event": 185,
    "base_rate": {
     "kind": "election_polls",
     "reference_class": "Mexico's midterm legislative elections in em-macro (2009, 2015, 2021): final-poll leader vs result. In 2021 the governing coalition kept its majority but lost two-thirds.",
@@ -1951,8 +1951,8 @@
     "name": "USD/MXN",
     "kind": "fx",
     "series": "mx.usdmxn.fix",
-    "current": 19.6533,
-    "as_of": "2026-12-01",
+    "current": 19.6772,
+    "as_of": "2026-12-03",
     "unit": "MXN per USD",
     "good_branch": "majority",
     "bad_branch": "supermajority",
@@ -1974,14 +1974,14 @@
      "upgrade": "add the BANXICO_TOKEN secret under Settings > Secrets and variables > Actions; the next data run uses it and every feature switches over by itself"
     },
     "default_basis": "today's level plus the expected move of the good and bad branches",
-    "good_level": 19.6002,
-    "bad_level": 21.0703
+    "good_level": 19.6241,
+    "bad_level": 21.0959
    },
    "asymmetry": {
     "yes_is_good": false,
     "market_yes": null,
     "market_source": null,
-    "days": 186,
+    "days": 185,
     "rules": {
      "gap_pp": 15,
      "reward_risk": 2.0,
@@ -2000,7 +2000,7 @@
       "why": "needs the gap first"
      },
      "timing": {
-      "value": 186,
+      "value": 185,
       "ok": false
      }
     },
@@ -2030,7 +2030,7 @@
     "source": "https://ustr.gov/sites/default/files/files/agreements/FTA/USMCA/Text/34-Final-Provisions.pdf",
     "importance": 3
    },
-   "days_to_event": 211,
+   "days_to_event": 210,
    "base_rate": {
     "kind": "none",
     "reference_class": null,
@@ -2217,8 +2217,8 @@
     "name": "USD/MXN",
     "kind": "fx",
     "series": "mx.usdmxn.fix",
-    "current": 19.6533,
-    "as_of": "2026-12-01",
+    "current": 19.6772,
+    "as_of": "2026-12-03",
     "unit": "MXN per USD",
     "good_branch": "extended",
     "bad_branch": "withdrawal",
@@ -2240,14 +2240,14 @@
      "upgrade": "add the BANXICO_TOKEN secret under Settings > Secrets and variables > Actions; the next data run uses it and every feature switches over by itself"
     },
     "default_basis": "today's level plus the expected move of the good and bad branches",
-    "good_level": 19.2602,
-    "bad_level": 22.3537
+    "good_level": 19.2837,
+    "bad_level": 22.3808
    },
    "asymmetry": {
     "yes_is_good": true,
     "market_yes": null,
     "market_source": null,
-    "days": 211,
+    "days": 210,
     "rules": {
      "gap_pp": 15,
      "reward_risk": 2.0,
@@ -2266,7 +2266,7 @@
       "why": "needs the gap first"
      },
      "timing": {
-      "value": 211,
+      "value": 210,
       "ok": false
      }
     },
