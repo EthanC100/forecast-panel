@@ -8,9 +8,16 @@
      377.0,
      1548836.0,
      0.00024340859845716395
+    ],
+    [
+     "2026-12-03",
+     119.0,
+     695630.0,
+     0.00017106795279099522,
+     0.00025842251565569833
     ]
    ],
-   "last_success": "2026-10-29T13:31:12Z"
+   "last_success": "2026-12-03T21:47:23Z"
   },
   "\"Focus survey\" Brazil": {
    "country": "BR",
@@ -139,9 +146,16 @@
      687636.0,
      1.0179804431414295e-05,
      3.1852099929891005e-06
+    ],
+    [
+     "2026-12-03",
+     7.0,
+     695630.0,
+     1.0062820752411484e-05,
+     3.200350113697618e-06
     ]
    ],
-   "last_success": "2026-12-02T17:33:34Z"
+   "last_success": "2026-12-03T21:39:19Z"
   },
   "Banxico survey analysts": {
    "country": "MX",
@@ -311,9 +325,16 @@
      687636.0,
      0.0001265204265047205,
      9.548755425025599e-05
+    ],
+    [
+     "2026-12-03",
+     88.0,
+     695630.0,
+     0.00012650403231603008,
+     9.564211778633025e-05
     ]
    ],
-   "last_success": "2026-12-02T17:34:21Z"
+   "last_success": "2026-12-03T21:41:09Z"
   },
   "Banxico \"interest rate\"": {
    "country": "MX",
@@ -358,9 +379,16 @@
      1206709.0,
      2.4861006257515276e-05,
      2.0140744872091643e-05
+    ],
+    [
+     "2026-12-03",
+     33.0,
+     695630.0,
+     4.743901211851128e-05,
+     2.0399353962130144e-05
     ]
    ],
-   "last_success": "2026-11-05T02:34:38Z"
+   "last_success": "2026-12-03T21:49:10Z"
   },
   "Brazil \"primary deficit\"": {
    "country": "BR",
@@ -498,10 +526,16 @@
      651718.0,
      6.597945737266731e-05,
      0.0001272470474597923
+    ],
+    [
+     "2026-12-03",
+     47.0,
+     695630.0,
+     6.756465362333424e-05,
+     0.0001271160645879464
     ]
    ],
-   "last_success": "2026-12-01T11:11:05Z",
-   "error": "RuntimeError: GDELT kept returning its rate-limit notice"
+   "last_success": "2026-12-03T21:42:57Z"
   },
   "France budget \"National Assembly\"": {
    "country": "FR",
@@ -518,15 +552,29 @@
      1548836.0,
      8.845352251626383e-05,
      2.5448387891103458e-05
+    ],
+    [
+     "2026-12-03",
+     74.0,
+     695630.0,
+     0.0001063783908112071,
+     2.5234415284982657e-05
     ]
    ],
-   "last_success": "2026-10-30T10:32:25Z",
-   "error": "RuntimeError: GDELT kept returning its rate-limit notice"
+   "last_success": "2026-12-03T21:44:46Z"
   },
   "Brazil budget Congress": {
    "country": "BR",
-   "history": [],
-   "error": "RuntimeError: GDELT kept returning its rate-limit notice"
+   "history": [
+    [
+     "2026-12-03",
+     173.0,
+     695630.0,
+     0.00024869542716674095,
+     8.661666998367223e-05
+    ]
+   ],
+   "last_success": "2026-12-03T21:46:41Z"
   },
   "\"KBRA\" France rating": {
    "country": "FR",
@@ -603,11 +651,18 @@
      687636.0,
      1.454257775916328e-06,
      5.270491355305707e-07
+    ],
+    [
+     "2026-12-03",
+     1.0,
+     695630.0,
+     1.437545821773069e-06,
+     5.295543353600375e-07
     ]
    ],
-   "last_success": "2026-12-02T17:40:54Z"
+   "last_success": "2026-12-03T21:46:17Z"
   }
  },
- "updated_at": "2026-12-02T17:43:19Z",
+ "updated_at": "2026-12-03T21:49:10Z",
  "definition": "score = share of GDELT-monitored articles matching the event's keywords over the last 30 days / the same share over the last 12 months (1.0 = normal coverage); under-attended = importance 3, score < 0.5, 30+ days away"
 }
