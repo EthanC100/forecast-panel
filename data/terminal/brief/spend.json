@@ -19,10 +19,11 @@
    }
   },
   "2026-12": {
-   "usd": 0.00771,
-   "calls": 2,
+   "usd": 0.011336,
+   "calls": 5,
    "by_role": {
-    "extraction": 0.00771
+    "extraction": 0.00771,
+    "assessments": 0.003626
    }
   }
  },
@@ -1621,6 +1622,39 @@
    "cache_read": 0,
    "output": 5434,
    "usd": 0.003435
+  },
+  {
+   "at": "2026-12-03T03:59:14Z",
+   "role": "assessments",
+   "mode": "batch",
+   "input": 57134,
+   "cache_write_5m": 0,
+   "cache_write_1h": 0,
+   "cache_read": 0,
+   "output": 311,
+   "usd": 0.002934
+  },
+  {
+   "at": "2026-12-03T03:59:14Z",
+   "role": "assessments",
+   "mode": "batch",
+   "input": 3543,
+   "cache_write_5m": 0,
+   "cache_write_1h": 0,
+   "cache_read": 0,
+   "output": 611,
+   "usd": 0.00033
+  },
+  {
+   "at": "2026-12-03T03:59:14Z",
+   "role": "assessments",
+   "mode": "batch",
+   "input": 6055,
+   "cache_write_5m": 0,
+   "cache_write_1h": 0,
+   "cache_read": 0,
+   "output": 237,
+   "usd": 0.000362
   }
  ],
  "cap_usd": 15.0,
