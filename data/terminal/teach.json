@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T21:49:16Z",
+ "generated_at": "2026-12-04T11:12:50Z",
  "em_macro": "https://raw.githubusercontent.com/EthanC100/em-macro/main/",
  "countries": {
   "FR": {
@@ -797,96 +797,96 @@
   }
  },
  "systematic": {
-  "as_of": "2026-10",
-  "effective_from": "2026-11",
+  "as_of": "2026-11",
+  "effective_from": "2026-12",
   "rows": [
    {
     "book": "bond",
     "instrument": "MX10Y",
     "description": "Mexico 10y local-currency bond (excess over local policy rate)",
     "side": "long",
-    "size_pct": 125.85,
-    "carry_z": 1.117,
-    "trend_z": -0.098,
-    "value_z": -0.274,
-    "score": 0.248
+    "size_pct": 118.1,
+    "carry_z": 1.301,
+    "trend_z": 0.685,
+    "value_z": -0.359,
+    "score": 0.542
    },
    {
     "book": "bond",
-    "instrument": "TR10Y",
-    "description": "Turkey 10y local-currency bond (excess over local policy rate)",
+    "instrument": "BR10Y",
+    "description": "Brazil 10y local-currency bond (excess over local policy rate)",
     "side": "short",
-    "size_pct": -45.32,
-    "carry_z": -1.115,
-    "trend_z": -1.168,
-    "value_z": 1.482,
-    "score": -0.267
+    "size_pct": -77.53,
+    "carry_z": -0.125,
+    "trend_z": -0.407,
+    "value_z": -0.427,
+    "score": -0.32
    },
    {
     "book": "fx",
     "instrument": "TRY",
     "description": "TRY vs USD (Turkey)",
     "side": "long",
-    "size_pct": 95.78,
-    "carry_z": 2.657,
-    "trend_z": 1.338,
-    "value_z": -1.079,
-    "score": 0.972
+    "size_pct": 64.24,
+    "carry_z": 2.648,
+    "trend_z": 1.991,
+    "value_z": -1.489,
+    "score": 1.05
    },
    {
     "book": "fx",
     "instrument": "IDR",
     "description": "IDR vs USD (Indonesia)",
     "side": "long",
-    "size_pct": 56.31,
-    "carry_z": -0.385,
-    "trend_z": -0.18,
-    "value_z": 1.532,
-    "score": 0.322
+    "size_pct": 49.72,
+    "carry_z": -0.377,
+    "trend_z": 0.02,
+    "value_z": 1.406,
+    "score": 0.35
    },
    {
     "book": "fx",
     "instrument": "BRL",
     "description": "BRL vs USD (Brazil)",
     "side": "long",
-    "size_pct": 34.81,
-    "carry_z": 0.395,
-    "trend_z": -0.009,
-    "value_z": 0.371,
-    "score": 0.252
+    "size_pct": 23.29,
+    "carry_z": 0.415,
+    "trend_z": -0.57,
+    "value_z": 0.906,
+    "score": 0.25
    },
    {
     "book": "fx",
     "instrument": "MXN",
     "description": "MXN vs USD (Mexico)",
     "side": "short",
-    "size_pct": -37.78,
-    "carry_z": -0.311,
-    "trend_z": -0.815,
-    "value_z": 0.328,
-    "score": -0.266
+    "size_pct": -32.96,
+    "carry_z": -0.333,
+    "trend_z": -0.543,
+    "value_z": 0.166,
+    "score": -0.237
    },
    {
     "book": "fx",
     "instrument": "PLN",
     "description": "PLN vs USD (Poland)",
     "side": "short",
-    "size_pct": -44.38,
-    "carry_z": -0.58,
-    "trend_z": -0.798,
-    "value_z": -0.056,
-    "score": -0.478
+    "size_pct": -39.69,
+    "carry_z": -0.588,
+    "trend_z": -0.743,
+    "value_z": 0.012,
+    "score": -0.44
    },
    {
     "book": "fx",
     "instrument": "EUR",
     "description": "EUR vs USD (euro area)",
     "side": "short",
-    "size_pct": -52.41,
-    "carry_z": -0.702,
-    "trend_z": -0.543,
-    "value_z": 0.265,
-    "score": -0.327
+    "size_pct": -45.18,
+    "carry_z": -0.713,
+    "trend_z": -0.384,
+    "value_z": 0.134,
+    "score": -0.321
    }
   ],
   "universe": {

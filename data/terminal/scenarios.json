@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T21:49:14Z",
+ "generated_at": "2026-12-04T11:12:49Z",
  "asymmetry_rules": {
   "gap_pp": 15,
   "reward_risk": 2.0,
@@ -237,7 +237,7 @@
       "prob": 0.0,
       "question": "Moody's or S&P downgrades France by November 30, 2026?",
       "volume": 13268.651659000001,
-      "as_of": "2026-12-03T21:49:13Z",
+      "as_of": "2026-12-04T11:12:48Z",
       "url": null,
       "note": "Moody's or S&P by 30 Nov 2026; Moody's already reviewed on 23 Oct, so this is mostly S&P",
       "related": false,
@@ -248,11 +248,11 @@
      {
       "venue": "Kalshi",
       "id": "KXFRANCEDOWNGRADE-27JAN01-1",
-      "prob": null,
-      "question": null,
-      "volume": null,
-      "as_of": null,
-      "url": null,
+      "prob": 0.13,
+      "question": "France credit rating downgrade in 2026?: Downgrade before 2027?",
+      "volume": 3476.86,
+      "as_of": "2026-12-04T11:07:05Z",
+      "url": "https://kalshi.com/markets/kxfrancedowngrade",
       "note": "any agency, any time in 2026: wider than this question",
       "related": true,
       "branches": []
@@ -352,7 +352,7 @@
     "source": "https://www.senat.fr/dossier-legislatif/pjlf2027.html",
     "importance": 3
    },
-   "days_to_event": 7,
+   "days_to_event": 6,
    "base_rate": {
     "kind": "budget_cycles",
     "reference_class": "Every French budget cycle in em-macro's calendar (budget laws for 2006-2026): was the budget law promulgated by 31 December, and did it need Article 49.3 or a special law? The subset since June 2022, when the government lost its majority, is shown separately.",
@@ -662,10 +662,10 @@
      {
       "venue": "Polymarket",
       "id": "1722538",
-      "prob": 0.585,
+      "prob": 0.57,
       "question": "Will France pass a national budget by December 31?",
-      "volume": 35224.934067999995,
-      "as_of": "2026-12-03T21:37:26Z",
+      "volume": 35402.055659,
+      "as_of": "2026-12-04T11:06:49Z",
       "url": "https://polymarket.com/event/will-france-pass-a-national-budget-by-december-31",
       "note": "\"Will France pass a national budget by December 31?\"",
       "related": false,
@@ -677,10 +677,10 @@
      {
       "venue": "Kalshi",
       "id": "KXFRANCEBUDGET-27JAN01",
-      "prob": 0.51,
+      "prob": 0.55,
       "question": "Will France enact its 2027 budget in 2026?: Yes",
-      "volume": 8281.5,
-      "as_of": "2026-12-03T21:37:49Z",
+      "volume": 8289.47,
+      "as_of": "2026-12-04T11:07:05Z",
       "url": "https://kalshi.com/markets/kxfrancebudget",
       "note": "\"Will France enact its 2027 budget in 2026?\"",
       "related": false,
@@ -695,14 +695,14 @@
       "prob": 0.58,
       "question": "Will France use Article 49.3 on its 2027 state budget in 2026?: Yes",
       "volume": 588.58,
-      "as_of": "2026-12-03T21:37:49Z",
+      "as_of": "2026-12-04T11:07:05Z",
       "url": "https://kalshi.com/markets/kxfrance493",
       "note": "49.3 used on the 2027 state budget in 2026",
       "related": true,
       "branches": []
      }
     ],
-    "yes": 0.585,
+    "yes": 0.57,
     "how": "Polymarket 1722538",
     "by_branch": null
    },
@@ -780,9 +780,9 @@
    },
    "asymmetry": {
     "yes_is_good": true,
-    "market_yes": 0.585,
+    "market_yes": 0.57,
     "market_source": "prediction market",
-    "days": 7,
+    "days": 6,
     "rules": {
      "gap_pp": 15,
      "reward_risk": 2.0,
@@ -801,7 +801,7 @@
       "why": "needs the gap first"
      },
      "timing": {
-      "value": 7,
+      "value": 6,
       "ok": false
      }
     },
@@ -831,7 +831,7 @@
     "source": "https://www.interieur.gouv.fr/Elections",
     "importance": 3
    },
-   "days_to_event": 143,
+   "days_to_event": 142,
    "base_rate": {
     "kind": "election_polls",
     "reference_class": "Final pre-vote polls in presidential run-offs: France 2012-2022, and all run-offs in em-macro's 13 countries. These are final polls; six months out the error is larger.",
@@ -927,7 +927,7 @@
       }
      ],
      "p_mine": null,
-     "p_market": 0.4924,
+     "p_market": 0.4878,
      "p_ai": 0.4
     },
     {
@@ -953,7 +953,7 @@
       }
      ],
      "p_mine": null,
-     "p_market": 0.3016,
+     "p_market": 0.3097,
      "p_ai": 0.4
     },
     {
@@ -990,7 +990,7 @@
       }
      ],
      "p_mine": null,
-     "p_market": 0.2059,
+     "p_market": 0.2025,
      "p_ai": 0.2
     }
    ],
@@ -999,10 +999,10 @@
      {
       "venue": "Polymarket",
       "id": "679018",
-      "prob": 0.4775,
+      "prob": 0.4755,
       "question": "Will Marine Le Pen win the 2027 French presidential election?",
-      "volume": 6972851.2493940005,
-      "as_of": "2026-12-03T21:37:26Z",
+      "volume": 6985279.412427,
+      "as_of": "2026-12-04T11:06:49Z",
       "url": "https://polymarket.com/event/next-french-presidential-election",
       "note": "Le Pen",
       "related": false,
@@ -1013,10 +1013,10 @@
      {
       "venue": "Polymarket",
       "id": "679019",
-      "prob": 0.0115,
+      "prob": 0.0135,
       "question": "Will Jordan Bardella win the 2027 French presidential election?",
-      "volume": 4447135.991555001,
-      "as_of": "2026-12-03T21:37:26Z",
+      "volume": 4480250.0282230005,
+      "as_of": "2026-12-04T11:06:49Z",
       "url": "https://polymarket.com/event/next-french-presidential-election",
       "note": "Bardella",
       "related": false,
@@ -1027,10 +1027,10 @@
      {
       "venue": "Polymarket",
       "id": "679021",
-      "prob": 0.0195,
+      "prob": 0.0235,
       "question": "Will Édouard Philippe win the 2027 French presidential election?",
-      "volume": 4450239.779302,
-      "as_of": "2026-12-03T21:37:26Z",
+      "volume": 4507153.264884,
+      "as_of": "2026-12-04T11:06:49Z",
       "url": "https://polymarket.com/event/next-french-presidential-election",
       "note": "Philippe",
       "related": false,
@@ -1041,10 +1041,10 @@
      {
       "venue": "Polymarket",
       "id": "679022",
-      "prob": 0.2675,
+      "prob": 0.2765,
       "question": "Will David Lisnard win the 2027 French presidential election?",
-      "volume": 10089178.955831,
-      "as_of": "2026-12-03T21:37:26Z",
+      "volume": 10137161.851434,
+      "as_of": "2026-12-04T11:06:49Z",
       "url": "https://polymarket.com/event/next-french-presidential-election",
       "note": "Lisnard",
       "related": false,
@@ -1055,10 +1055,10 @@
      {
       "venue": "Polymarket",
       "id": "679027",
-      "prob": 0.0025,
+      "prob": 0.0015,
       "question": "Will Bruno Retailleau win the 2027 French presidential election?",
-      "volume": 5132749.3560069995,
-      "as_of": "2026-12-03T21:37:26Z",
+      "volume": 5151565.666007,
+      "as_of": "2026-12-04T11:06:49Z",
       "url": "https://polymarket.com/event/next-french-presidential-election",
       "note": "Retailleau",
       "related": false,
@@ -1071,8 +1071,8 @@
       "id": "679026",
       "prob": 0.0025,
       "question": "Will Gabriel Attal win the 2027 French presidential election?",
-      "volume": 4764413.674093,
-      "as_of": "2026-12-03T21:37:26Z",
+      "volume": 4776568.214092999,
+      "as_of": "2026-12-04T11:06:49Z",
       "url": "https://polymarket.com/event/next-french-presidential-election",
       "note": "Attal",
       "related": false,
@@ -1083,10 +1083,10 @@
      {
       "venue": "Polymarket",
       "id": "679060",
-      "prob": 0.0075,
+      "prob": 0.0065,
       "question": "Will Christine Lagarde win the 2027 French presidential election?",
-      "volume": 4305560.1675040005,
-      "as_of": "2026-12-03T21:37:26Z",
+      "volume": 4326742.947504001,
+      "as_of": "2026-12-04T11:06:49Z",
       "url": "https://polymarket.com/event/next-french-presidential-election",
       "note": "Lagarde",
       "related": false,
@@ -1099,8 +1099,8 @@
       "id": "679030",
       "prob": 0.145,
       "question": "Will Jean-Luc Mélenchon win the 2027 French presidential election?",
-      "volume": 4831917.647187999,
-      "as_of": "2026-12-03T21:37:26Z",
+      "volume": 4859394.577806001,
+      "as_of": "2026-12-04T11:06:49Z",
       "url": "https://polymarket.com/event/next-french-presidential-election",
       "note": "Mélenchon",
       "related": false,
@@ -1113,8 +1113,8 @@
       "id": "679029",
       "prob": 0.0115,
       "question": "Will Raphaël Glucksmann win the 2027 French presidential election?",
-      "volume": 4694073.729337,
-      "as_of": "2026-12-03T21:37:26Z",
+      "volume": 4723279.189336999,
+      "as_of": "2026-12-04T11:06:49Z",
       "url": "https://polymarket.com/event/next-french-presidential-election",
       "note": "Glucksmann",
       "related": false,
@@ -1125,10 +1125,10 @@
      {
       "venue": "Polymarket",
       "id": "679028",
-      "prob": 0.048,
+      "prob": 0.0465,
       "question": "Will François Hollande win the 2027 French presidential election?",
-      "volume": 4654867.122264,
-      "as_of": "2026-12-03T21:37:26Z",
+      "volume": 4690381.050852,
+      "as_of": "2026-12-04T11:06:49Z",
       "url": "https://polymarket.com/event/next-french-presidential-election",
       "note": "Hollande",
       "related": false,
@@ -1137,12 +1137,12 @@
       ]
      }
     ],
-    "yes": 0.4924,
+    "yes": 0.4878,
     "how": "sum of 10 candidate markets, normalised to 100%; 0.0% on unlisted outcomes",
     "by_branch": {
-     "rn": 0.4924,
-     "centre_right": 0.3016,
-     "left": 0.2059
+     "rn": 0.4878,
+     "centre_right": 0.3097,
+     "left": 0.2025
     }
    },
    "mine": null,
@@ -1225,9 +1225,9 @@
    },
    "asymmetry": {
     "yes_is_good": false,
-    "market_yes": 0.4924,
+    "market_yes": 0.4878,
     "market_source": "prediction market",
-    "days": 143,
+    "days": 142,
     "rules": {
      "gap_pp": 15,
      "reward_risk": 2.0,
@@ -1246,7 +1246,7 @@
       "why": "needs the gap first"
      },
      "timing": {
-      "value": 143,
+      "value": 142,
       "ok": true
      }
     },
@@ -1279,7 +1279,7 @@
     "source": "https://www12.senado.leg.br/radio/1/noticia/2026/01/05/posse-presidencial-em-2027-sera-em-5-de-janeiro-e-governadores-tomam-posse-no-dia-6",
     "importance": 3
    },
-   "days_to_event": 33,
+   "days_to_event": 32,
    "base_rate": {
     "kind": "none",
     "reference_class": null,
@@ -1567,8 +1567,8 @@
     "name": "DI Jan-29 (proxy until B3 is reachable)",
     "kind": "yield",
     "series": "br.di.f29.proxy",
-    "current": 13.71,
-    "as_of": "2026-12-02",
+    "current": 13.81,
+    "as_of": "2026-12-03",
     "unit": "% p.a. (252)",
     "good_branch": "credible",
     "bad_branch": "target_cut",
@@ -1590,14 +1590,14 @@
      "upgrade": "none available from GitHub Actions (B3 blocks it); switches back automatically if B3 answers"
     },
     "default_basis": "today's level plus the expected move of the good and bad branches",
-    "good_level": 13.41,
-    "bad_level": 14.83
+    "good_level": 13.51,
+    "bad_level": 14.93
    },
    "asymmetry": {
     "yes_is_good": true,
     "market_yes": null,
     "market_source": null,
-    "days": 33,
+    "days": 32,
     "rules": {
      "gap_pp": 15,
      "reward_risk": 2.0,
@@ -1616,7 +1616,7 @@
       "why": "needs the gap first"
      },
      "timing": {
-      "value": 33,
+      "value": 32,
       "ok": true
      }
     },
@@ -1668,7 +1668,7 @@
     "source": "https://www.ine.mx/",
     "importance": 3
    },
-   "days_to_event": 185,
+   "days_to_event": 184,
    "base_rate": {
     "kind": "election_polls",
     "reference_class": "Mexico's midterm legislative elections in em-macro (2009, 2015, 2021): final-poll leader vs result. In 2021 the governing coalition kept its majority but lost two-thirds.",
@@ -1882,7 +1882,7 @@
       "prob": 0.85,
       "question": "Will the National Regeneration Movement (Morena) win the most seats in the 2027 Mexico legislative election?",
       "volume": 60675.394061000006,
-      "as_of": "2026-12-03T21:37:26Z",
+      "as_of": "2026-12-04T11:06:49Z",
       "url": "https://polymarket.com/event/mexico-legislative-election-winner",
       "note": "Morena wins the most seats: implied by every branch except a large loss",
       "related": true,
@@ -1894,7 +1894,7 @@
       "prob": 0.86,
       "question": "Mexican Chamber of Deputies election winner?: Morena",
       "volume": 1436.93,
-      "as_of": "2026-12-03T21:37:49Z",
+      "as_of": "2026-12-04T11:07:05Z",
       "url": "https://kalshi.com/markets/kxmexicodeputies",
       "note": "same: the party with most seats",
       "related": true,
@@ -1981,7 +1981,7 @@
     "yes_is_good": false,
     "market_yes": null,
     "market_source": null,
-    "days": 185,
+    "days": 184,
     "rules": {
      "gap_pp": 15,
      "reward_risk": 2.0,
@@ -2000,7 +2000,7 @@
       "why": "needs the gap first"
      },
      "timing": {
-      "value": 185,
+      "value": 184,
       "ok": false
      }
     },
@@ -2030,7 +2030,7 @@
     "source": "https://ustr.gov/sites/default/files/files/agreements/FTA/USMCA/Text/34-Final-Provisions.pdf",
     "importance": 3
    },
-   "days_to_event": 210,
+   "days_to_event": 209,
    "base_rate": {
     "kind": "none",
     "reference_class": null,
@@ -2143,7 +2143,7 @@
       "prob": 0.031,
       "question": "USMCA extended in 2026?",
       "volume": 13111.400501999997,
-      "as_of": "2026-12-03T21:37:26Z",
+      "as_of": "2026-12-04T11:06:49Z",
       "url": "https://polymarket.com/event/usmca-extended-in-2026-20260701162719768",
       "note": "USMCA extended in 2026: the earlier review",
       "related": true,
@@ -2155,7 +2155,7 @@
       "prob": 0.05,
       "question": "Which USMCA outcomes will occur in 2026?: Trilateral revised deal",
       "volume": 707.8,
-      "as_of": "2026-12-03T21:37:49Z",
+      "as_of": "2026-12-04T11:07:05Z",
       "url": "https://kalshi.com/markets/kxusmcaoutcomes",
       "note": "trilateral revised deal in 2026",
       "related": true,
@@ -2247,7 +2247,7 @@
     "yes_is_good": true,
     "market_yes": null,
     "market_source": null,
-    "days": 210,
+    "days": 209,
     "rules": {
      "gap_pp": 15,
      "reward_risk": 2.0,
@@ -2266,7 +2266,7 @@
       "why": "needs the gap first"
      },
      "timing": {
-      "value": 210,
+      "value": 209,
       "ok": false
      }
     },

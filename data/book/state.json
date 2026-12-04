@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-03T21:49:11Z",
- "as_of": "2026-12-03",
+ "generated_at": "2026-12-04T11:12:46Z",
+ "as_of": "2026-12-04",
  "repo": "EthanC100/forecast-panel",
  "starting_capital_usd": 100000.0,
  "start_date": "2026-10-29",
@@ -122,8 +122,8 @@
    "country": "BR",
    "series": "br.td.pre_longest",
    "proxy": false,
-   "value": 14.3,
-   "date": "2026-12-02",
+   "value": 14.33,
+   "date": "2026-12-03",
    "close_utc": "13:00",
    "low_frequency": false,
    "note": "If Tesouro lists a longer bond during a trade, the proxy switches bonds; the trade is flagged.",
@@ -145,8 +145,8 @@
    "country": "BR",
    "series": "br.di.f27.proxy",
    "proxy": true,
-   "value": 13.59,
-   "date": "2026-12-02",
+   "value": 13.6,
+   "date": "2026-12-03",
    "close_utc": "13:00",
    "low_frequency": false,
    "note": null,
@@ -172,8 +172,8 @@
    "country": "BR",
    "series": "br.di.f29.proxy",
    "proxy": true,
-   "value": 13.71,
-   "date": "2026-12-02",
+   "value": 13.81,
+   "date": "2026-12-03",
    "close_utc": "13:00",
    "low_frequency": false,
    "note": null,
@@ -199,8 +199,8 @@
    "country": "BR",
    "series": "br.di.f31.proxy",
    "proxy": true,
-   "value": 14.05,
-   "date": "2026-12-02",
+   "value": 14.14,
+   "date": "2026-12-03",
    "close_utc": "13:00",
    "low_frequency": false,
    "note": null,
@@ -276,8 +276,8 @@
    "country": "GLOBAL",
    "series": "gl.gold",
    "proxy": false,
-   "value": 3763.6001,
-   "date": "2026-12-03",
+   "value": 3667.8999,
+   "date": "2026-12-04",
    "close_utc": "21:00",
    "low_frequency": false,
    "note": "Spot gold in US dollars per ounce. Falls back to the World Bank's monthly average (low frequency) when no daily price is available.",
@@ -299,8 +299,8 @@
    "country": "GLOBAL",
    "series": "gl.silver",
    "proxy": false,
-   "value": 46.225,
-   "date": "2026-12-03",
+   "value": 43.55,
+   "date": "2026-12-04",
    "close_utc": "21:00",
    "low_frequency": false,
    "note": "Spot silver in US dollars per ounce. Falls back to the World Bank's monthly average when no daily price is available.",
@@ -425,6 +425,10 @@
    [
     "2026-12-03",
     100000.0
+   ],
+   [
+    "2026-12-04",
+    100000.0
    ]
   ],
   "worst_drawdown": {
@@ -460,10 +464,10 @@
     "return_pct": 3.18
    },
    "last_12m": {
-    "from": "2025-12-03",
+    "from": "2025-12-04",
     "to": "2026-12-03",
-    "pnl_usd": -5618.55,
-    "return_pct": -5.62
+    "pnl_usd": -5298.74,
+    "return_pct": -5.3
    }
   },
   {
@@ -479,10 +483,10 @@
     "return_pct": 4.15
    },
    "last_12m": {
-    "from": "2025-12-03",
+    "from": "2025-12-04",
     "to": "2026-12-03",
-    "pnl_usd": 4153.68,
-    "return_pct": 4.15
+    "pnl_usd": 4340.37,
+    "return_pct": 4.34
    }
   },
   {
@@ -498,10 +502,10 @@
     "return_pct": -2.52
    },
    "last_12m": {
-    "from": "2025-12-03",
+    "from": "2025-12-04",
     "to": "2026-11-23",
-    "pnl_usd": -8074.66,
-    "return_pct": -8.07
+    "pnl_usd": -8061.4,
+    "return_pct": -8.06
    }
   },
   {
@@ -526,15 +530,15 @@
    "description": "long the bond",
    "since_start": {
     "from": "2026-10-29",
-    "to": "2026-12-02",
-    "pnl_usd": 4180.0,
-    "return_pct": 4.18
+    "to": "2026-12-03",
+    "pnl_usd": 4015.0,
+    "return_pct": 4.01
    },
    "last_12m": {
-    "from": "2025-12-03",
-    "to": "2026-12-02",
-    "pnl_usd": -5610.0,
-    "return_pct": -5.61
+    "from": "2025-12-04",
+    "to": "2026-12-03",
+    "pnl_usd": -5885.0,
+    "return_pct": -5.88
    }
   },
   {
@@ -545,15 +549,15 @@
    "description": "long the bond",
    "since_start": {
     "from": "2026-10-29",
-    "to": "2026-12-02",
-    "pnl_usd": -12.93,
+    "to": "2026-12-03",
+    "pnl_usd": -14.54,
     "return_pct": -0.01
    },
    "last_12m": {
-    "from": "2025-12-03",
-    "to": "2026-12-02",
-    "pnl_usd": -47.87,
-    "return_pct": -0.05
+    "from": "2025-12-04",
+    "to": "2026-12-03",
+    "pnl_usd": -66.85,
+    "return_pct": -0.07
    }
   },
   {
@@ -564,15 +568,15 @@
    "description": "long the bond",
    "since_start": {
     "from": "2026-10-29",
-    "to": "2026-12-02",
-    "pnl_usd": 2182.01,
-    "return_pct": 2.18
+    "to": "2026-12-03",
+    "pnl_usd": 1992.27,
+    "return_pct": 1.99
    },
    "last_12m": {
-    "from": "2025-12-03",
-    "to": "2026-12-02",
-    "pnl_usd": -2487.03,
-    "return_pct": -2.49
+    "from": "2025-12-04",
+    "to": "2026-12-03",
+    "pnl_usd": -2840.55,
+    "return_pct": -2.84
    }
   },
   {
@@ -583,15 +587,15 @@
    "description": "long the bond",
    "since_start": {
     "from": "2026-10-29",
-    "to": "2026-12-02",
-    "pnl_usd": 4062.91,
-    "return_pct": 4.06
+    "to": "2026-12-03",
+    "pnl_usd": 3736.43,
+    "return_pct": 3.74
    },
    "last_12m": {
-    "from": "2025-12-03",
-    "to": "2026-12-02",
-    "pnl_usd": -4540.25,
-    "return_pct": -4.54
+    "from": "2025-12-04",
+    "to": "2026-12-03",
+    "pnl_usd": -5032.83,
+    "return_pct": -5.03
    }
   },
   {
@@ -621,10 +625,10 @@
     "return_pct": -0.72
    },
    "last_12m": {
-    "from": "2025-12-03",
+    "from": "2025-12-04",
     "to": "2026-12-02",
-    "pnl_usd": -8080.0,
-    "return_pct": -8.08
+    "pnl_usd": -7680.0,
+    "return_pct": -7.68
    }
   },
   {
@@ -635,15 +639,15 @@
    "description": "long gold",
    "since_start": {
     "from": "2026-10-29",
-    "to": "2026-12-03",
-    "pnl_usd": -3859.09,
-    "return_pct": -3.86
+    "to": "2026-12-04",
+    "pnl_usd": -6324.75,
+    "return_pct": -6.32
    },
    "last_12m": {
-    "from": "2025-12-03",
-    "to": "2026-12-03",
-    "pnl_usd": -14939.67,
-    "return_pct": -14.94
+    "from": "2025-12-04",
+    "to": "2026-12-04",
+    "pnl_usd": -17415.2,
+    "return_pct": -17.42
    }
   },
   {
@@ -654,173 +658,177 @@
    "description": "long silver",
    "since_start": {
     "from": "2026-10-29",
-    "to": "2026-12-03",
-    "pnl_usd": -6238.53,
-    "return_pct": -6.24
+    "to": "2026-12-04",
+    "pnl_usd": -11698.04,
+    "return_pct": -11.7
    },
    "last_12m": {
-    "from": "2025-12-03",
-    "to": "2026-12-03",
-    "pnl_usd": -24054.13,
-    "return_pct": -24.05
+    "from": "2025-12-04",
+    "to": "2026-12-04",
+    "pnl_usd": -27251.97,
+    "return_pct": -27.25
    }
   }
  ],
  "systematic": {
   "available": true,
   "source": "https://raw.githubusercontent.com/EthanC100/em-macro/main/results/systematic/",
-  "as_of": "2026-10",
-  "effective_from": "2026-11",
+  "as_of": "2026-11",
+  "effective_from": "2026-12",
   "positions": [
    {
-    "as_of": "2026-10",
-    "effective_from": "2026-11",
+    "as_of": "2026-11",
+    "effective_from": "2026-12",
     "book": "bond",
     "instrument": "MX10Y",
     "description": "Mexico 10y local-currency bond (excess over local policy rate)",
     "side": "long",
-    "size_pct_of_capital": "125.850",
-    "risk_share_pct": "19.400",
-    "instrument_vol_pct": "5.590",
-    "carry_z": "1.117",
-    "trend_z": "-0.098",
-    "value_z": "-0.274",
+    "size_pct_of_capital": "118.100",
+    "risk_share_pct": "21.200",
+    "instrument_vol_pct": "5.480",
+    "carry_z": "1.301",
+    "trend_z": "0.685",
+    "value_z": "-0.359",
     "cost_pct_per_trade": "0.100",
-    "scheduled_date": "2026-11-03",
-    "run_date": "2026-11-04",
+    "scheduled_date": "2026-12-03",
+    "run_date": "2026-12-04",
     "relevant": true
    },
    {
-    "as_of": "2026-10",
-    "effective_from": "2026-11",
+    "as_of": "2026-11",
+    "effective_from": "2026-12",
     "book": "bond",
-    "instrument": "TR10Y",
-    "description": "Turkey 10y local-currency bond (excess over local policy rate)",
+    "instrument": "BR10Y",
+    "description": "Brazil 10y local-currency bond (excess over local policy rate)",
     "side": "short",
-    "size_pct_of_capital": "-45.320",
-    "risk_share_pct": "19.400",
-    "instrument_vol_pct": "15.510",
-    "carry_z": "-1.115",
-    "trend_z": "-1.168",
-    "value_z": "1.482",
-    "cost_pct_per_trade": "0.300",
-    "scheduled_date": "2026-11-03",
-    "run_date": "2026-11-04",
-    "relevant": false
+    "size_pct_of_capital": "-77.530",
+    "risk_share_pct": "21.100",
+    "instrument_vol_pct": "8.340",
+    "carry_z": "-0.125",
+    "trend_z": "-0.407",
+    "value_z": "-0.427",
+    "cost_pct_per_trade": "0.100",
+    "scheduled_date": "2026-12-03",
+    "run_date": "2026-12-04",
+    "relevant": true
    },
    {
-    "as_of": "2026-10",
-    "effective_from": "2026-11",
+    "as_of": "2026-11",
+    "effective_from": "2026-12",
     "book": "fx",
     "instrument": "TRY",
     "description": "TRY vs USD (Turkey)",
     "side": "long",
-    "size_pct_of_capital": "95.780",
-    "risk_share_pct": "10.200",
-    "instrument_vol_pct": "3.850",
-    "carry_z": "2.657",
-    "trend_z": "1.338",
-    "value_z": "-1.079",
+    "size_pct_of_capital": "64.240",
+    "risk_share_pct": "7.800",
+    "instrument_vol_pct": "3.700",
+    "carry_z": "2.648",
+    "trend_z": "1.991",
+    "value_z": "-1.489",
     "cost_pct_per_trade": "0.300",
-    "scheduled_date": "2026-11-03",
-    "run_date": "2026-11-04",
+    "scheduled_date": "2026-12-03",
+    "run_date": "2026-12-04",
     "relevant": false
    },
    {
-    "as_of": "2026-10",
-    "effective_from": "2026-11",
+    "as_of": "2026-11",
+    "effective_from": "2026-12",
     "book": "fx",
     "instrument": "IDR",
     "description": "IDR vs USD (Indonesia)",
     "side": "long",
-    "size_pct_of_capital": "56.310",
-    "risk_share_pct": "10.200",
-    "instrument_vol_pct": "6.550",
-    "carry_z": "-0.385",
-    "trend_z": "-0.180",
-    "value_z": "1.532",
+    "size_pct_of_capital": "49.720",
+    "risk_share_pct": "10.300",
+    "instrument_vol_pct": "6.310",
+    "carry_z": "-0.377",
+    "trend_z": "0.020",
+    "value_z": "1.406",
     "cost_pct_per_trade": "0.300",
-    "scheduled_date": "2026-11-03",
-    "run_date": "2026-11-04",
+    "scheduled_date": "2026-12-03",
+    "run_date": "2026-12-04",
     "relevant": false
    },
    {
-    "as_of": "2026-10",
-    "effective_from": "2026-11",
+    "as_of": "2026-11",
+    "effective_from": "2026-12",
     "book": "fx",
     "instrument": "BRL",
     "description": "BRL vs USD (Brazil)",
     "side": "long",
-    "size_pct_of_capital": "34.810",
-    "risk_share_pct": "10.200",
-    "instrument_vol_pct": "10.600",
-    "carry_z": "0.395",
-    "trend_z": "-0.009",
-    "value_z": "0.371",
+    "size_pct_of_capital": "23.290",
+    "risk_share_pct": "8.900",
+    "instrument_vol_pct": "11.750",
+    "carry_z": "0.415",
+    "trend_z": "-0.570",
+    "value_z": "0.906",
     "cost_pct_per_trade": "0.100",
-    "scheduled_date": "2026-11-03",
-    "run_date": "2026-11-04",
+    "scheduled_date": "2026-12-03",
+    "run_date": "2026-12-04",
     "relevant": true
    },
    {
-    "as_of": "2026-10",
-    "effective_from": "2026-11",
+    "as_of": "2026-11",
+    "effective_from": "2026-12",
     "book": "fx",
     "instrument": "MXN",
     "description": "MXN vs USD (Mexico)",
     "side": "short",
-    "size_pct_of_capital": "-37.780",
+    "size_pct_of_capital": "-32.960",
     "risk_share_pct": "10.200",
-    "instrument_vol_pct": "9.760",
-    "carry_z": "-0.311",
-    "trend_z": "-0.815",
-    "value_z": "0.328",
+    "instrument_vol_pct": "9.510",
+    "carry_z": "-0.333",
+    "trend_z": "-0.543",
+    "value_z": "0.166",
     "cost_pct_per_trade": "0.100",
-    "scheduled_date": "2026-11-03",
-    "run_date": "2026-11-04",
+    "scheduled_date": "2026-12-03",
+    "run_date": "2026-12-04",
     "relevant": true
    },
    {
-    "as_of": "2026-10",
-    "effective_from": "2026-11",
+    "as_of": "2026-11",
+    "effective_from": "2026-12",
     "book": "fx",
     "instrument": "PLN",
     "description": "PLN vs USD (Poland)",
     "side": "short",
-    "size_pct_of_capital": "-44.380",
+    "size_pct_of_capital": "-39.690",
     "risk_share_pct": "10.200",
-    "instrument_vol_pct": "8.310",
-    "carry_z": "-0.580",
-    "trend_z": "-0.798",
-    "value_z": "-0.056",
+    "instrument_vol_pct": "7.900",
+    "carry_z": "-0.588",
+    "trend_z": "-0.743",
+    "value_z": "0.012",
     "cost_pct_per_trade": "0.100",
-    "scheduled_date": "2026-11-03",
-    "run_date": "2026-11-04",
+    "scheduled_date": "2026-12-03",
+    "run_date": "2026-12-04",
     "relevant": false
    },
    {
-    "as_of": "2026-10",
-    "effective_from": "2026-11",
+    "as_of": "2026-11",
+    "effective_from": "2026-12",
     "book": "fx",
     "instrument": "EUR",
     "description": "EUR vs USD (euro area)",
     "side": "short",
-    "size_pct_of_capital": "-52.410",
+    "size_pct_of_capital": "-45.180",
     "risk_share_pct": "10.200",
-    "instrument_vol_pct": "7.040",
-    "carry_z": "-0.702",
-    "trend_z": "-0.543",
-    "value_z": "0.265",
+    "instrument_vol_pct": "6.940",
+    "carry_z": "-0.713",
+    "trend_z": "-0.384",
+    "value_z": "0.134",
     "cost_pct_per_trade": "0.100",
-    "scheduled_date": "2026-11-03",
-    "run_date": "2026-11-04",
+    "scheduled_date": "2026-12-03",
+    "run_date": "2026-12-04",
     "relevant": false
    }
   ],
   "since_start": [
    [
     "2026-10",
-    99015.7
+    100342.0
+   ],
+   [
+    "2026-11",
+    103508.59
    ]
   ],
   "full_history": [
@@ -941,1136 +949,1141 @@
    ],
    [
     "2008-01",
-    0.92442,
+    0.916215,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2008-02",
-    0.921483,
+    0.89466,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2008-03",
-    0.936034,
+    0.90275,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2008-04",
-    0.946744,
+    0.911793,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2008-05",
-    0.942547,
+    0.908461,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2008-06",
-    0.94868,
+    0.915456,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2008-07",
-    0.950879,
+    0.916962,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2008-08",
-    0.979859,
+    0.946435,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2008-09",
-    0.95897,
+    0.925088,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2008-10",
-    0.908444,
+    0.876579,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2008-11",
-    0.931685,
+    0.894689,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2008-12",
-    1.006373,
+    0.975792,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2009-01",
-    1.082151,
+    1.052981,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2009-02",
-    1.074947,
+    1.045985,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2009-03",
-    1.084871,
+    1.055647,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2009-04",
-    1.112373,
+    1.082379,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2009-05",
-    1.085219,
+    1.055975,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2009-06",
-    1.068174,
+    1.039405,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2009-07",
-    1.078103,
+    1.048539,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2009-08",
-    1.021548,
+    0.994048,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2009-09",
-    1.028114,
+    1.000409,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2009-10",
-    1.006972,
+    0.979853,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2009-11",
-    1.011952,
+    0.984701,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2009-12",
-    1.046427,
+    1.018237,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2010-01",
-    1.01913,
+    0.991663,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2010-02",
-    1.030516,
+    1.002746,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2010-03",
-    1.055778,
+    1.027291,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2010-04",
-    1.09191,
+    1.062441,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2010-05",
-    1.135833,
+    1.105183,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2010-06",
-    1.229474,
+    1.196298,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2010-07",
-    1.158384,
+    1.127171,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2010-08",
-    1.168263,
+    1.136793,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2010-09",
-    1.172869,
+    1.141292,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2010-10",
-    1.148587,
+    1.117639,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2010-11",
-    1.206272,
+    1.173754,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2010-12",
-    1.177065,
+    1.145332,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2011-01",
-    1.107105,
+    1.077236,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2011-02",
-    1.111524,
+    1.081516,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2011-03",
-    1.125783,
+    1.095388,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2011-04",
-    1.123104,
+    1.092813,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2011-05",
-    1.136085,
+    1.10547,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2011-06",
-    1.170275,
+    1.138759,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2011-07",
-    1.220603,
+    1.187791,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2011-08",
-    1.225914,
+    1.193001,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2011-09",
-    1.194052,
+    1.162004,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2011-10",
-    1.248676,
+    1.215163,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2011-11",
-    1.227196,
+    1.194345,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2011-12",
-    1.168362,
+    1.137034,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2012-01",
-    1.258679,
+    1.224907,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2012-02",
-    1.322803,
+    1.287306,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2012-03",
-    1.314902,
+    1.27962,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2012-04",
-    1.252921,
+    1.219297,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2012-05",
-    1.228508,
+    1.195553,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2012-06",
-    1.160207,
+    1.12908,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2012-07",
-    1.148161,
+    1.117352,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2012-08",
-    1.147264,
+    1.116481,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2012-09",
-    1.19812,
+    1.165966,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2012-10",
-    1.207151,
+    1.174755,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2012-11",
-    1.203271,
+    1.170976,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2012-12",
-    1.225911,
+    1.193007,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2013-01",
-    1.271499,
+    1.237367,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2013-02",
-    1.307136,
+    1.272051,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2013-03",
-    1.286414,
+    1.251886,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2013-04",
-    1.290712,
+    1.256065,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2013-05",
-    1.301618,
+    1.266689,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2013-06",
-    1.286775,
+    1.252245,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2013-07",
-    1.297896,
+    1.263068,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2013-08",
-    1.305467,
+    1.270436,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2013-09",
-    1.326818,
+    1.291214,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2013-10",
-    1.338031,
+    1.302126,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2013-11",
-    1.442123,
+    1.403425,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2013-12",
-    1.334359,
+    1.298552,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2014-01",
-    1.33832,
+    1.302407,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2014-02",
-    1.36807,
+    1.331359,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2014-03",
-    1.439272,
+    1.40065,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2014-04",
-    1.434412,
+    1.395921,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2014-05",
-    1.492673,
+    1.452618,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2014-06",
-    1.484327,
+    1.444496,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2014-07",
-    1.490721,
+    1.450718,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2014-08",
-    1.492816,
+    1.452758,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2014-09",
-    1.495679,
+    1.455544,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2014-10",
-    1.526985,
+    1.486009,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2014-11",
-    1.557704,
+    1.515904,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2014-12",
-    1.541292,
+    1.499932,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2015-01",
-    1.625814,
+    1.582186,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2015-02",
-    1.569451,
+    1.527336,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2015-03",
-    1.545221,
+    1.503756,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2015-04",
-    1.564285,
+    1.522309,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2015-05",
-    1.496658,
+    1.456496,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2015-06",
-    1.471833,
+    1.432337,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2015-07",
-    1.469452,
+    1.43002,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2015-08",
-    1.448295,
+    1.409431,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2015-09",
-    1.511284,
+    1.47073,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2015-10",
-    1.524453,
+    1.483545,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2015-11",
-    1.501835,
+    1.461534,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2015-12",
-    1.440097,
+    1.401453,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2016-01",
-    1.430809,
+    1.392414,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2016-02",
-    1.455486,
+    1.416429,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2016-03",
-    1.472249,
+    1.432742,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2016-04",
-    1.53656,
+    1.495327,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2016-05",
-    1.508964,
+    1.468472,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2016-06",
-    1.622341,
+    1.578806,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2016-07",
-    1.618964,
+    1.575521,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2016-08",
-    1.622079,
+    1.578551,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2016-09",
-    1.631065,
+    1.587297,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2016-10",
-    1.685768,
+    1.640531,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2016-11",
-    1.614178,
+    1.570863,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2016-12",
-    1.656952,
+    1.612489,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2017-01",
-    1.64958,
+    1.605315,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2017-02",
-    1.690663,
+    1.645295,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2017-03",
-    1.780169,
+    1.732399,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2017-04",
-    1.718118,
+    1.672014,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2017-05",
-    1.755386,
+    1.708281,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2017-06",
-    1.731798,
+    1.685327,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2017-07",
-    1.728752,
+    1.682363,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2017-08",
-    1.708267,
+    1.662426,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2017-09",
-    1.691497,
+    1.646107,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2017-10",
-    1.660617,
+    1.616056,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2017-11",
-    1.646962,
+    1.602767,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2017-12",
-    1.652837,
+    1.608484,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2018-01",
-    1.684271,
+    1.639074,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2018-02",
-    1.702821,
+    1.657127,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2018-03",
-    1.700396,
+    1.654767,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2018-04",
-    1.683724,
+    1.638542,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2018-05",
-    1.630153,
+    1.586409,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2018-06",
-    1.595127,
+    1.552323,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2018-07",
-    1.599181,
+    1.556268,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2018-08",
-    1.534175,
+    1.493007,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2018-09",
-    1.547926,
+    1.506389,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2018-10",
-    1.673871,
+    1.628954,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2018-11",
-    1.700917,
+    1.655274,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2018-12",
-    1.710328,
+    1.664432,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2019-01",
-    1.755486,
+    1.708378,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2019-02",
-    1.742364,
+    1.695609,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2019-03",
-    1.692786,
+    1.647361,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2019-04",
-    1.681539,
+    1.636416,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2019-05",
-    1.662901,
+    1.618278,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2019-06",
-    1.615341,
+    1.571995,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2019-07",
-    1.644032,
+    1.599916,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2019-08",
-    1.577365,
+    1.535037,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2019-09",
-    1.594641,
+    1.55185,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2019-10",
-    1.60757,
+    1.564432,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2019-11",
-    1.664853,
+    1.620177,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2019-12",
-    1.626991,
+    1.583332,
     "design 2005-2019 (in-sample)"
    ],
    [
     "2020-01",
-    1.624936,
+    1.581332,
     "test 2020+ (backtest, evaluated once)"
    ],
    [
     "2020-02",
-    1.58939,
+    1.54674,
     "test 2020+ (backtest, evaluated once)"
    ],
    [
     "2020-03",
-    1.492054,
+    1.452016,
     "test 2020+ (backtest, evaluated once)"
    ],
    [
     "2020-04",
-    1.480063,
+    1.440346,
     "test 2020+ (backtest, evaluated once)"
    ],
    [
     "2020-05",
-    1.490574,
+    1.450575,
     "test 2020+ (backtest, evaluated once)"
    ],
    [
     "2020-06",
-    1.434229,
+    1.395742,
     "test 2020+ (backtest, evaluated once)"
    ],
    [
     "2020-07",
-    1.36157,
+    1.325033,
     "test 2020+ (backtest, evaluated once)"
    ],
    [
     "2020-08",
-    1.328705,
+    1.29305,
     "test 2020+ (backtest, evaluated once)"
    ],
    [
     "2020-09",
-    1.3489,
+    1.312703,
     "test 2020+ (backtest, evaluated once)"
    ],
    [
     "2020-10",
-    1.369202,
+    1.332461,
     "test 2020+ (backtest, evaluated once)"
    ],
    [
     "2020-11",
-    1.398815,
+    1.361278,
     "test 2020+ (backtest, evaluated once)"
    ],
    [
     "2020-12",
-    1.40079,
+    1.363201,
     "test 2020+ (backtest, evaluated once)"
    ],
    [
     "2021-01",
-    1.38373,
+    1.346598,
     "test 2020+ (backtest, evaluated once)"
    ],
    [
     "2021-02",
-    1.362031,
+    1.325482,
     "test 2020+ (backtest, evaluated once)"
    ],
    [
     "2021-03",
-    1.335024,
+    1.2992,
     "test 2020+ (backtest, evaluated once)"
    ],
    [
     "2021-04",
-    1.359425,
+    1.322945,
     "test 2020+ (backtest, evaluated once)"
    ],
    [
     "2021-05",
-    1.395633,
+    1.358183,
     "test 2020+ (backtest, evaluated once)"
    ],
    [
     "2021-06",
-    1.436539,
+    1.39799,
     "test 2020+ (backtest, evaluated once)"
    ],
    [
     "2021-07",
-    1.419715,
+    1.381618,
     "test 2020+ (backtest, evaluated once)"
    ],
    [
     "2021-08",
-    1.409625,
+    1.371798,
     "test 2020+ (backtest, evaluated once)"
    ],
    [
     "2021-09",
-    1.38519,
+    1.348019,
     "test 2020+ (backtest, evaluated once)"
    ],
    [
     "2021-10",
-    1.356556,
+    1.320154,
     "test 2020+ (backtest, evaluated once)"
    ],
    [
     "2021-11",
-    1.324658,
+    1.289112,
     "test 2020+ (backtest, evaluated once)"
    ],
    [
     "2021-12",
-    1.339246,
+    1.303309,
     "test 2020+ (backtest, evaluated once)"
    ],
    [
     "2022-01",
-    1.358057,
+    1.321615,
     "test 2020+ (backtest, evaluated once)"
    ],
    [
     "2022-02",
-    1.446947,
+    1.408119,
     "test 2020+ (backtest, evaluated once)"
    ],
    [
     "2022-03",
-    1.448104,
+    1.409246,
     "test 2020+ (backtest, evaluated once)"
    ],
    [
     "2022-04",
-    1.550584,
+    1.508975,
     "test 2020+ (backtest, evaluated once)"
    ],
    [
     "2022-05",
-    1.536756,
+    1.495519,
     "test 2020+ (backtest, evaluated once)"
    ],
    [
     "2022-06",
-    1.595598,
+    1.552781,
     "test 2020+ (backtest, evaluated once)"
    ],
    [
     "2022-07",
-    1.567832,
+    1.52576,
     "test 2020+ (backtest, evaluated once)"
    ],
    [
     "2022-08",
-    1.632857,
+    1.58904,
     "test 2020+ (backtest, evaluated once)"
    ],
    [
     "2022-09",
-    1.697026,
+    1.651487,
     "test 2020+ (backtest, evaluated once)"
    ],
    [
     "2022-10",
-    1.634061,
+    1.590212,
     "test 2020+ (backtest, evaluated once)"
    ],
    [
     "2022-11",
-    1.654539,
+    1.610141,
     "test 2020+ (backtest, evaluated once)"
    ],
    [
     "2022-12",
-    1.616105,
+    1.572738,
     "test 2020+ (backtest, evaluated once)"
    ],
    [
     "2023-01",
-    1.698487,
+    1.652909,
     "test 2020+ (backtest, evaluated once)"
    ],
    [
     "2023-02",
-    1.739058,
+    1.692391,
     "test 2020+ (backtest, evaluated once)"
    ],
    [
     "2023-03",
-    1.787216,
+    1.739257,
     "test 2020+ (backtest, evaluated once)"
    ],
    [
     "2023-04",
-    1.727817,
+    1.681452,
     "test 2020+ (backtest, evaluated once)"
    ],
    [
     "2023-05",
-    1.772247,
+    1.72469,
     "test 2020+ (backtest, evaluated once)"
    ],
    [
     "2023-06",
-    1.883449,
+    1.832908,
     "test 2020+ (backtest, evaluated once)"
    ],
    [
     "2023-07",
-    1.904988,
+    1.853869,
     "test 2020+ (backtest, evaluated once)"
    ],
    [
     "2023-08",
-    1.949911,
+    1.897586,
     "test 2020+ (backtest, evaluated once)"
    ],
    [
     "2023-09",
-    2.078101,
+    2.022337,
     "test 2020+ (backtest, evaluated once)"
    ],
    [
     "2023-10",
-    2.122052,
+    2.065109,
     "test 2020+ (backtest, evaluated once)"
    ],
    [
     "2023-11",
-    2.053343,
+    1.998243,
     "test 2020+ (backtest, evaluated once)"
    ],
    [
     "2023-12",
-    1.978805,
+    1.925706,
     "test 2020+ (backtest, evaluated once)"
    ],
    [
     "2024-01",
-    2.013083,
+    1.959064,
     "test 2020+ (backtest, evaluated once)"
    ],
    [
     "2024-02",
-    1.979352,
+    1.926237,
     "test 2020+ (backtest, evaluated once)"
    ],
    [
     "2024-03",
-    1.986015,
+    1.932722,
     "test 2020+ (backtest, evaluated once)"
    ],
    [
     "2024-04",
-    2.020285,
+    1.966072,
     "test 2020+ (backtest, evaluated once)"
    ],
    [
     "2024-05",
-    2.050147,
+    1.995133,
     "test 2020+ (backtest, evaluated once)"
    ],
    [
     "2024-06",
-    2.119042,
+    2.062179,
     "test 2020+ (backtest, evaluated once)"
    ],
    [
     "2024-07",
-    2.152736,
+    2.094969,
     "test 2020+ (backtest, evaluated once)"
    ],
    [
     "2024-08",
-    2.226953,
+    2.167195,
     "test 2020+ (backtest, evaluated once)"
    ],
    [
     "2024-09",
-    2.295022,
+    2.233437,
     "test 2020+ (backtest, evaluated once)"
    ],
    [
     "2024-10",
-    2.24827,
+    2.181697,
     "test 2020+ (backtest, evaluated once)"
    ],
    [
     "2024-11",
-    2.254051,
+    2.191843,
     "test 2020+ (backtest, evaluated once)"
    ],
    [
     "2024-12",
-    2.252057,
+    2.18001,
     "test 2020+ (backtest, evaluated once)"
    ],
    [
     "2025-01",
-    2.267541,
+    2.201995,
     "test 2020+ (backtest, evaluated once)"
    ],
    [
     "2025-02",
-    2.279724,
+    2.21198,
     "test 2020+ (backtest, evaluated once)"
    ],
    [
     "2025-03",
-    2.233575,
+    2.159686,
     "test 2020+ (backtest, evaluated once)"
    ],
    [
     "2025-04",
-    2.152489,
+    2.09795,
     "test 2020+ (backtest, evaluated once)"
    ],
    [
     "2025-05",
-    2.12722,
+    2.067521,
     "test 2020+ (backtest, evaluated once)"
    ],
    [
     "2025-06",
-    2.148566,
+    2.086427,
     "test 2020+ (backtest, evaluated once)"
    ],
    [
     "2025-07",
-    2.20117,
+    2.137006,
     "test 2020+ (backtest, evaluated once)"
    ],
    [
     "2025-08",
-    2.191392,
+    2.121625,
     "test 2020+ (backtest, evaluated once)"
    ],
    [
     "2025-09",
-    2.240004,
+    2.166636,
     "test 2020+ (backtest, evaluated once)"
    ],
    [
     "2025-10",
-    2.281849,
+    2.206215,
     "test 2020+ (backtest, evaluated once)"
    ],
    [
     "2025-11",
-    2.281079,
+    2.198082,
     "test 2020+ (backtest, evaluated once)"
    ],
    [
     "2025-12",
-    2.229734,
+    2.154615,
     "test 2020+ (backtest, evaluated once)"
    ],
    [
     "2026-01",
-    2.264431,
+    2.196076,
     "test 2020+ (backtest, evaluated once)"
    ],
    [
     "2026-02",
-    2.312827,
+    2.234276,
     "test 2020+ (backtest, evaluated once)"
    ],
    [
     "2026-03",
-    2.281664,
+    2.226083,
     "test 2020+ (backtest, evaluated once)"
    ],
    [
     "2026-04",
-    2.261637,
+    2.191031,
     "test 2020+ (backtest, evaluated once)"
    ],
    [
     "2026-05",
-    2.212107,
+    2.160329,
     "test 2020+ (backtest, evaluated once)"
    ],
    [
     "2026-06",
-    2.344028,
+    2.284269,
     "test 2020+ (backtest, evaluated once)"
    ],
    [
     "2026-07",
-    2.38156,
+    2.307083,
     "test 2020+ (backtest, evaluated once)"
    ],
    [
     "2026-08",
-    2.353803,
+    2.270148,
     "test 2020+ (backtest, evaluated once)"
    ],
    [
     "2026-09",
-    2.404726,
+    2.323044,
     "test 2020+ (backtest, evaluated once)"
    ],
    [
     "2026-10",
-    2.381056,
+    2.330989,
     "test 2020+ (backtest, evaluated once)"
+   ],
+   [
+    "2026-11",
+    2.404551,
+    "live paper trading (after freeze)"
    ]
   ],
-  "latest_sample": "test 2020+ (backtest, evaluated once)",
+  "latest_sample": "live paper trading (after freeze)",
   "note": "Monthly paper P&L of em-macro's frozen systematic strategy (carry, trend, value across 10 currencies and 13 bond positions), scaled to the book's starting capital from the book's first month. Its positions cover more countries than this book."
  }
 }
