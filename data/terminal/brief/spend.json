@@ -19,10 +19,10 @@
    }
   },
   "2026-12": {
-   "usd": 0.016011,
-   "calls": 6,
+   "usd": 0.020531,
+   "calls": 7,
    "by_role": {
-    "extraction": 0.012385,
+    "extraction": 0.016905,
     "assessments": 0.003626
    }
   }
@@ -1666,25 +1666,36 @@
    "cache_read": 0,
    "output": 10169,
    "usd": 0.004675
+  },
+  {
+   "at": "2026-12-04T11:49:53Z",
+   "role": "extraction",
+   "mode": "batch",
+   "input": 41003,
+   "cache_write_5m": 0,
+   "cache_write_1h": 0,
+   "cache_read": 0,
+   "output": 9879,
+   "usd": 0.00452
   }
  ],
  "cap_usd": 15.0,
  "expected_month_usd": {
-  "total_usd": 9.18,
+  "total_usd": 9.48,
   "cap_usd": 15.0,
-  "computed_on": "2026-12-03",
+  "computed_on": "2026-12-04",
   "breakdown": {
-   "extraction_daily_x30": 0.124,
-   "judgement_weekly_x4.3": 3.81,
-   "judgement_near_catalysts": 5.24,
+   "extraction_daily_x30": 0.121,
+   "judgement_weekly_x4.3": 3.75,
+   "judgement_near_catalysts": 5.61,
    "assessments_monthly": 0.004
   },
   "assumptions": {
-   "extraction_per_day_usd": 0.0041,
-   "judgement_per_week_usd": 0.887,
-   "catalyst_refresh_days_next_30": 8,
+   "extraction_per_day_usd": 0.004,
+   "judgement_per_week_usd": 0.872,
+   "catalyst_refresh_days_next_30": 9,
    "requests_per_weekly_judgement": 9,
-   "prefix_tokens": 48962,
+   "prefix_tokens": 47236,
    "batch_discount": 0.5,
    "output_tokens_per_judgement_request": 5000,
    "output_tokens_per_extraction": 8000
