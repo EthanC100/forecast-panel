@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T02:40:04Z",
+ "generated_at": "2026-12-05T03:54:07Z",
  "gauges": [
   {
    "id": "a",
@@ -1011,7 +1011,7 @@
       "source_id": "ExpectativasMercadoSelic/baseCalculo=0",
       "source_url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoSelic",
       "as_of": "2026-11-27",
-      "fetched_at": "2026-12-04T11:04:15Z",
+      "fetched_at": "2026-12-05T03:39:35Z",
       "frequency": "daily (business days)",
       "series": "br.focus.selic_meeting",
       "evidence": {
@@ -1043,7 +1043,7 @@
       "source_id": "ExpectativasMercadoAnuais/Resultado primário/baseCalculo=0",
       "source_url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais",
       "as_of": "2026-11-27",
-      "fetched_at": "2026-12-04T11:04:13Z",
+      "fetched_at": "2026-12-05T03:39:32Z",
       "frequency": "daily (business days)",
       "series": "br.focus.primary",
       "evidence": {
@@ -1076,7 +1076,7 @@
       "source_id": "SIE SR14139, SR14144, SR14142, SR14143, SR14146, SR14151, SR14149, SR14150 (median, sd, min, max for years t and t+1)",
       "source_url": "https://www.banxico.org.mx/SieInternet/consultaSerieGrafica.do?s=SR14139,SR14144,SR14142,SR14143,SR14146,SR14151,SR14149,SR14150,CF300,1",
       "as_of": "2026-11-01",
-      "fetched_at": "2026-12-04T11:05:51Z",
+      "fetched_at": "2026-12-05T03:41:17Z",
       "frequency": "monthly",
       "series": "mx.survey.inflation",
       "evidence": {
@@ -1188,7 +1188,7 @@
       "source_id": "CFTC contract 102741: TFF gpe5-46if + legacy 6dca-aqww",
       "source_url": "https://publicreporting.cftc.gov/resource/gpe5-46if.json",
       "as_of": "2026-12-01",
-      "fetched_at": "2026-12-05T02:39:54Z",
+      "fetched_at": "2026-12-05T03:41:58Z",
       "frequency": "weekly (Tuesday positions, released Friday)",
       "series": "br.cot.brl",
       "evidence": {
@@ -1218,7 +1218,7 @@
       "source_id": "CFTC contract 095741: TFF gpe5-46if + legacy 6dca-aqww",
       "source_url": "https://publicreporting.cftc.gov/resource/gpe5-46if.json",
       "as_of": "2026-12-01",
-      "fetched_at": "2026-12-05T02:39:56Z",
+      "fetched_at": "2026-12-05T03:42:00Z",
       "frequency": "weekly (Tuesday positions, released Friday)",
       "series": "mx.cot.mxn",
       "evidence": {
@@ -1426,12 +1426,12 @@
    "question": "Will France's 2027 budget law (loi de finances pour 2027) be promulgated by 31 December 2026?",
    "date": "2026-12-10",
    "days": 5,
-   "score": 0.117,
+   "score": 0.008,
    "signals": [
     {
      "signal": "market vs base rate",
-     "detail": "market 57% vs base rate 50%",
-     "strength": 0.23333333333333317,
+     "detail": "market 50% vs base rate 50%",
+     "strength": 0.016666666666666684,
      "badge": "untested",
      "hidden_market": true
     }

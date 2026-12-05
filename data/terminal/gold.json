@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-05T02:40:08Z",
+ "generated_at": "2026-12-05T03:54:11Z",
  "as_of": "2026-12-05",
  "prices": {
   "gold": {
-   "value": 3667.8999,
+   "value": 3820.1001,
    "date": "2026-12-04",
    "series": "gl.gold",
    "source": "Yahoo Finance chart data (COMEX front-month futures)",
@@ -12,16 +12,16 @@
    "frequency": "daily",
    "degraded": null,
    "unit": "USD per troy ounce",
-   "chg_1w_pct": 0.78,
-   "chg_1m_pct": -9.95,
-   "chg_1y_pct": -13.55,
-   "z_1y": -2.0,
+   "chg_1w_pct": 4.96,
+   "chg_1m_pct": -6.21,
+   "chg_1y_pct": -9.97,
+   "z_1y": -1.61,
    "high_1y": 5318.3999,
    "low_1y": 3515.3999,
    "history_from": "2000-08-29"
   },
   "silver": {
-   "value": 43.55,
+   "value": 46.5,
    "date": "2026-12-04",
    "series": "gl.silver",
    "source": "Yahoo Finance chart data (COMEX front-month futures)",
@@ -30,16 +30,16 @@
    "frequency": "daily",
    "degraded": null,
    "unit": "USD per troy ounce",
-   "chg_1w_pct": 0.89,
-   "chg_1m_pct": -16.44,
-   "chg_1y_pct": -23.39,
-   "z_1y": -1.91,
+   "chg_1w_pct": 7.72,
+   "chg_1m_pct": -10.78,
+   "chg_1y_pct": -18.2,
+   "z_1y": -1.69,
    "high_1y": 115.08,
    "low_1y": 40.052,
    "history_from": "2000-08-29"
   },
   "ratio": {
-   "value": 84.2,
+   "value": 82.2,
    "date": "2026-12-04",
    "meaning": "Ounces of silver one ounce of gold buys. It rises when investors prefer gold's safety to silver's industrial demand."
   }
@@ -48,17 +48,17 @@
   {
    "id": "real_yield",
    "name": "Real interest rates (US 10-year TIPS yield)",
-   "value": 2.91,
-   "date": "2026-12-02",
+   "value": 2.95,
+   "date": "2026-12-03",
    "unit": "%",
-   "chg_1m": 29,
+   "chg_1m": 30,
    "chg_unit": "bp",
    "series": "us.tips10",
    "source": "FRED API",
    "source_id": "FRED DFII10",
    "url": "https://api.stlouisfed.org/fred/series/observations?series_id=DFII10",
    "frequency": "daily",
-   "reading": "The 10-year real yield is 2.91%, up 29bp over the past month. Gold pays no interest, so a higher real yield raises the cost of holding it: rising real yields are a headwind for gold and falling ones a tailwind. gold-events finds the link is not stable: gold's sensitivity to real yields was near zero before 2013, strong in 2014-2021 and weaker now.",
+   "reading": "The 10-year real yield is 2.95%, up 30bp over the past month. Gold pays no interest, so a higher real yield raises the cost of holding it: rising real yields are a headwind for gold and falling ones a tailwind. gold-events finds the link is not stable: gold's sensitivity to real yields was near zero before 2013, strong in 2014-2021 and weaker now.",
    "finding_url": "https://github.com/EthanC100/gold-events#findings"
   },
   {

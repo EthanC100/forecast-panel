@@ -153,10 +153,16 @@
      695630.0,
      1.0062820752411484e-05,
      3.200350113697618e-06
+    ],
+    [
+     "2026-12-05",
+     7.0,
+     706011.0,
+     9.91485968348935e-06,
+     3.2197893535047498e-06
     ]
    ],
-   "last_success": "2026-12-03T21:39:19Z",
-   "error": "RuntimeError: GDELT kept returning its rate-limit notice"
+   "last_success": "2026-12-05T03:45:11Z"
   },
   "Banxico survey analysts": {
    "country": "MX",
@@ -537,7 +543,8 @@
      0.0001271160645879464
     ]
    ],
-   "last_success": "2026-12-03T21:42:57Z"
+   "last_success": "2026-12-03T21:42:57Z",
+   "error": "RuntimeError: GDELT kept returning its rate-limit notice"
   },
   "France budget \"National Assembly\"": {
    "country": "FR",
@@ -561,9 +568,16 @@
      695630.0,
      0.0001063783908112071,
      2.5234415284982657e-05
+    ],
+    [
+     "2026-12-05",
+     76.0,
+     706011.0,
+     0.00010764704799217009,
+     2.5248707880001276e-05
     ]
    ],
-   "last_success": "2026-12-03T21:44:46Z"
+   "last_success": "2026-12-05T03:50:32Z"
   },
   "Brazil budget Congress": {
    "country": "BR",
@@ -662,9 +676,10 @@
      5.295543353600375e-07
     ]
    ],
-   "last_success": "2026-12-03T21:46:17Z"
+   "last_success": "2026-12-03T21:46:17Z",
+   "error": "RuntimeError: GDELT kept returning its rate-limit notice"
   }
  },
- "updated_at": "2026-12-04T11:12:45Z",
+ "updated_at": "2026-12-05T03:53:58Z",
  "definition": "score = share of GDELT-monitored articles matching the event's keywords over the last 30 days / the same share over the last 12 months (1.0 = normal coverage); under-attended = importance 3, score < 0.5, 30+ days away"
 }
