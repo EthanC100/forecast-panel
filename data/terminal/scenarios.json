@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T11:12:49Z",
+ "generated_at": "2026-12-05T02:40:01Z",
  "asymmetry_rules": {
   "gap_pp": 15,
   "reward_risk": 2.0,
@@ -237,7 +237,7 @@
       "prob": 0.0,
       "question": "Moody's or S&P downgrades France by November 30, 2026?",
       "volume": 13268.651659000001,
-      "as_of": "2026-12-04T11:12:48Z",
+      "as_of": "2026-12-05T02:40:00Z",
       "url": null,
       "note": "Moody's or S&P by 30 Nov 2026; Moody's already reviewed on 23 Oct, so this is mostly S&P",
       "related": false,
@@ -352,7 +352,7 @@
     "source": "https://www.senat.fr/dossier-legislatif/pjlf2027.html",
     "importance": 3
    },
-   "days_to_event": 6,
+   "days_to_event": 5,
    "base_rate": {
     "kind": "budget_cycles",
     "reference_class": "Every French budget cycle in em-macro's calendar (budget laws for 2006-2026): was the budget law promulgated by 31 December, and did it need Article 49.3 or a special law? The subset since June 2022, when the government lost its majority, is shown separately.",
@@ -782,7 +782,7 @@
     "yes_is_good": true,
     "market_yes": 0.57,
     "market_source": "prediction market",
-    "days": 6,
+    "days": 5,
     "rules": {
      "gap_pp": 15,
      "reward_risk": 2.0,
@@ -801,7 +801,7 @@
       "why": "needs the gap first"
      },
      "timing": {
-      "value": 6,
+      "value": 5,
       "ok": false
      }
     },
@@ -831,7 +831,7 @@
     "source": "https://www.interieur.gouv.fr/Elections",
     "importance": 3
    },
-   "days_to_event": 142,
+   "days_to_event": 141,
    "base_rate": {
     "kind": "election_polls",
     "reference_class": "Final pre-vote polls in presidential run-offs: France 2012-2022, and all run-offs in em-macro's 13 countries. These are final polls; six months out the error is larger.",
@@ -1227,7 +1227,7 @@
     "yes_is_good": false,
     "market_yes": 0.4878,
     "market_source": "prediction market",
-    "days": 142,
+    "days": 141,
     "rules": {
      "gap_pp": 15,
      "reward_risk": 2.0,
@@ -1246,7 +1246,7 @@
       "why": "needs the gap first"
      },
      "timing": {
-      "value": 142,
+      "value": 141,
       "ok": true
      }
     },
@@ -1279,7 +1279,7 @@
     "source": "https://www12.senado.leg.br/radio/1/noticia/2026/01/05/posse-presidencial-em-2027-sera-em-5-de-janeiro-e-governadores-tomam-posse-no-dia-6",
     "importance": 3
    },
-   "days_to_event": 32,
+   "days_to_event": 31,
    "base_rate": {
     "kind": "none",
     "reference_class": null,
@@ -1597,7 +1597,7 @@
     "yes_is_good": true,
     "market_yes": null,
     "market_source": null,
-    "days": 32,
+    "days": 31,
     "rules": {
      "gap_pp": 15,
      "reward_risk": 2.0,
@@ -1616,7 +1616,7 @@
       "why": "needs the gap first"
      },
      "timing": {
-      "value": 32,
+      "value": 31,
       "ok": true
      }
     },
@@ -1668,7 +1668,7 @@
     "source": "https://www.ine.mx/",
     "importance": 3
    },
-   "days_to_event": 184,
+   "days_to_event": 183,
    "base_rate": {
     "kind": "election_polls",
     "reference_class": "Mexico's midterm legislative elections in em-macro (2009, 2015, 2021): final-poll leader vs result. In 2021 the governing coalition kept its majority but lost two-thirds.",
@@ -1981,7 +1981,7 @@
     "yes_is_good": false,
     "market_yes": null,
     "market_source": null,
-    "days": 184,
+    "days": 183,
     "rules": {
      "gap_pp": 15,
      "reward_risk": 2.0,
@@ -2000,8 +2000,8 @@
       "why": "needs the gap first"
      },
      "timing": {
-      "value": 184,
-      "ok": false
+      "value": 183,
+      "ok": true
      }
     },
     "flag": false
@@ -2030,7 +2030,7 @@
     "source": "https://ustr.gov/sites/default/files/files/agreements/FTA/USMCA/Text/34-Final-Provisions.pdf",
     "importance": 3
    },
-   "days_to_event": 209,
+   "days_to_event": 208,
    "base_rate": {
     "kind": "none",
     "reference_class": null,
@@ -2247,7 +2247,7 @@
     "yes_is_good": true,
     "market_yes": null,
     "market_source": null,
-    "days": 209,
+    "days": 208,
     "rules": {
      "gap_pp": 15,
      "reward_risk": 2.0,
@@ -2266,7 +2266,7 @@
       "why": "needs the gap first"
      },
      "timing": {
-      "value": 209,
+      "value": 208,
       "ok": false
      }
     },

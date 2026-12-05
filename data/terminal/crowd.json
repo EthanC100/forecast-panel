@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T11:12:50Z",
+ "generated_at": "2026-12-05T02:40:04Z",
  "gauges": [
   {
    "id": "a",
@@ -1166,10 +1166,10 @@
     {
      "country": "BR",
      "label": "BRL futures, leveraged funds",
-     "as_of": "2026-11-24",
-     "net": 23952,
-     "net_pct_oi": 18.3,
-     "percentile": 96.2,
+     "as_of": "2026-12-01",
+     "net": 24854,
+     "net_pct_oi": 22.1,
+     "percentile": 97.4,
      "extreme": true,
      "crowded": "long BRL",
      "catalysts_30d": [
@@ -1187,8 +1187,8 @@
       "source": "CFTC Commitments of Traders",
       "source_id": "CFTC contract 102741: TFF gpe5-46if + legacy 6dca-aqww",
       "source_url": "https://publicreporting.cftc.gov/resource/gpe5-46if.json",
-      "as_of": "2026-11-24",
-      "fetched_at": "2026-12-04T11:06:43Z",
+      "as_of": "2026-12-01",
+      "fetched_at": "2026-12-05T02:39:54Z",
       "frequency": "weekly (Tuesday positions, released Friday)",
       "series": "br.cot.brl",
       "evidence": {
@@ -1200,10 +1200,10 @@
     {
      "country": "MX",
      "label": "MXN futures, leveraged funds",
-     "as_of": "2026-11-24",
-     "net": 56317,
-     "net_pct_oi": 18.3,
-     "percentile": 55.8,
+     "as_of": "2026-12-01",
+     "net": 59153,
+     "net_pct_oi": 18.9,
+     "percentile": 56.4,
      "extreme": false,
      "crowded": null,
      "catalysts_30d": [
@@ -1217,8 +1217,8 @@
       "source": "CFTC Commitments of Traders",
       "source_id": "CFTC contract 095741: TFF gpe5-46if + legacy 6dca-aqww",
       "source_url": "https://publicreporting.cftc.gov/resource/gpe5-46if.json",
-      "as_of": "2026-11-24",
-      "fetched_at": "2026-12-04T11:06:45Z",
+      "as_of": "2026-12-01",
+      "fetched_at": "2026-12-05T02:39:56Z",
       "frequency": "weekly (Tuesday positions, released Friday)",
       "series": "mx.cot.mxn",
       "evidence": {
@@ -1387,7 +1387,7 @@
    "title": "Brazil 2027: fiscal-framework credibility",
    "question": "By 31 March 2027, will Brazil keep its 2027 primary-balance target at +0.5% of GDP and the LC 200/2023 spending rule unchanged, with no bill sent to Congress to change either?",
    "date": "2027-01-05",
-   "days": 32,
+   "days": 31,
    "score": 0.75,
    "signals": [
     {
@@ -1405,11 +1405,27 @@
    ]
   },
   {
+   "scenario": "mx-midterms-2027",
+   "title": "Mexico midterms, 6 Jun 2027",
+   "question": "Will Morena and its allies (PVEM, PT) hold at least two-thirds of the Chamber of Deputies (334 of 500 seats) after the 6 June 2027 election?",
+   "date": "2027-06-06",
+   "days": 183,
+   "score": 0.3,
+   "signals": [
+    {
+     "signal": "forced-flow threshold",
+     "detail": "Investment-grade index eligibility (middle rating BBB- or better): 1 notch (Fitch) and 1 notch (Moody's) cuts take the middle rating to junk",
+     "strength": 1.0,
+     "badge": "context"
+    }
+   ]
+  },
+  {
    "scenario": "fr-budget-2027",
    "title": "France 2027 budget and the Article 47 deadline",
    "question": "Will France's 2027 budget law (loi de finances pour 2027) be promulgated by 31 December 2026?",
    "date": "2026-12-10",
-   "days": 6,
+   "days": 5,
    "score": 0.117,
    "signals": [
     {
@@ -1426,7 +1442,7 @@
    "title": "France 2027 presidential election",
    "question": "Will the Rassemblement National's candidate (Marine Le Pen or Jordan Bardella) win the 2027 French presidential election?",
    "date": "2027-04-25",
-   "days": 142,
+   "days": 141,
    "score": 0,
    "signals": []
   }
