@@ -1,15 +1,15 @@
 {
- "date": "2026-12-04",
- "generated_at": "2026-12-04T11:47:49Z",
+ "date": "2026-12-05",
+ "generated_at": "2026-12-05T04:46:26Z",
  "snapshot": {
-  "items": 204,
+  "items": 216,
   "counts": {
    "assessment": 4,
    "consensus": 26,
    "data": 26,
    "event": 37,
    "evidence_badge": 7,
-   "headline": 28,
+   "headline": 40,
    "market": 50,
    "model": 1,
    "policy": 8,
@@ -64,64 +64,64 @@
    },
    {
     "source": "GDELT FR",
-    "ok": false,
-    "n": 0,
-    "error": "GDELT kept returning its rate-limit notice"
-   },
-   {
-    "source": "GDELT BR",
-    "ok": false,
-    "n": 0,
-    "error": "GDELT kept returning its rate-limit notice"
-   },
-   {
-    "source": "GDELT MX",
     "ok": true,
     "n": 8,
     "error": null
    },
    {
+    "source": "GDELT BR",
+    "ok": true,
+    "n": 5,
+    "error": null
+   },
+   {
+    "source": "GDELT MX",
+    "ok": true,
+    "n": 6,
+    "error": null
+   },
+   {
     "source": "GDELT US",
-    "ok": false,
-    "n": 0,
-    "error": "GDELT kept returning its rate-limit notice"
+    "ok": true,
+    "n": 1,
+    "error": null
    }
   ],
   "notes": [],
-  "prev_date": "2026-12-03"
+  "prev_date": "2026-12-04"
  },
  "status": "ok",
  "mode": "full",
  "verified": false,
  "problems": [
-  "BR developments: Fact 6: number 40.1 is not a snapshot value",
-  "BR developments: Fact 6: number 6.4 is not a snapshot value"
+  "BR developments: Fact 8: number 40.1 is not a snapshot value",
+  "BR developments: Fact 8: number 6.4 is not a snapshot value"
  ],
  "top": [
   {
-   "text": "Gold fell to 3667.9 USD per troy ounce on 4 Dec, down 103 (2.73%) from 3770.9, while the US 10-year real yield rose to 2.91% and the Geopolitical Risk index rose to 136.601.",
+   "text": "Gold rose to 3820.1 USD per ounce on 2026-12-04 (up 1.3% on the day and 4.96% over the week), and silver rose to 46.5 USD per ounce.",
    "source_ids": [
     "s:gl.gold",
-    "s:us.tips10",
-    "s:gl.gpr"
+    "s:gl.silver"
    ],
    "ok": true,
    "problems": []
   },
   {
-   "text": "Brazil's DI-proxy rates fell over the week, with the Jan-29 proxy at 13.81% down 78 bp from 14.59% a week earlier, while USD/BRL PTAX rose to 5.6065 on 3 Dec.",
+   "text": "The USD/BRL PTAX sell rate rose to 5.6934 on 2026-12-04 from 5.6065 at the last brief, and the Brazil leveraged-fund BRL net long is at the 97.4th percentile (flagged extreme).",
    "source_ids": [
-    "s:br.di.f29.proxy",
-    "s:br.usdbrl.ptax"
+    "s:br.usdbrl.ptax",
+    "cot:br.cot.brl"
    ],
    "ok": true,
    "problems": []
   },
   {
-   "text": "The French 2027 budget faces a 10 Dec Article 47 deadline, with Polymarket giving 57.0% that France passes a national budget by 31 Dec, down 1.5 pp since the last brief.",
+   "text": "French budget markets moved after the 2027 budget bill's 10 December Article 47 deadline: Polymarket's 'France passes a budget by 31 December' fell 7.5 points to 49.5% and Kalshi's 'Article 49.3 used' rose 13 points to 71%.",
    "source_ids": [
-    "ev:2026-12-10-fr-budget-plf-2027-article-47-70-day-deadline",
-    "pm:1722538"
+    "pm:1722538",
+    "ks:KXFRANCE493-27JAN01",
+    "ev:2026-12-10-fr-budget-plf-2027-article-47-70-day-deadline"
    ],
    "ok": true,
    "problems": []
@@ -129,9 +129,33 @@
  ],
  "facts": [
   {
-   "text": "The Selic target rate is unchanged at 13.75% p.a., with the next Copom decision on 8-9 Dec.",
+   "text": "The Banco Central decreed extrajudicial liquidation of Conta Pronta Instituição de Pagamento Ltda and of an SCMEPP and an SCD on 2026-12-04.",
    "source_ids": [
-    "s:br.selic.target",
+    "h:c1a8f5dd",
+    "h:a632ed0c"
+   ],
+   "kind": "central_bank",
+   "ok": true,
+   "problems": [],
+   "country": "BR",
+   "region": "BR"
+  },
+  {
+   "text": "The BCB approved changes to the Brazilian Payment System rules and published its Financial Stability Survey (PEF) on 2026-12-03.",
+   "source_ids": [
+    "h:be9055f1",
+    "h:fea978a9"
+   ],
+   "kind": "central_bank",
+   "ok": true,
+   "problems": [],
+   "country": "BR",
+   "region": "BR"
+  },
+  {
+   "text": "The Copom decision on 8-9 December has a Focus survey median of 13.75% for the next Copom, with the dispersion percentile at 37.5 against the last survey before each of the previous 40 meetings.",
+   "source_ids": [
+    "disp:1",
     "ev:2026-12-09-br-copom-decision-8-9-dec"
    ],
    "kind": "central_bank",
@@ -141,9 +165,10 @@
    "region": "BR"
   },
   {
-   "text": "USD/BRL PTAX (sell) was 5.6065 on 3 Dec, up 0.0153 (0.27%) from 5.5912 the previous day.",
+   "text": "Kalshi prices 95% for exactly 5 Brazilian rate cuts in 2026 and 1% for 7 or more cuts.",
    "source_ids": [
-    "s:br.usdbrl.ptax"
+    "ks:KXBRRATECUT-27JAN01-E5",
+    "ks:KXBRRATECUT-27JAN01-T7"
    ],
    "kind": "market",
    "ok": true,
@@ -152,10 +177,9 @@
    "region": "BR"
   },
   {
-   "text": "Degraded proxy: DI Jan-29 (Tesouro LTN) was 13.81% on 3 Dec, up 10 bp from 13.71% at the last brief; DI Jan-31 was 14.14%, up 9 bp from 14.05%; DI Jan-27 was 13.6%, up 1 bp from 13.59%.",
+   "text": "The DI Jan-29 proxy rose to 13.81% from 13.71% and the DI Jan-27 proxy to 13.6% from 13.59% on 2026-12-03 (degraded: Tesouro LTN yields used in place of DI rates).",
    "source_ids": [
     "s:br.di.f29.proxy",
-    "s:br.di.f31.proxy",
     "s:br.di.f27.proxy"
    ],
    "kind": "market",
@@ -165,7 +189,7 @@
    "region": "BR"
   },
   {
-   "text": "The longest fixed-rate Tesouro bond (Prefixado, 10y proxy) was 14.33%, up 3 bp from 14.3% at the last brief; the longest IPCA+ bond was 7.22%, up 1 bp from 7.21%.",
+   "text": "The Tesouro longest fixed-rate bond yield rose to 14.33% from 14.3% and the longest IPCA+ bond yield to 7.22% from 7.21% on 2026-12-03.",
    "source_ids": [
     "s:br.td.pre_longest",
     "s:br.td.ipca_longest"
@@ -177,20 +201,20 @@
    "region": "BR"
   },
   {
-   "text": "Leveraged funds' net long BRL futures position was 23952 contracts on 24 Nov (18.3% of open interest), at the 96.2 percentile and flagged extreme.",
+   "text": "The 2027 budget bill (PLOA) puts the target-counted result at a surplus of R$83.4 billion (0.6% of GDP) against a R$73.2 billion (0.5% of GDP) target, while IFI assesses the margin as thinner and the vote is expected by 17 December.",
    "source_ids": [
-    "cot:br.cot.brl"
+    "pol:br-fiscal-framework",
+    "ev:2026-12-17-br-2027-budget-ploa-vote-in-congress"
    ],
-   "kind": "data",
+   "kind": "fiscal",
    "ok": true,
    "problems": [],
    "country": "BR",
    "region": "BR"
   },
   {
-   "text": "Fiscal: IFI says the 2027 budget bill (PLOA) reaches an effective primary surplus of R$18.6 billion (0.1% of GDP), and its Nov report says measures added after submission add R$40.1 billion of spending and cut revenue by R$6.4 billion.",
+   "text": "IFI's November report says measures added after submission add R$40.1 billion in spending and cut revenue by R$6.4 billion.",
    "source_ids": [
-    "pol:br-ploa-2027",
     "fa:ifi"
    ],
    "kind": "fiscal",
@@ -203,77 +227,19 @@
    "region": "BR"
   },
   {
-   "text": "The government says the 2027 budget bill puts the target-counted result at a surplus of R$83.4 billion (0.6% of GDP), above the 0.5% target; IFI's scenario gives R$0.9 billion.",
+   "text": "Focus 2027 Selic year-end median is 13.0% with a range of 10.75% to 15.0%, and the Focus 2026 inflation median is 5.17%.",
    "source_ids": [
-    "pol:br-fiscal-framework"
+    "fc:BR.policy_rate.2027",
+    "fc:BR.inflation.2026"
    ],
-   "kind": "fiscal",
+   "kind": "data",
    "ok": true,
    "problems": [],
    "country": "BR",
    "region": "BR"
   },
   {
-   "text": "The Banco Central announced extrajudicial liquidation of Conta Pronta Instituição de Pagamento Ltda and of an SCMEPP and an SCD.",
-   "source_ids": [
-    "h:c1a8f5dd",
-    "h:a632ed0c"
-   ],
-   "kind": "political",
-   "ok": true,
-   "problems": [],
-   "country": "BR",
-   "region": "BR"
-  },
-  {
-   "text": "The BCB published its Financial Stability Survey (PEF) and approved changes to Brazilian Payment System rules on 3 Dec, and released the minutes of the 67th Comef meeting on 2 Dec.",
-   "source_ids": [
-    "h:fea978a9",
-    "h:be9055f1",
-    "h:525251f1"
-   ],
-   "kind": "central_bank",
-   "ok": true,
-   "problems": [],
-   "country": "BR",
-   "region": "BR"
-  },
-  {
-   "text": "USTR published a statement on 2 Dec praising proposed modifications to the Section 301 action on Brazil.",
-   "source_ids": [
-    "h:09c1be82"
-   ],
-   "kind": "political",
-   "ok": true,
-   "problems": [],
-   "country": "BR",
-   "region": "BR"
-  },
-  {
-   "text": "Polymarket odds that Alexandre de Moraes is out as Supreme Court Justice are 1.8%, up 0.2 pp from 1.6% at the last brief.",
-   "source_ids": [
-    "pm:1544795"
-   ],
-   "kind": "political",
-   "ok": true,
-   "problems": [],
-   "country": "BR",
-   "region": "BR"
-  },
-  {
-   "text": "Kalshi odds of exactly 5 Brazil rate cuts in 2026 are 95.0%, and 7 or more cuts 2.0%.",
-   "source_ids": [
-    "ks:KXBRRATECUT-27JAN01-E5",
-    "ks:KXBRRATECUT-27JAN01-T7"
-   ],
-   "kind": "market",
-   "ok": true,
-   "problems": [],
-   "country": "BR",
-   "region": "BR"
-  },
-  {
-   "text": "Kalshi odds for the Lula, Eizenkot and Democrats combination are 89.0%, up 1.0 pp from 88.0% at the last brief.",
+   "text": "Kalshi's Brazil leader-combination market 'Lula, Eizenkot, Democrats' rose 1 point to 90%.",
    "source_ids": [
     "ks:KXBRISRAELSENCOMBO-27OCT-LULA-GEIZ-D"
    ],
@@ -284,20 +250,18 @@
    "region": "BR"
   },
   {
-   "text": "Upcoming: the Senate must set the CBS reference rate by 15 Dec 2026, and the 2027 budget (PLOA) is expected to be voted in Congress on 17 Dec (date estimated).",
+   "text": "The USTR published on 2026-12-02 a statement on proposed modifications to the Section 301 action regarding Brazil.",
    "source_ids": [
-    "ev:2026-12-15-br-senate-deadline-to-set-the-cbs-reference-rate",
-    "ev:2026-12-17-br-2027-budget-ploa-vote-in-congress",
-    "pol:br-consumption-tax"
+    "h:09c1be82"
    ],
-   "kind": "fiscal",
+   "kind": "political",
    "ok": true,
    "problems": [],
    "country": "BR",
    "region": "BR"
   },
   {
-   "text": "The Banxico target rate is unchanged at 6.25% p.a.; TIIE 28-day was 6.5147% on 4 Dec, down 4 bp from 6.5549%.",
+   "text": "Banxico's policy target rate stayed at 6.25% on 2026-12-05, and the TIIE 28-day fell 6 bp to 6.4544% on 2026-12-07.",
    "source_ids": [
     "s:mx.policy.target",
     "s:mx.tiie28"
@@ -309,42 +273,20 @@
    "region": "MX"
   },
   {
-   "text": "USD/MXN FIX was 19.6772 on 3 Dec, up 0.0645 (0.33%) from 19.6127.",
-   "source_ids": [
-    "s:mx.usdmxn.fix"
-   ],
-   "kind": "market",
-   "ok": true,
-   "problems": [],
-   "country": "MX",
-   "region": "MX"
-  },
-  {
-   "text": "The 10-year Mbono auction yield (context) was 9.28% on 19 Nov, up 3 bp from 9.25% on 22 Oct.",
-   "source_ids": [
-    "s:mx.mbono10y.auction"
-   ],
-   "kind": "market",
-   "ok": true,
-   "problems": [],
-   "country": "MX",
-   "region": "MX"
-  },
-  {
-   "text": "Leveraged funds' net long MXN futures position was 56317 contracts on 24 Nov (18.3% of open interest), at the 55.8 percentile and not flagged extreme.",
-   "source_ids": [
-    "cot:mx.cot.mxn"
-   ],
-   "kind": "data",
-   "ok": true,
-   "problems": [],
-   "country": "MX",
-   "region": "MX"
-  },
-  {
-   "text": "SHCP published Comunicado 98 on a seventh 2026 domestic refinancing operation, and Comunicado 97 on public finances and public debt to October 2026.",
+   "text": "The SHCP published Comunicado No. 98 on a seventh local-market refinancing operation of 2026 and a fifth simultaneous auction of Bondes G and Bono S, on 2026-12-01 and 2026-12-04.",
    "source_ids": [
     "h:57e0d7c3",
+    "h:491c2690"
+   ],
+   "kind": "fiscal",
+   "ok": true,
+   "problems": [],
+   "country": "MX",
+   "region": "MX"
+  },
+  {
+   "text": "The SHCP published public finance and public debt figures to October 2026 on 2026-11-30.",
+   "source_ids": [
     "h:3ee261e9"
    ],
    "kind": "fiscal",
@@ -354,7 +296,7 @@
    "region": "MX"
   },
   {
-   "text": "The 2027 economic package, per IMCO, projects the RFSP deficit falling from 4.1% of GDP in 2026 to 3.9% in 2027, with 2027 growth of 1.5% to 2.5%.",
+   "text": "The 2027 economic package presented to the Chamber of Deputies sets a RFSP deficit of 3.9% of GDP in 2027 and a debt level of 55% of GDP, according to IMCO.",
    "source_ids": [
     "pol:mx-paquete-2027"
    ],
@@ -365,55 +307,35 @@
    "region": "MX"
   },
   {
-   "text": "IMCO says the 2027 package still includes 81.1 billion pesos of capital contributions to Pemex.",
+   "text": "Kalshi prices Morena at 86% to win the most Chamber of Deputies seats, and Polymarket prices the PAN at 70.5% to win the second most.",
    "source_ids": [
-    "pol:mx-pemex"
+    "ks:KXMEXICODEPUTIES-27-MORENA",
+    "pm:2325445"
    ],
-   "kind": "fiscal",
+   "kind": "market",
    "ok": true,
    "problems": [],
    "country": "MX",
    "region": "MX"
   },
   {
-   "text": "Congress approved moving the second judicial election from 2027 to June 2028, and the change has been sent to state legislatures.",
+   "text": "Polymarket's 'USMCA extended in 2026' is at 2.9%, down 0.2 points since the last brief, and Kalshi's 'Formal 16-year extension' is at 3.0%.",
    "source_ids": [
-    "pol:mx-judicial-reform"
-   ],
-   "kind": "political",
-   "ok": true,
-   "problems": [],
-   "country": "MX",
-   "region": "MX"
-  },
-  {
-   "text": "Polymarket odds that PAN wins the second most seats in the 2027 legislative election are 70.5%, up 0.5 pp from 70.0%; odds that Morena wins the most seats are 85.0%.",
-   "source_ids": [
-    "pm:2325445",
-    "pm:2271403"
-   ],
-   "kind": "political",
-   "ok": true,
-   "problems": [],
-   "country": "MX",
-   "region": "MX"
-  },
-  {
-   "text": "Kalshi odds of a US-Mexico interim agreement in 2026 are 38.0%, a new market since the last brief; odds of a formal 16-year USMCA extension are 3.0%.",
-   "source_ids": [
-    "ks:KXUSMCAOUTCOMES-27-USMEX",
+    "pm:2761052",
     "ks:KXUSMCAOUTCOMES-27-16Y"
    ],
-   "kind": "political",
+   "kind": "market",
    "ok": true,
    "problems": [],
    "country": "MX",
    "region": "MX"
   },
   {
-   "text": "A GDELT headline from theconservativetreehouse.com (not an official source) says a US-Mexico bilateral trade deal is closer.",
+   "text": "Headlines on 2026-12-04 include a Lawmakers' deal on a Chinese vehicle ban and a statement that Mexico concluded its Pacific Alliance pro tempore presidency with integration agreements.",
    "source_ids": [
-    "h:ade94d94"
+    "h:6dfa0b35",
+    "h:425dc78b",
+    "h:bef62f05"
    ],
    "kind": "political",
    "ok": true,
@@ -422,33 +344,10 @@
    "region": "MX"
   },
   {
-   "text": "Non-official GDELT headlines report car bombs and explosions in Zacatecas and other north-central states amid a cartel turf war on 2 Dec.",
+   "text": "The 2027 budget bills (PLF and PLFSS 2027) are before Parliament, and the HCFP projects the deficit falling from 5.4% of GDP in 2026 to 5.0% in 2027 with growth of 1.0%.",
    "source_ids": [
-    "h:1ead4f3d",
-    "h:71aacec7"
-   ],
-   "kind": "political",
-   "ok": true,
-   "problems": [],
-   "country": "MX",
-   "region": "MX"
-  },
-  {
-   "text": "A GDELT headline from hanfordsentinel.com (not an official source) says Trump auto tariffs are on pace to exceed 100 billion dollars in charges by year end.",
-   "source_ids": [
-    "h:d67a05b6"
-   ],
-   "kind": "political",
-   "ok": true,
-   "problems": [],
-   "country": "MX",
-   "region": "MX"
-  },
-  {
-   "text": "The 2027 budget bills (PLF and PLFSS) face the Article 47 70-day deadline on 10 Dec 2026; the HCFP assessment projects the deficit falling from 5.4% of GDP in 2026 to 5.0% in 2027 and growth of 1.0% in 2027.",
-   "source_ids": [
-    "ev:2026-12-10-fr-budget-plf-2027-article-47-70-day-deadline",
-    "pol:fr-budget-2027"
+    "pol:fr-budget-2027",
+    "fa:hcfp"
    ],
    "kind": "fiscal",
    "ok": true,
@@ -457,23 +356,22 @@
    "region": "FR"
   },
   {
-   "text": "Polymarket odds that France passes a national budget by 31 Dec are 57.0%, down 1.5 pp from 58.5%; Kalshi odds of enacting the 2027 budget in 2026 are 55.0%, up 4.0 pp from 51.0%; Kalshi odds of a 49.3 budget in 2026 are 58.0%.",
+   "text": "The Article 47 70-day deadline for the 2027 budget falls on 10 December 2026, and the KBRA sovereign rating review for France is on 11 December 2026.",
    "source_ids": [
-    "pm:1722538",
-    "ks:KXFRANCEBUDGET-27JAN01",
-    "ks:KXFRANCE493-27JAN01"
+    "ev:2026-12-10-fr-budget-plf-2027-article-47-70-day-deadline",
+    "ev:2026-12-11-fr-kbra-sovereign-rating-review-france"
    ],
-   "kind": "political",
+   "kind": "fiscal",
    "ok": true,
    "problems": [],
    "country": "FR",
    "region": "FR"
   },
   {
-   "text": "Degraded monthly proxy: the France-Germany 10-year spread was 147.4 bp in October, up from 96.7 bp in September; the France 10-year yield was 4.89% in October, up from 4.44%.",
+   "text": "Polymarket's budget-by-31-December market fell 7.5 points to 49.5%, and Kalshi's 'enact 2027 budget in 2026' fell 4 points to 51%.",
    "source_ids": [
-    "s:fr.spread.oat_bund.ecb_m",
-    "s:fr.oat10y.ecb_m"
+    "pm:1722538",
+    "ks:KXFRANCEBUDGET-27JAN01"
    ],
    "kind": "market",
    "ok": true,
@@ -482,7 +380,43 @@
    "region": "FR"
   },
   {
-   "text": "The German 10-year Bund yield was 3.32% on 3 Dec, down 6 bp from 3.38%.",
+   "text": "Polymarket's Marine Le Pen 2027 presidential winner market is at 45.6%, down 1.9 points since the last brief, and Lisnard is at 31.4%, up 3.7 points.",
+   "source_ids": [
+    "pm:679018",
+    "pm:679022"
+   ],
+   "kind": "market",
+   "ok": true,
+   "problems": [],
+   "country": "FR",
+   "region": "FR"
+  },
+  {
+   "text": "Kalshi's Le Pen winner market is at 48.0%, down 2 points, and its Lisnard market is at 31.0%, up 4 points since the last brief.",
+   "source_ids": [
+    "ks:KXFRENCHPRES-27-MLEP",
+    "ks:KXFRENCHPRES-27-DLIS"
+   ],
+   "kind": "market",
+   "ok": true,
+   "problems": [],
+   "country": "FR",
+   "region": "FR"
+  },
+  {
+   "text": "The France-Germany 10-year spread (monthly ECB) was 147.4 bp in October 2026 against 96.7 bp in September, and the France 10-year monthly average yield was 4.89% against 4.44%.",
+   "source_ids": [
+    "s:fr.spread.oat_bund.ecb_m",
+    "s:fr.oat10y.ecb_m"
+   ],
+   "kind": "data",
+   "ok": true,
+   "problems": [],
+   "country": "FR",
+   "region": "FR"
+  },
+  {
+   "text": "The Bund 10-year yield was 3.29% on 2026-12-04, down 3 bp from 3.32%.",
    "source_ids": [
     "s:de.bund10y"
    ],
@@ -493,7 +427,22 @@
    "region": "FR"
   },
   {
-   "text": "The HCFP judged the 2026 public finance forecasts in the end-of-year finance bill fragile, and said debt is set to reach 119.4% of GDP.",
+   "text": "The Assemblée nationale published sitting reports for 1, 3 and 4 December 2026.",
+   "source_ids": [
+    "h:bc48b6ca",
+    "h:67356d38",
+    "h:123163de",
+    "h:9880dc86",
+    "h:e61d7a16"
+   ],
+   "kind": "political",
+   "ok": true,
+   "problems": [],
+   "country": "FR",
+   "region": "FR"
+  },
+  {
+   "text": "The HCFP's November opinion calls the 2026 public finance forecasts fragile and puts debt at 119.4% of GDP.",
    "source_ids": [
     "fa:hcfp"
    ],
@@ -504,46 +453,10 @@
    "region": "FR"
   },
   {
-   "text": "The 2026 social-security financing law suspended the 2023 pension reform until 1 Jan 2028, and the 2027 bill proposes freezing basic pensions except the lowest.",
-   "source_ids": [
-    "pol:fr-pensions"
-   ],
-   "kind": "fiscal",
-   "ok": true,
-   "problems": [],
-   "country": "FR",
-   "region": "FR"
-  },
-  {
-   "text": "Polymarket odds that Marine Le Pen wins the 2027 presidential election are 47.5%, down 0.3 pp from 47.8%; David Lisnard is at 27.7%, up 0.9 pp from 26.8%.",
-   "source_ids": [
-    "pm:679018",
-    "pm:679022"
-   ],
-   "kind": "political",
-   "ok": true,
-   "problems": [],
-   "country": "FR",
-   "region": "FR"
-  },
-  {
-   "text": "Kalshi odds for the next French presidential winner are 50.0% for Marine Le Pen, up 1.0 pp from 49.0%, and 27.0% for David Lisnard, down 1.0 pp from 28.0%.",
-   "source_ids": [
-    "ks:KXFRENCHPRES-27-MLEP",
-    "ks:KXFRENCHPRES-27-DLIS"
-   ],
-   "kind": "political",
-   "ok": true,
-   "problems": [],
-   "country": "FR",
-   "region": "FR"
-  },
-  {
-   "text": "Consensus (1 Dec, IMF, OECD and European Commission): 2026 HICP inflation median 2.5%, 2026 real GDP growth median 0.36%, and 2026 general government balance median -5.47% of GDP.",
+   "text": "The euro-area consensus for French 2026 HICP inflation has a median of 2.5% and 2027 has a median of 2.72%.",
    "source_ids": [
     "fc:FR.inflation.2026",
-    "fc:FR.gdp.2026",
-    "fc:FR.balance.2026"
+    "fc:FR.inflation.2027"
    ],
    "kind": "data",
    "ok": true,
@@ -552,22 +465,7 @@
    "region": "FR"
   },
   {
-   "text": "The National Assembly published sitting reports for 19 Nov, 24 Nov, 30 Nov, 1 Dec and 3 Dec.",
-   "source_ids": [
-    "h:d45b41bc",
-    "h:9b86833d",
-    "h:8a410643",
-    "h:bc48b6ca",
-    "h:123163de"
-   ],
-   "kind": "political",
-   "ok": true,
-   "problems": [],
-   "country": "FR",
-   "region": "FR"
-  },
-  {
-   "text": "Gold (COMEX front month) was 3667.9 USD per troy ounce on 4 Dec, down 103 (2.73%) from 3770.9 and down from 3763.6 at the last brief.",
+   "text": "Gold settled at 3820.1 USD per ounce on 2026-12-04, up 49.2 USD (1.3%) from 3770.9 on 2026-12-03 and above the 3667.9 at the last brief.",
    "source_ids": [
     "s:gl.gold"
    ],
@@ -578,7 +476,7 @@
    "region": "GOLD"
   },
   {
-   "text": "Silver (COMEX front month) was 43.55 USD per troy ounce on 4 Dec, down 2.376 (5.17%) from 45.926 and down from 46.225 at the last brief.",
+   "text": "Silver settled at 46.5 USD per ounce on 2026-12-04, up 1.25% on the day and above the 43.55 at the last brief.",
    "source_ids": [
     "s:gl.silver"
    ],
@@ -589,42 +487,31 @@
    "region": "GOLD"
   },
   {
-   "text": "The US 10-year Treasury yield was 5.07% on 2 Dec, up 1 bp from 5.06%; the 10-year real yield (TIPS) was 2.91%, up 3 bp from 2.88%; the 2-year yield was 4.86%, up 2 bp from 4.84%.",
+   "text": "The US 10-year real yield (TIPS) rose 4 bp to 2.95% on 2026-12-03 and the US 10-year Treasury yield rose 1 bp to 5.08%.",
    "source_ids": [
-    "s:us.ust10y",
     "s:us.tips10",
-    "s:us.ust2y"
+    "s:us.ust10y"
    ],
-   "kind": "market",
+   "kind": "data",
    "ok": true,
    "problems": [],
    "country": "GLOBAL",
    "region": "GOLD"
   },
   {
-   "text": "The broad US dollar index was 123.9881 on 27 Nov, down 0.1153 (0.09%) from 124.1034.",
+   "text": "The US 2-year Treasury yield was unchanged at 4.86% and the US effective federal funds rate was 3.89% on 2026-12-03.",
    "source_ids": [
-    "s:us.usd.broad"
+    "s:us.ust2y",
+    "s:us.fedfunds"
    ],
-   "kind": "market",
+   "kind": "data",
    "ok": true,
    "problems": [],
    "country": "GLOBAL",
    "region": "GOLD"
   },
   {
-   "text": "The VIX was 18.38 on 2 Dec, down 0.88 from 19.26.",
-   "source_ids": [
-    "s:us.vix"
-   ],
-   "kind": "market",
-   "ok": true,
-   "problems": [],
-   "country": "GLOBAL",
-   "region": "GOLD"
-  },
-  {
-   "text": "The Geopolitical Risk index was 136.601 on 1 Dec, up 17.992 (15.17%) from 118.609.",
+   "text": "The Geopolitical Risk index rose 15.17% to 136.601 on 2026-12-01.",
    "source_ids": [
     "s:gl.gpr"
    ],
@@ -635,7 +522,7 @@
    "region": "GOLD"
   },
   {
-   "text": "Central bank net gold purchases (IMF reporters) were 0.0 tonnes per month for 30 Nov, down from 38.06 tonnes per month at 31 Oct.",
+   "text": "Central-bank net gold purchases among IMF reporters were 0.0 tonnes in November 2026, down from 38.06 tonnes in October.",
    "source_ids": [
     "s:gl.cbgold"
    ],
@@ -646,7 +533,7 @@
    "region": "GOLD"
   },
   {
-   "text": "The frozen gold-events model (v2-rolling) gives an expected 5-day move of +0.83% for gold and +0.49% for silver, with data as of 27 Nov.",
+   "text": "The frozen gold-events model's expected 5-day move is +0.83% for gold and +0.49% for silver, based on data as of 2026-11-27.",
    "source_ids": [
     "gold:model"
    ],
@@ -657,30 +544,31 @@
    "region": "GOLD"
   },
   {
-   "text": "The fed funds effective rate was 3.89% on 2 Dec, unchanged; the Fed funds target upper limit was 4.0%.",
+   "text": "The broad US dollar index fell 0.09% to 123.9881 on 2026-11-27, and the VIX was 18.46 on 2026-12-03, up 0.08 points.",
    "source_ids": [
-    "s:us.fedfunds",
+    "s:us.usd.broad",
+    "s:us.vix"
+   ],
+   "kind": "data",
+   "ok": true,
+   "problems": [],
+   "country": "GLOBAL",
+   "region": "GOLD"
+  },
+  {
+   "text": "The FOMC decision and projections are on 2026-12-09, and the Fed funds upper limit is 4.0%.",
+   "source_ids": [
+    "gev:2026-12-09-fomc-rate-decision-and-projections",
     "s:us.fed.upper"
    ],
-   "kind": "central_bank",
+   "kind": "data",
    "ok": true,
    "problems": [],
    "country": "GLOBAL",
    "region": "GOLD"
   },
   {
-   "text": "The next FOMC rate decision and projections are on 9 Dec 2026.",
-   "source_ids": [
-    "gev:2026-12-09-fomc-rate-decision-and-projections"
-   ],
-   "kind": "central_bank",
-   "ok": true,
-   "problems": [],
-   "country": "GLOBAL",
-   "region": "GOLD"
-  },
-  {
-   "text": "USTR published a release on 2 Dec welcoming proposed tariff action to make the world economy more sustainable.",
+   "text": "The USTR published a statement on 2026-12-02 on proposed tariff action on world trade.",
    "source_ids": [
     "h:70a2a3fb"
    ],
@@ -1085,14 +973,34 @@
   ]
  },
  "report": {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "regions": {
    "BR": {
     "developments": [
      {
-      "text": "The Selic target rate is unchanged at 13.75% p.a., with the next Copom decision on 8-9 Dec.",
+      "text": "The Banco Central decreed extrajudicial liquidation of Conta Pronta Instituição de Pagamento Ltda and of an SCMEPP and an SCD on 2026-12-04.",
       "source_ids": [
-       "s:br.selic.target",
+       "h:c1a8f5dd",
+       "h:a632ed0c"
+      ],
+      "kind": "central_bank",
+      "ok": true,
+      "problems": []
+     },
+     {
+      "text": "The BCB approved changes to the Brazilian Payment System rules and published its Financial Stability Survey (PEF) on 2026-12-03.",
+      "source_ids": [
+       "h:be9055f1",
+       "h:fea978a9"
+      ],
+      "kind": "central_bank",
+      "ok": true,
+      "problems": []
+     },
+     {
+      "text": "The Copom decision on 8-9 December has a Focus survey median of 13.75% for the next Copom, with the dispersion percentile at 37.5 against the last survey before each of the previous 40 meetings.",
+      "source_ids": [
+       "disp:1",
        "ev:2026-12-09-br-copom-decision-8-9-dec"
       ],
       "kind": "central_bank",
@@ -1100,19 +1008,19 @@
       "problems": []
      },
      {
-      "text": "USD/BRL PTAX (sell) was 5.6065 on 3 Dec, up 0.0153 (0.27%) from 5.5912 the previous day.",
+      "text": "Kalshi prices 95% for exactly 5 Brazilian rate cuts in 2026 and 1% for 7 or more cuts.",
       "source_ids": [
-       "s:br.usdbrl.ptax"
+       "ks:KXBRRATECUT-27JAN01-E5",
+       "ks:KXBRRATECUT-27JAN01-T7"
       ],
       "kind": "market",
       "ok": true,
       "problems": []
      },
      {
-      "text": "Degraded proxy: DI Jan-29 (Tesouro LTN) was 13.81% on 3 Dec, up 10 bp from 13.71% at the last brief; DI Jan-31 was 14.14%, up 9 bp from 14.05%; DI Jan-27 was 13.6%, up 1 bp from 13.59%.",
+      "text": "The DI Jan-29 proxy rose to 13.81% from 13.71% and the DI Jan-27 proxy to 13.6% from 13.59% on 2026-12-03 (degraded: Tesouro LTN yields used in place of DI rates).",
       "source_ids": [
        "s:br.di.f29.proxy",
-       "s:br.di.f31.proxy",
        "s:br.di.f27.proxy"
       ],
       "kind": "market",
@@ -1120,7 +1028,7 @@
       "problems": []
      },
      {
-      "text": "The longest fixed-rate Tesouro bond (Prefixado, 10y proxy) was 14.33%, up 3 bp from 14.3% at the last brief; the longest IPCA+ bond was 7.22%, up 1 bp from 7.21%.",
+      "text": "The Tesouro longest fixed-rate bond yield rose to 14.33% from 14.3% and the longest IPCA+ bond yield to 7.22% from 7.21% on 2026-12-03.",
       "source_ids": [
        "s:br.td.pre_longest",
        "s:br.td.ipca_longest"
@@ -1130,18 +1038,18 @@
       "problems": []
      },
      {
-      "text": "Leveraged funds' net long BRL futures position was 23952 contracts on 24 Nov (18.3% of open interest), at the 96.2 percentile and flagged extreme.",
+      "text": "The 2027 budget bill (PLOA) puts the target-counted result at a surplus of R$83.4 billion (0.6% of GDP) against a R$73.2 billion (0.5% of GDP) target, while IFI assesses the margin as thinner and the vote is expected by 17 December.",
       "source_ids": [
-       "cot:br.cot.brl"
+       "pol:br-fiscal-framework",
+       "ev:2026-12-17-br-2027-budget-ploa-vote-in-congress"
       ],
-      "kind": "data",
+      "kind": "fiscal",
       "ok": true,
       "problems": []
      },
      {
-      "text": "Fiscal: IFI says the 2027 budget bill (PLOA) reaches an effective primary surplus of R$18.6 billion (0.1% of GDP), and its Nov report says measures added after submission add R$40.1 billion of spending and cut revenue by R$6.4 billion.",
+      "text": "IFI's November report says measures added after submission add R$40.1 billion in spending and cut revenue by R$6.4 billion.",
       "source_ids": [
-       "pol:br-ploa-2027",
        "fa:ifi"
       ],
       "kind": "fiscal",
@@ -1152,65 +1060,17 @@
       ]
      },
      {
-      "text": "The government says the 2027 budget bill puts the target-counted result at a surplus of R$83.4 billion (0.6% of GDP), above the 0.5% target; IFI's scenario gives R$0.9 billion.",
+      "text": "Focus 2027 Selic year-end median is 13.0% with a range of 10.75% to 15.0%, and the Focus 2026 inflation median is 5.17%.",
       "source_ids": [
-       "pol:br-fiscal-framework"
+       "fc:BR.policy_rate.2027",
+       "fc:BR.inflation.2026"
       ],
-      "kind": "fiscal",
+      "kind": "data",
       "ok": true,
       "problems": []
      },
      {
-      "text": "The Banco Central announced extrajudicial liquidation of Conta Pronta Instituição de Pagamento Ltda and of an SCMEPP and an SCD.",
-      "source_ids": [
-       "h:c1a8f5dd",
-       "h:a632ed0c"
-      ],
-      "kind": "political",
-      "ok": true,
-      "problems": []
-     },
-     {
-      "text": "The BCB published its Financial Stability Survey (PEF) and approved changes to Brazilian Payment System rules on 3 Dec, and released the minutes of the 67th Comef meeting on 2 Dec.",
-      "source_ids": [
-       "h:fea978a9",
-       "h:be9055f1",
-       "h:525251f1"
-      ],
-      "kind": "central_bank",
-      "ok": true,
-      "problems": []
-     },
-     {
-      "text": "USTR published a statement on 2 Dec praising proposed modifications to the Section 301 action on Brazil.",
-      "source_ids": [
-       "h:09c1be82"
-      ],
-      "kind": "political",
-      "ok": true,
-      "problems": []
-     },
-     {
-      "text": "Polymarket odds that Alexandre de Moraes is out as Supreme Court Justice are 1.8%, up 0.2 pp from 1.6% at the last brief.",
-      "source_ids": [
-       "pm:1544795"
-      ],
-      "kind": "political",
-      "ok": true,
-      "problems": []
-     },
-     {
-      "text": "Kalshi odds of exactly 5 Brazil rate cuts in 2026 are 95.0%, and 7 or more cuts 2.0%.",
-      "source_ids": [
-       "ks:KXBRRATECUT-27JAN01-E5",
-       "ks:KXBRRATECUT-27JAN01-T7"
-      ],
-      "kind": "market",
-      "ok": true,
-      "problems": []
-     },
-     {
-      "text": "Kalshi odds for the Lula, Eizenkot and Democrats combination are 89.0%, up 1.0 pp from 88.0% at the last brief.",
+      "text": "Kalshi's Brazil leader-combination market 'Lula, Eizenkot, Democrats' rose 1 point to 90%.",
       "source_ids": [
        "ks:KXBRISRAELSENCOMBO-27OCT-LULA-GEIZ-D"
       ],
@@ -1219,37 +1079,27 @@
       "problems": []
      },
      {
-      "text": "Upcoming: the Senate must set the CBS reference rate by 15 Dec 2026, and the 2027 budget (PLOA) is expected to be voted in Congress on 17 Dec (date estimated).",
+      "text": "The USTR published on 2026-12-02 a statement on proposed modifications to the Section 301 action regarding Brazil.",
       "source_ids": [
-       "ev:2026-12-15-br-senate-deadline-to-set-the-cbs-reference-rate",
-       "ev:2026-12-17-br-2027-budget-ploa-vote-in-congress",
-       "pol:br-consumption-tax"
+       "h:09c1be82"
       ],
-      "kind": "fiscal",
+      "kind": "political",
       "ok": true,
       "problems": []
      }
     ],
     "week_change": [
      {
-      "text": "USD/BRL PTAX fell 2.4% over the week, from 5.7446 on 26 Nov to 5.6065.",
+      "text": "USD/BRL PTAX rose 2.71% over the week from 5.543 to 5.6934 and the DI Jan-29 proxy fell 78 bp from 14.59% to 13.81%.",
       "source_ids": [
-       "s:br.usdbrl.ptax"
+       "s:br.usdbrl.ptax",
+       "s:br.di.f29.proxy"
       ],
       "ok": true,
       "problems": []
      },
      {
-      "text": "Degraded proxies: DI Jan-29 fell 74 bp to 13.81%, down from 14.59% (change of -78 bp shown in the item) and DI Jan-31 fell 74 bp from 14.88% to 14.14%.",
-      "source_ids": [
-       "s:br.di.f29.proxy",
-       "s:br.di.f31.proxy"
-      ],
-      "ok": true,
-      "problems": []
-     },
-     {
-      "text": "The Prefixado 10y proxy fell 64 bp from 14.97% a week ago, and the IPCA+ longest bond fell 27 bp from 7.49%.",
+      "text": "The longest fixed-rate bond yield fell 64 bp over the week from 14.97% to 14.33% and the longest IPCA+ yield fell 27 bp from 7.49% to 7.22%.",
       "source_ids": [
        "s:br.td.pre_longest",
        "s:br.td.ipca_longest"
@@ -1262,7 +1112,7 @@
      {
       "event_id": "ev:2026-12-07-br-focus-survey-bcb",
       "date": "2026-12-07",
-      "days_to": 3,
+      "days_to": 2,
       "title": "Focus survey (BCB)",
       "importance": 1,
       "status": "estimated",
@@ -1273,7 +1123,7 @@
      {
       "event_id": "ev:2026-12-09-br-copom-decision-8-9-dec",
       "date": "2026-12-09",
-      "days_to": 5,
+      "days_to": 4,
       "title": "Copom decision (8-9 Dec)",
       "importance": 3,
       "status": "confirmed",
@@ -1284,7 +1134,7 @@
      {
       "event_id": "ev:2026-12-14-br-focus-survey-bcb",
       "date": "2026-12-14",
-      "days_to": 10,
+      "days_to": 9,
       "title": "Focus survey (BCB)",
       "importance": 1,
       "status": "estimated",
@@ -1295,7 +1145,7 @@
      {
       "event_id": "ev:2026-12-15-br-senate-deadline-to-set-the-cbs-reference-rate",
       "date": "2026-12-15",
-      "days_to": 11,
+      "days_to": 10,
       "title": "Senate deadline to set the CBS reference rate",
       "importance": 2,
       "status": "confirmed",
@@ -1306,7 +1156,7 @@
      {
       "event_id": "ev:2026-12-17-br-2027-budget-ploa-vote-in-congress",
       "date": "2026-12-17",
-      "days_to": 13,
+      "days_to": 12,
       "title": "2027 budget (PLOA) vote in Congress",
       "importance": 3,
       "status": "estimated",
@@ -1317,7 +1167,7 @@
      {
       "event_id": "ev:2026-12-21-br-focus-survey-bcb",
       "date": "2026-12-21",
-      "days_to": 17,
+      "days_to": 16,
       "title": "Focus survey (BCB)",
       "importance": 1,
       "status": "estimated",
@@ -1328,12 +1178,23 @@
      {
       "event_id": "ev:2026-12-28-br-focus-survey-bcb",
       "date": "2026-12-28",
-      "days_to": 24,
+      "days_to": 23,
       "title": "Focus survey (BCB)",
       "importance": 1,
       "status": "estimated",
       "source_ids": [
        "ev:2026-12-28-br-focus-survey-bcb"
+      ]
+     },
+     {
+      "event_id": "ev:2027-01-04-br-focus-survey-bcb",
+      "date": "2027-01-04",
+      "days_to": 30,
+      "title": "Focus survey (BCB)",
+      "importance": 1,
+      "status": "estimated",
+      "source_ids": [
+       "ev:2027-01-04-br-focus-survey-bcb"
       ]
      }
     ],
@@ -1504,7 +1365,7 @@
    "MX": {
     "developments": [
      {
-      "text": "The Banxico target rate is unchanged at 6.25% p.a.; TIIE 28-day was 6.5147% on 4 Dec, down 4 bp from 6.5549%.",
+      "text": "Banxico's policy target rate stayed at 6.25% on 2026-12-05, and the TIIE 28-day fell 6 bp to 6.4544% on 2026-12-07.",
       "source_ids": [
        "s:mx.policy.target",
        "s:mx.tiie28"
@@ -1514,36 +1375,18 @@
       "problems": []
      },
      {
-      "text": "USD/MXN FIX was 19.6772 on 3 Dec, up 0.0645 (0.33%) from 19.6127.",
-      "source_ids": [
-       "s:mx.usdmxn.fix"
-      ],
-      "kind": "market",
-      "ok": true,
-      "problems": []
-     },
-     {
-      "text": "The 10-year Mbono auction yield (context) was 9.28% on 19 Nov, up 3 bp from 9.25% on 22 Oct.",
-      "source_ids": [
-       "s:mx.mbono10y.auction"
-      ],
-      "kind": "market",
-      "ok": true,
-      "problems": []
-     },
-     {
-      "text": "Leveraged funds' net long MXN futures position was 56317 contracts on 24 Nov (18.3% of open interest), at the 55.8 percentile and not flagged extreme.",
-      "source_ids": [
-       "cot:mx.cot.mxn"
-      ],
-      "kind": "data",
-      "ok": true,
-      "problems": []
-     },
-     {
-      "text": "SHCP published Comunicado 98 on a seventh 2026 domestic refinancing operation, and Comunicado 97 on public finances and public debt to October 2026.",
+      "text": "The SHCP published Comunicado No. 98 on a seventh local-market refinancing operation of 2026 and a fifth simultaneous auction of Bondes G and Bono S, on 2026-12-01 and 2026-12-04.",
       "source_ids": [
        "h:57e0d7c3",
+       "h:491c2690"
+      ],
+      "kind": "fiscal",
+      "ok": true,
+      "problems": []
+     },
+     {
+      "text": "The SHCP published public finance and public debt figures to October 2026 on 2026-11-30.",
+      "source_ids": [
        "h:3ee261e9"
       ],
       "kind": "fiscal",
@@ -1551,7 +1394,7 @@
       "problems": []
      },
      {
-      "text": "The 2027 economic package, per IMCO, projects the RFSP deficit falling from 4.1% of GDP in 2026 to 3.9% in 2027, with 2027 growth of 1.5% to 2.5%.",
+      "text": "The 2027 economic package presented to the Chamber of Deputies sets a RFSP deficit of 3.9% of GDP in 2027 and a debt level of 55% of GDP, according to IMCO.",
       "source_ids": [
        "pol:mx-paquete-2027"
       ],
@@ -1560,66 +1403,31 @@
       "problems": []
      },
      {
-      "text": "IMCO says the 2027 package still includes 81.1 billion pesos of capital contributions to Pemex.",
+      "text": "Kalshi prices Morena at 86% to win the most Chamber of Deputies seats, and Polymarket prices the PAN at 70.5% to win the second most.",
       "source_ids": [
-       "pol:mx-pemex"
+       "ks:KXMEXICODEPUTIES-27-MORENA",
+       "pm:2325445"
       ],
-      "kind": "fiscal",
+      "kind": "market",
       "ok": true,
       "problems": []
      },
      {
-      "text": "Congress approved moving the second judicial election from 2027 to June 2028, and the change has been sent to state legislatures.",
+      "text": "Polymarket's 'USMCA extended in 2026' is at 2.9%, down 0.2 points since the last brief, and Kalshi's 'Formal 16-year extension' is at 3.0%.",
       "source_ids": [
-       "pol:mx-judicial-reform"
-      ],
-      "kind": "political",
-      "ok": true,
-      "problems": []
-     },
-     {
-      "text": "Polymarket odds that PAN wins the second most seats in the 2027 legislative election are 70.5%, up 0.5 pp from 70.0%; odds that Morena wins the most seats are 85.0%.",
-      "source_ids": [
-       "pm:2325445",
-       "pm:2271403"
-      ],
-      "kind": "political",
-      "ok": true,
-      "problems": []
-     },
-     {
-      "text": "Kalshi odds of a US-Mexico interim agreement in 2026 are 38.0%, a new market since the last brief; odds of a formal 16-year USMCA extension are 3.0%.",
-      "source_ids": [
-       "ks:KXUSMCAOUTCOMES-27-USMEX",
+       "pm:2761052",
        "ks:KXUSMCAOUTCOMES-27-16Y"
       ],
-      "kind": "political",
+      "kind": "market",
       "ok": true,
       "problems": []
      },
      {
-      "text": "A GDELT headline from theconservativetreehouse.com (not an official source) says a US-Mexico bilateral trade deal is closer.",
+      "text": "Headlines on 2026-12-04 include a Lawmakers' deal on a Chinese vehicle ban and a statement that Mexico concluded its Pacific Alliance pro tempore presidency with integration agreements.",
       "source_ids": [
-       "h:ade94d94"
-      ],
-      "kind": "political",
-      "ok": true,
-      "problems": []
-     },
-     {
-      "text": "Non-official GDELT headlines report car bombs and explosions in Zacatecas and other north-central states amid a cartel turf war on 2 Dec.",
-      "source_ids": [
-       "h:1ead4f3d",
-       "h:71aacec7"
-      ],
-      "kind": "political",
-      "ok": true,
-      "problems": []
-     },
-     {
-      "text": "A GDELT headline from hanfordsentinel.com (not an official source) says Trump auto tariffs are on pace to exceed 100 billion dollars in charges by year end.",
-      "source_ids": [
-       "h:d67a05b6"
+       "h:6dfa0b35",
+       "h:425dc78b",
+       "h:bef62f05"
       ],
       "kind": "political",
       "ok": true,
@@ -1628,7 +1436,7 @@
     ],
     "week_change": [
      {
-      "text": "USD/MXN FIX fell 0.22% over the week, from 19.7203 on 26 Nov to 19.6772.",
+      "text": "USD/MXN FIX rose 0.42% over the week from 19.6598 to 19.7427 and rose 0.33% on the day.",
       "source_ids": [
        "s:mx.usdmxn.fix"
       ],
@@ -1636,7 +1444,7 @@
       "problems": []
      },
      {
-      "text": "TIIE 28-day fell 12 bp over the week, from 6.6353% to 6.5147%.",
+      "text": "The TIIE 28-day fell 18.1 bp over the week from 6.6353% to 6.4544%.",
       "source_ids": [
        "s:mx.tiie28"
       ],
@@ -1648,7 +1456,7 @@
      {
       "event_id": "ev:2026-12-17-mx-banxico-monetary-policy-decision",
       "date": "2026-12-17",
-      "days_to": 13,
+      "days_to": 12,
       "title": "Banxico monetary policy decision",
       "importance": 3,
       "status": "confirmed",
@@ -1659,7 +1467,7 @@
      {
       "event_id": "ev:2027-01-01-mx-banxico-survey-of-private-sector-economists",
       "date": "2027-01-01",
-      "days_to": 28,
+      "days_to": 27,
       "title": "Banxico survey of private-sector economists",
       "importance": 1,
       "status": "estimated",
@@ -1819,38 +1627,67 @@
    "FR": {
     "developments": [
      {
-      "text": "The 2027 budget bills (PLF and PLFSS) face the Article 47 70-day deadline on 10 Dec 2026; the HCFP assessment projects the deficit falling from 5.4% of GDP in 2026 to 5.0% in 2027 and growth of 1.0% in 2027.",
+      "text": "The 2027 budget bills (PLF and PLFSS 2027) are before Parliament, and the HCFP projects the deficit falling from 5.4% of GDP in 2026 to 5.0% in 2027 with growth of 1.0%.",
       "source_ids": [
-       "ev:2026-12-10-fr-budget-plf-2027-article-47-70-day-deadline",
-       "pol:fr-budget-2027"
+       "pol:fr-budget-2027",
+       "fa:hcfp"
       ],
       "kind": "fiscal",
       "ok": true,
       "problems": []
      },
      {
-      "text": "Polymarket odds that France passes a national budget by 31 Dec are 57.0%, down 1.5 pp from 58.5%; Kalshi odds of enacting the 2027 budget in 2026 are 55.0%, up 4.0 pp from 51.0%; Kalshi odds of a 49.3 budget in 2026 are 58.0%.",
+      "text": "The Article 47 70-day deadline for the 2027 budget falls on 10 December 2026, and the KBRA sovereign rating review for France is on 11 December 2026.",
       "source_ids": [
-       "pm:1722538",
-       "ks:KXFRANCEBUDGET-27JAN01",
-       "ks:KXFRANCE493-27JAN01"
+       "ev:2026-12-10-fr-budget-plf-2027-article-47-70-day-deadline",
+       "ev:2026-12-11-fr-kbra-sovereign-rating-review-france"
       ],
-      "kind": "political",
+      "kind": "fiscal",
       "ok": true,
       "problems": []
      },
      {
-      "text": "Degraded monthly proxy: the France-Germany 10-year spread was 147.4 bp in October, up from 96.7 bp in September; the France 10-year yield was 4.89% in October, up from 4.44%.",
+      "text": "Polymarket's budget-by-31-December market fell 7.5 points to 49.5%, and Kalshi's 'enact 2027 budget in 2026' fell 4 points to 51%.",
       "source_ids": [
-       "s:fr.spread.oat_bund.ecb_m",
-       "s:fr.oat10y.ecb_m"
+       "pm:1722538",
+       "ks:KXFRANCEBUDGET-27JAN01"
       ],
       "kind": "market",
       "ok": true,
       "problems": []
      },
      {
-      "text": "The German 10-year Bund yield was 3.32% on 3 Dec, down 6 bp from 3.38%.",
+      "text": "Polymarket's Marine Le Pen 2027 presidential winner market is at 45.6%, down 1.9 points since the last brief, and Lisnard is at 31.4%, up 3.7 points.",
+      "source_ids": [
+       "pm:679018",
+       "pm:679022"
+      ],
+      "kind": "market",
+      "ok": true,
+      "problems": []
+     },
+     {
+      "text": "Kalshi's Le Pen winner market is at 48.0%, down 2 points, and its Lisnard market is at 31.0%, up 4 points since the last brief.",
+      "source_ids": [
+       "ks:KXFRENCHPRES-27-MLEP",
+       "ks:KXFRENCHPRES-27-DLIS"
+      ],
+      "kind": "market",
+      "ok": true,
+      "problems": []
+     },
+     {
+      "text": "The France-Germany 10-year spread (monthly ECB) was 147.4 bp in October 2026 against 96.7 bp in September, and the France 10-year monthly average yield was 4.89% against 4.44%.",
+      "source_ids": [
+       "s:fr.spread.oat_bund.ecb_m",
+       "s:fr.oat10y.ecb_m"
+      ],
+      "kind": "data",
+      "ok": true,
+      "problems": []
+     },
+     {
+      "text": "The Bund 10-year yield was 3.29% on 2026-12-04, down 3 bp from 3.32%.",
       "source_ids": [
        "s:de.bund10y"
       ],
@@ -1859,7 +1696,20 @@
       "problems": []
      },
      {
-      "text": "The HCFP judged the 2026 public finance forecasts in the end-of-year finance bill fragile, and said debt is set to reach 119.4% of GDP.",
+      "text": "The Assemblée nationale published sitting reports for 1, 3 and 4 December 2026.",
+      "source_ids": [
+       "h:bc48b6ca",
+       "h:67356d38",
+       "h:123163de",
+       "h:9880dc86",
+       "h:e61d7a16"
+      ],
+      "kind": "political",
+      "ok": true,
+      "problems": []
+     },
+     {
+      "text": "The HCFP's November opinion calls the 2026 public finance forecasts fragile and puts debt at 119.4% of GDP.",
       "source_ids": [
        "fa:hcfp"
       ],
@@ -1868,64 +1718,21 @@
       "problems": []
      },
      {
-      "text": "The 2026 social-security financing law suspended the 2023 pension reform until 1 Jan 2028, and the 2027 bill proposes freezing basic pensions except the lowest.",
-      "source_ids": [
-       "pol:fr-pensions"
-      ],
-      "kind": "fiscal",
-      "ok": true,
-      "problems": []
-     },
-     {
-      "text": "Polymarket odds that Marine Le Pen wins the 2027 presidential election are 47.5%, down 0.3 pp from 47.8%; David Lisnard is at 27.7%, up 0.9 pp from 26.8%.",
-      "source_ids": [
-       "pm:679018",
-       "pm:679022"
-      ],
-      "kind": "political",
-      "ok": true,
-      "problems": []
-     },
-     {
-      "text": "Kalshi odds for the next French presidential winner are 50.0% for Marine Le Pen, up 1.0 pp from 49.0%, and 27.0% for David Lisnard, down 1.0 pp from 28.0%.",
-      "source_ids": [
-       "ks:KXFRENCHPRES-27-MLEP",
-       "ks:KXFRENCHPRES-27-DLIS"
-      ],
-      "kind": "political",
-      "ok": true,
-      "problems": []
-     },
-     {
-      "text": "Consensus (1 Dec, IMF, OECD and European Commission): 2026 HICP inflation median 2.5%, 2026 real GDP growth median 0.36%, and 2026 general government balance median -5.47% of GDP.",
+      "text": "The euro-area consensus for French 2026 HICP inflation has a median of 2.5% and 2027 has a median of 2.72%.",
       "source_ids": [
        "fc:FR.inflation.2026",
-       "fc:FR.gdp.2026",
-       "fc:FR.balance.2026"
+       "fc:FR.inflation.2027"
       ],
       "kind": "data",
-      "ok": true,
-      "problems": []
-     },
-     {
-      "text": "The National Assembly published sitting reports for 19 Nov, 24 Nov, 30 Nov, 1 Dec and 3 Dec.",
-      "source_ids": [
-       "h:d45b41bc",
-       "h:9b86833d",
-       "h:8a410643",
-       "h:bc48b6ca",
-       "h:123163de"
-      ],
-      "kind": "political",
       "ok": true,
       "problems": []
      }
     ],
     "week_change": [
      {
-      "text": "The German 10-year Bund yield rose 2 bp over the week, from 3.3% on 26 Nov to 3.32%.",
+      "text": "The France-Germany spread to the ECB monthly observation rose from 96.7 bp in September to 147.4 bp in October; no weekly change is available for this series.",
       "source_ids": [
-       "s:de.bund10y"
+       "s:fr.spread.oat_bund.ecb_m"
       ],
       "ok": true,
       "problems": []
@@ -1935,7 +1742,7 @@
      {
       "event_id": "ev:2026-12-10-fr-budget-plf-2027-article-47-70-day-deadline",
       "date": "2026-12-10",
-      "days_to": 6,
+      "days_to": 5,
       "title": "Budget (PLF 2027): Article 47 70-day deadline",
       "importance": 3,
       "status": "confirmed",
@@ -1946,7 +1753,7 @@
      {
       "event_id": "ev:2026-12-11-fr-kbra-sovereign-rating-review-france",
       "date": "2026-12-11",
-      "days_to": 7,
+      "days_to": 6,
       "title": "KBRA sovereign rating review: France",
       "importance": 3,
       "status": "confirmed",
@@ -2068,7 +1875,7 @@
    "GOLD": {
     "developments": [
      {
-      "text": "Gold (COMEX front month) was 3667.9 USD per troy ounce on 4 Dec, down 103 (2.73%) from 3770.9 and down from 3763.6 at the last brief.",
+      "text": "Gold settled at 3820.1 USD per ounce on 2026-12-04, up 49.2 USD (1.3%) from 3770.9 on 2026-12-03 and above the 3667.9 at the last brief.",
       "source_ids": [
        "s:gl.gold"
       ],
@@ -2077,7 +1884,7 @@
       "problems": []
      },
      {
-      "text": "Silver (COMEX front month) was 43.55 USD per troy ounce on 4 Dec, down 2.376 (5.17%) from 45.926 and down from 46.225 at the last brief.",
+      "text": "Silver settled at 46.5 USD per ounce on 2026-12-04, up 1.25% on the day and above the 43.55 at the last brief.",
       "source_ids": [
        "s:gl.silver"
       ],
@@ -2086,36 +1893,27 @@
       "problems": []
      },
      {
-      "text": "The US 10-year Treasury yield was 5.07% on 2 Dec, up 1 bp from 5.06%; the 10-year real yield (TIPS) was 2.91%, up 3 bp from 2.88%; the 2-year yield was 4.86%, up 2 bp from 4.84%.",
+      "text": "The US 10-year real yield (TIPS) rose 4 bp to 2.95% on 2026-12-03 and the US 10-year Treasury yield rose 1 bp to 5.08%.",
       "source_ids": [
-       "s:us.ust10y",
        "s:us.tips10",
-       "s:us.ust2y"
+       "s:us.ust10y"
       ],
-      "kind": "market",
+      "kind": "data",
       "ok": true,
       "problems": []
      },
      {
-      "text": "The broad US dollar index was 123.9881 on 27 Nov, down 0.1153 (0.09%) from 124.1034.",
+      "text": "The US 2-year Treasury yield was unchanged at 4.86% and the US effective federal funds rate was 3.89% on 2026-12-03.",
       "source_ids": [
-       "s:us.usd.broad"
+       "s:us.ust2y",
+       "s:us.fedfunds"
       ],
-      "kind": "market",
+      "kind": "data",
       "ok": true,
       "problems": []
      },
      {
-      "text": "The VIX was 18.38 on 2 Dec, down 0.88 from 19.26.",
-      "source_ids": [
-       "s:us.vix"
-      ],
-      "kind": "market",
-      "ok": true,
-      "problems": []
-     },
-     {
-      "text": "The Geopolitical Risk index was 136.601 on 1 Dec, up 17.992 (15.17%) from 118.609.",
+      "text": "The Geopolitical Risk index rose 15.17% to 136.601 on 2026-12-01.",
       "source_ids": [
        "s:gl.gpr"
       ],
@@ -2124,7 +1922,7 @@
       "problems": []
      },
      {
-      "text": "Central bank net gold purchases (IMF reporters) were 0.0 tonnes per month for 30 Nov, down from 38.06 tonnes per month at 31 Oct.",
+      "text": "Central-bank net gold purchases among IMF reporters were 0.0 tonnes in November 2026, down from 38.06 tonnes in October.",
       "source_ids": [
        "s:gl.cbgold"
       ],
@@ -2133,7 +1931,7 @@
       "problems": []
      },
      {
-      "text": "The frozen gold-events model (v2-rolling) gives an expected 5-day move of +0.83% for gold and +0.49% for silver, with data as of 27 Nov.",
+      "text": "The frozen gold-events model's expected 5-day move is +0.83% for gold and +0.49% for silver, based on data as of 2026-11-27.",
       "source_ids": [
        "gold:model"
       ],
@@ -2142,26 +1940,27 @@
       "problems": []
      },
      {
-      "text": "The fed funds effective rate was 3.89% on 2 Dec, unchanged; the Fed funds target upper limit was 4.0%.",
+      "text": "The broad US dollar index fell 0.09% to 123.9881 on 2026-11-27, and the VIX was 18.46 on 2026-12-03, up 0.08 points.",
       "source_ids": [
-       "s:us.fedfunds",
+       "s:us.usd.broad",
+       "s:us.vix"
+      ],
+      "kind": "data",
+      "ok": true,
+      "problems": []
+     },
+     {
+      "text": "The FOMC decision and projections are on 2026-12-09, and the Fed funds upper limit is 4.0%.",
+      "source_ids": [
+       "gev:2026-12-09-fomc-rate-decision-and-projections",
        "s:us.fed.upper"
       ],
-      "kind": "central_bank",
+      "kind": "data",
       "ok": true,
       "problems": []
      },
      {
-      "text": "The next FOMC rate decision and projections are on 9 Dec 2026.",
-      "source_ids": [
-       "gev:2026-12-09-fomc-rate-decision-and-projections"
-      ],
-      "kind": "central_bank",
-      "ok": true,
-      "problems": []
-     },
-     {
-      "text": "USTR published a release on 2 Dec welcoming proposed tariff action to make the world economy more sustainable.",
+      "text": "The USTR published a statement on 2026-12-02 on proposed tariff action on world trade.",
       "source_ids": [
        "h:70a2a3fb"
       ],
@@ -2172,7 +1971,7 @@
     ],
     "week_change": [
      {
-      "text": "Gold rose 0.78% over the week, from 3639.6 on 27 Nov to 3667.9.",
+      "text": "Gold rose 4.96% over the week from 3639.6 to 3820.1 USD per ounce.",
       "source_ids": [
        "s:gl.gold"
       ],
@@ -2180,7 +1979,7 @@
       "problems": []
      },
      {
-      "text": "Silver rose 0.89% over the week, from 43.167 to 43.55.",
+      "text": "Silver rose 7.72% over the week from 43.167 to 46.5 USD per ounce.",
       "source_ids": [
        "s:gl.silver"
       ],
@@ -2188,26 +1987,10 @@
       "problems": []
      },
      {
-      "text": "The US 10-year real yield rose 18 bp over the week, from 2.73% to 2.91%, and the 10-year nominal yield rose 22 bp from 4.85%.",
+      "text": "The US 10-year real yield rose 22 bp over the week from 2.73% to 2.95%, and the VIX fell 8.34 points from 26.8 to 18.46.",
       "source_ids": [
        "s:us.tips10",
-       "s:us.ust10y"
-      ],
-      "ok": true,
-      "problems": []
-     },
-     {
-      "text": "The broad dollar index rose 0.32% over the week, from 123.5978 to 123.9881.",
-      "source_ids": [
-       "s:us.usd.broad"
-      ],
-      "ok": true,
-      "problems": []
-     },
-     {
-      "text": "The Geopolitical Risk index rose 29.78% over the week, from 105.259 to 136.601.",
-      "source_ids": [
-       "s:gl.gpr"
+       "s:us.vix"
       ],
       "ok": true,
       "problems": []
@@ -2217,7 +2000,7 @@
      {
       "event_id": "ev:2026-12-09-global-fomc-decision",
       "date": "2026-12-09",
-      "days_to": 5,
+      "days_to": 4,
       "title": "FOMC decision",
       "importance": 3,
       "status": "confirmed",
@@ -2228,7 +2011,7 @@
      {
       "event_id": "gev:2026-12-09-fomc-rate-decision-and-projections",
       "date": "2026-12-09",
-      "days_to": 5,
+      "days_to": 4,
       "title": "FOMC rate decision and projections",
       "importance": 3,
       "status": null,
@@ -2239,7 +2022,7 @@
      {
       "event_id": "ev:2026-12-17-global-ecb-monetary-policy-decision",
       "date": "2026-12-17",
-      "days_to": 13,
+      "days_to": 12,
       "title": "ECB monetary policy decision",
       "importance": 3,
       "status": "confirmed",
@@ -2424,7 +2207,7 @@
    "url": "https://publicreporting.cftc.gov/resource/gpe5-46if.json",
    "kind": "positioning",
    "country": "BR",
-   "date": "2026-11-24",
+   "date": "2026-12-01",
    "source": "CFTC Commitments of Traders"
   },
   "cot:mx.cot.mxn": {
@@ -2432,7 +2215,7 @@
    "url": "https://publicreporting.cftc.gov/resource/gpe5-46if.json",
    "kind": "positioning",
    "country": "MX",
-   "date": "2026-11-24",
+   "date": "2026-12-01",
    "source": "CFTC Commitments of Traders"
   },
   "disp:1": {
@@ -2579,6 +2362,14 @@
    "date": "2027-01-01",
    "source": null
   },
+  "ev:2027-01-04-br-focus-survey-bcb": {
+   "label": "Focus survey (BCB)",
+   "url": "https://www.bcb.gov.br/publicacoes/focus",
+   "kind": "event",
+   "country": "BR",
+   "date": "2027-01-04",
+   "source": null
+  },
   "ev:2027-01-05-br-presidential-inauguration-5-jan-not-1-jan": {
    "label": "Presidential inauguration (5 Jan, not 1 Jan)",
    "url": "https://www12.senado.leg.br/radio/1/noticia/2026/01/05/posse-presidencial-em-2027-sera-em-5-de-janeiro-e-governadores-tomam-posse-no-dia-6",
@@ -2659,6 +2450,14 @@
    "date": "2026-11-27",
    "source": "BCB Focus"
   },
+  "fc:BR.inflation.2026": {
+   "label": "Inflation (IPCA, Dec/Dec)",
+   "url": null,
+   "kind": "consensus",
+   "country": "BR",
+   "date": "2026-11-27",
+   "source": "BCB Focus"
+  },
   "fc:BR.inflation.2027": {
    "label": "Inflation (IPCA, Dec/Dec)",
    "url": null,
@@ -2691,24 +2490,8 @@
    "date": "2026-11-27",
    "source": "BCB Focus"
   },
-  "fc:FR.balance.2026": {
-   "label": "General government balance, % of GDP",
-   "url": null,
-   "kind": "consensus",
-   "country": "FR",
-   "date": "2026-12-01",
-   "source": "IMF, OECD and European Commission"
-  },
   "fc:FR.balance.2027": {
    "label": "General government balance, % of GDP",
-   "url": null,
-   "kind": "consensus",
-   "country": "FR",
-   "date": "2026-12-01",
-   "source": "IMF, OECD and European Commission"
-  },
-  "fc:FR.gdp.2026": {
-   "label": "Real GDP growth",
    "url": null,
    "kind": "consensus",
    "country": "FR",
@@ -2835,14 +2618,6 @@
    "date": "2026-12-03",
    "source": "Assemblée nationale (sitting reports)"
   },
-  "h:1ead4f3d": {
-   "label": "Series of car bombs shake north - central Mexico as cartel turf war rages",
-   "url": "http://www.thegazette.com/news/world/series-of-car-bombs-shake-north-central-mexico-as-cartel-turf-war-rages/article_18050903-3a76-5b36-a275-bd8ee5984f93.html",
-   "kind": "headline",
-   "country": "MX",
-   "date": "2026-12-02",
-   "source": "thegazette.com"
-  },
   "h:3ee261e9": {
    "label": "Comunicado No. 97 Finanzas públicas y deuda pública a octubre de 2026",
    "url": "https://www.gob.mx/shcp/prensa/comunicado-no-97-finanzas-publicas-y-deuda-publica-a-octubre-de-2026?idiom=es",
@@ -2851,13 +2626,21 @@
    "date": "2026-11-30",
    "source": "SHCP (press releases)"
   },
-  "h:525251f1": {
-   "label": "BC divulga Ata da 67ª reunião do Comef",
-   "url": "https://www.bcb.gov.br//detalhenoticia/21340/nota",
+  "h:425dc78b": {
+   "label": "Comunicado conjunto: México concluye su Presidencia Pro Tempore al frente de la Alianza del Pacífico con acuerdos para fortalecer la integración regional",
+   "url": "https://www.gob.mx/shcp/prensa/comunicado-conjunto-442406?idiom=es",
    "kind": "headline",
-   "country": "BR",
-   "date": "2026-12-02",
-   "source": "Banco Central do Brasil (press notes)"
+   "country": "MX",
+   "date": "2026-12-04",
+   "source": "SHCP (press releases)"
+  },
+  "h:491c2690": {
+   "label": "Comunicado No. 99 Hacienda realiza la quinta subasta simultánea de Bondes G y Bono S de 2026",
+   "url": "https://www.gob.mx/shcp/prensa/comunicado-no-99-hacienda-realiza-la-quinta-subasta-simultanea-de-bondes-g-y-bono-s-de-2026?idiom=es",
+   "kind": "headline",
+   "country": "MX",
+   "date": "2026-12-04",
+   "source": "SHCP (press releases)"
   },
   "h:57e0d7c3": {
    "label": "Comunicado No. 98: La Secretaría de Hacienda fortalece el perfil de la deuda pública con la séptima operación de refinanciamiento en el mercado local de 2026",
@@ -2867,6 +2650,22 @@
    "date": "2026-12-01",
    "source": "SHCP (press releases)"
   },
+  "h:67356d38": {
+   "label": "Compte rendu intégral de la deuxième séance du mardi 01 décembre 2026",
+   "url": "https://www.assemblee-nationale.fr/17/cri/2026-2027/20270083.asp",
+   "kind": "headline",
+   "country": "FR",
+   "date": "2026-12-01",
+   "source": "Assemblée nationale (sitting reports)"
+  },
+  "h:6dfa0b35": {
+   "label": "Mark Carney says tariff - free trade with U . S . wont come back",
+   "url": "https://www.niagarafallsreview.ca/politics/federal/mark-carney-says-tariff-free-trade-with-the-u-s-isn-t-coming-back-even-with-a-deal-in-sight/article_210bbbc2-2dad-5b4c-b9e6-3f1f51ea0fb3.html",
+   "kind": "headline",
+   "country": "MX",
+   "date": "2026-12-04",
+   "source": "niagarafallsreview.ca"
+  },
   "h:70a2a3fb": {
    "label": "American Farmers, Manufacturers, and Producers Praise the Trump Administration’s Proposed Tariff Action to Chart a More Sustainable Course for the World Economy",
    "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/american-farmers-manufacturers-and-producers-praise-trump-administrations-proposed-tariff-action",
@@ -2875,28 +2674,12 @@
    "date": "2026-12-02",
    "source": "USTR (press releases)"
   },
-  "h:71aacec7": {
-   "label": "Two explosions rock Mexico Zacatecas state amid cartel turf war - Dominican Republic Post – Caribbean News , Business , Travel & Culture",
-   "url": "https://dominicanrepublicpost.com/two-explosions-rock-mexicos-zacatecas-state-amid-cartel-turf-war/",
-   "kind": "headline",
-   "country": "MX",
-   "date": "2026-12-02",
-   "source": "dominicanrepublicpost.com"
-  },
-  "h:8a410643": {
-   "label": "Compte rendu intégral de la deuxième séance du lundi 30 novembre 2026",
-   "url": "https://www.assemblee-nationale.fr/17/cri/2026-2027/20270081.asp",
+  "h:9880dc86": {
+   "label": "Compte rendu intégral de la troisième séance du jeudi 03 décembre 2026",
+   "url": "https://www.assemblee-nationale.fr/17/cri/2026-2027/20270088.asp",
    "kind": "headline",
    "country": "FR",
-   "date": "2026-11-30",
-   "source": "Assemblée nationale (sitting reports)"
-  },
-  "h:9b86833d": {
-   "label": "Compte rendu intégral de la troisième séance du mardi 24 novembre 2026",
-   "url": "https://www.assemblee-nationale.fr/17/cri/2026-2027/20270074.asp",
-   "kind": "headline",
-   "country": "FR",
-   "date": "2026-11-24",
+   "date": "2026-12-03",
    "source": "Assemblée nationale (sitting reports)"
   },
   "h:a632ed0c": {
@@ -2906,14 +2689,6 @@
    "country": "BR",
    "date": "2026-12-04",
    "source": "Banco Central do Brasil (press notes)"
-  },
-  "h:ade94d94": {
-   "label": "U . S - Mexico Bilateral Trade Deal Closer - The Last Refuge",
-   "url": "https://theconservativetreehouse.com/blog/2026/12/03/u-s-mexico-bilateral-trade-deal-closer/comment-page-1/",
-   "kind": "headline",
-   "country": "MX",
-   "date": "2026-12-04",
-   "source": "theconservativetreehouse.com"
   },
   "h:bc48b6ca": {
    "label": "Compte rendu intégral de la première séance du mardi 01 décembre 2026",
@@ -2931,6 +2706,14 @@
    "date": "2026-12-03",
    "source": "Banco Central do Brasil (press notes)"
   },
+  "h:bef62f05": {
+   "label": "Lawmakers reach deal on Chinese vehicle ban",
+   "url": "https://www.spokesman.com/stories/2026/dec/03/lawmakers-reach-deal-on-chinese-vehicle-ban/",
+   "kind": "headline",
+   "country": "MX",
+   "date": "2026-12-04",
+   "source": "spokesman.com"
+  },
   "h:c1a8f5dd": {
    "label": "Banco Central decreta liquidação extrajudicial da Conta Pronta Instituição de Pagamento Ltda.",
    "url": "https://www.bcb.gov.br//detalhenoticia/21343/nota",
@@ -2939,21 +2722,13 @@
    "date": "2026-12-04",
    "source": "Banco Central do Brasil (press notes)"
   },
-  "h:d45b41bc": {
-   "label": "Compte rendu intégral de la première séance du jeudi 19 novembre 2026",
-   "url": "https://www.assemblee-nationale.fr/17/cri/2026-2027/20270068.asp",
+  "h:e61d7a16": {
+   "label": "Compte rendu intégral de la première séance du vendredi 04 décembre 2026",
+   "url": "https://www.assemblee-nationale.fr/17/cri/2026-2027/20270089.asp",
    "kind": "headline",
    "country": "FR",
-   "date": "2026-11-19",
+   "date": "2026-12-04",
    "source": "Assemblée nationale (sitting reports)"
-  },
-  "h:d67a05b6": {
-   "label": "Trump auto tariffs on pace to crack $100B in charges by year end",
-   "url": "https://hanfordsentinel.com/business/trump-auto-tariffs-on-pace-to-crack-100b-in-charges-by-years-end/article_3883cb4c-1ade-44e5-aa9b-f85ca2f3b759.html",
-   "kind": "headline",
-   "country": "MX",
-   "date": "2026-12-02",
-   "source": "hanfordsentinel.com"
   },
   "h:fea978a9": {
    "label": "BC publica Pesquisa de Estabilidade Financeira (PEF)",
@@ -2968,7 +2743,7 @@
    "url": "https://kalshi.com/markets/kxbrisraelsencombo",
    "kind": "market",
    "country": "BR",
-   "date": "2026-12-04T11:07:05Z",
+   "date": "2026-12-05T03:42:24Z",
    "source": "Kalshi"
   },
   "ks:KXBRRATECUT-27JAN01-E5": {
@@ -2976,7 +2751,7 @@
    "url": "https://kalshi.com/markets/kxbrratecut",
    "kind": "market",
    "country": "BR",
-   "date": "2026-12-04T11:07:05Z",
+   "date": "2026-12-05T03:42:24Z",
    "source": "Kalshi"
   },
   "ks:KXBRRATECUT-27JAN01-T7": {
@@ -2984,7 +2759,7 @@
    "url": "https://kalshi.com/markets/kxbrratecut",
    "kind": "market",
    "country": "BR",
-   "date": "2026-12-04T11:07:05Z",
+   "date": "2026-12-05T03:42:24Z",
    "source": "Kalshi"
   },
   "ks:KXFRANCE493-27JAN01": {
@@ -3008,7 +2783,7 @@
    "url": "https://kalshi.com/markets/kxfrenchpres",
    "kind": "market",
    "country": "FR",
-   "date": "2026-12-04T11:07:05Z",
+   "date": "2026-12-05T03:42:24Z",
    "source": "Kalshi"
   },
   "ks:KXFRENCHPRES-27-MLEP": {
@@ -3016,7 +2791,7 @@
    "url": "https://kalshi.com/markets/kxfrenchpres",
    "kind": "market",
    "country": "FR",
-   "date": "2026-12-04T11:07:05Z",
+   "date": "2026-12-05T03:42:24Z",
    "source": "Kalshi"
   },
   "ks:KXMEXICODEPUTIES-27-MORENA": {
@@ -3032,7 +2807,7 @@
    "url": "https://kalshi.com/markets/kxmorenaseats",
    "kind": "market",
    "country": "MX",
-   "date": "2026-12-04T11:07:05Z",
+   "date": "2026-12-05T03:42:24Z",
    "source": "Kalshi"
   },
   "ks:KXUSMCAOUTCOMES-27-16Y": {
@@ -3040,7 +2815,7 @@
    "url": "https://kalshi.com/markets/kxusmcaoutcomes",
    "kind": "market",
    "country": "MX",
-   "date": "2026-12-04T11:07:05Z",
+   "date": "2026-12-05T03:42:24Z",
    "source": "Kalshi"
   },
   "ks:KXUSMCAOUTCOMES-27-AMEND": {
@@ -3048,7 +2823,7 @@
    "url": "https://kalshi.com/markets/kxusmcaoutcomes",
    "kind": "market",
    "country": "MX",
-   "date": "2026-12-04T11:07:05Z",
+   "date": "2026-12-05T03:42:24Z",
    "source": "Kalshi"
   },
   "ks:KXUSMCAOUTCOMES-27-TRI": {
@@ -3059,29 +2834,13 @@
    "date": null,
    "source": "Kalshi"
   },
-  "ks:KXUSMCAOUTCOMES-27-USMEX": {
-   "label": "Which USMCA outcomes will occur in 2026?: U.S.–Mexico interim agreement",
-   "url": "https://kalshi.com/markets/kxusmcaoutcomes",
-   "kind": "market",
-   "country": "MX",
-   "date": "2026-12-04T11:07:05Z",
-   "source": "Kalshi"
-  },
   "ks:KXUSMCAOUTCOMES-27-USW": {
    "label": "Which USMCA outcomes will occur in 2026?: U.S. withdrawal notice",
    "url": "https://kalshi.com/markets/kxusmcaoutcomes",
    "kind": "market",
    "country": "MX",
-   "date": "2026-12-04T11:07:05Z",
+   "date": "2026-12-05T03:42:24Z",
    "source": "Kalshi"
-  },
-  "pm:1544795": {
-   "label": "Alexandre de Moraes out as Brazil Supreme Court Justice?",
-   "url": "https://polymarket.com/event/alexandre-de-moraes-out-as-brazil-supreme-court-justice",
-   "kind": "market",
-   "country": "BR",
-   "date": "2026-12-04T11:06:49Z",
-   "source": "Polymarket"
   },
   "pm:1722538": {
    "label": "Will France pass a national budget by December 31?",
@@ -3096,7 +2855,7 @@
    "url": "https://polymarket.com/event/mexico-legislative-election-winner",
    "kind": "market",
    "country": "MX",
-   "date": "2026-12-04T11:06:49Z",
+   "date": "2026-12-05T03:42:01Z",
    "source": "Polymarket"
   },
   "pm:2325445": {
@@ -3104,7 +2863,7 @@
    "url": "https://polymarket.com/event/mexico-legislative-election-2nd-place",
    "kind": "market",
    "country": "MX",
-   "date": "2026-12-04T11:06:49Z",
+   "date": "2026-12-05T03:42:01Z",
    "source": "Polymarket"
   },
   "pm:2761052": {
@@ -3120,7 +2879,7 @@
    "url": "https://polymarket.com/event/next-french-presidential-election",
    "kind": "market",
    "country": "FR",
-   "date": "2026-12-04T11:06:49Z",
+   "date": "2026-12-05T03:42:01Z",
    "source": "Polymarket"
   },
   "pm:679019": {
@@ -3144,7 +2903,7 @@
    "url": "https://polymarket.com/event/next-french-presidential-election",
    "kind": "market",
    "country": "FR",
-   "date": "2026-12-04T11:06:49Z",
+   "date": "2026-12-05T03:42:01Z",
    "source": "Polymarket"
   },
   "pm:679060": {
@@ -3192,14 +2951,6 @@
    "url": "https://www.hcfp.fr/liste-avis/avis-ndeg2026-5-lois-de-finances-2027",
    "kind": "policy",
    "country": "FR",
-   "date": null,
-   "source": null
-  },
-  "pol:mx-judicial-reform": {
-   "label": "Judicial reform and the second judicial election",
-   "url": "https://imf.org/en/News/Articles/2024/10/15/mcs-mexico-staff-concluding-statement-of-the-2024-aiv-mission",
-   "kind": "policy",
-   "country": "MX",
    "date": null,
    "source": null
   },
@@ -3272,7 +3023,7 @@
    "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados?formato=json",
    "kind": "data",
    "country": "BR",
-   "date": "2026-12-04",
+   "date": "2026-12-05",
    "source": "BCB SGS"
   },
   "s:br.td.ipca_longest": {
@@ -3296,7 +3047,7 @@
    "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados?formato=json",
    "kind": "data",
    "country": "BR",
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "source": "BCB SGS"
   },
   "s:de.bund10y": {
@@ -3304,7 +3055,7 @@
    "url": "https://api.statistiken.bundesbank.de/rest/download/BBSIS/D.I.ZAR.ZI.EUR.S1311.B.A604.R10XX.R.A.A._Z._Z.A",
    "kind": "data",
    "country": "DE",
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "source": "Deutsche Bundesbank"
   },
   "s:eu.eurusd": {
@@ -3376,7 +3127,7 @@
    "url": "https://www.banxico.org.mx/SieInternet/consultaSerieGrafica.do?s=SF61745,CF300,1",
    "kind": "data",
    "country": "MX",
-   "date": "2026-12-04",
+   "date": "2026-12-05",
    "source": "Banxico SIE (public chart data)"
   },
   "s:mx.tiie28": {
@@ -3384,7 +3135,7 @@
    "url": "https://www.banxico.org.mx/SieInternet/consultaSerieGrafica.do?s=SF43783,CF300,1",
    "kind": "data",
    "country": "MX",
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "source": "Banxico SIE (public chart data)"
   },
   "s:mx.usdmxn.fix": {
@@ -3392,7 +3143,7 @@
    "url": "https://www.banxico.org.mx/SieInternet/consultaSerieGrafica.do?s=SF43718,CF300,1",
    "kind": "data",
    "country": "MX",
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "source": "Banxico SIE (public chart data)"
   },
   "s:us.fed.upper": {
@@ -3400,7 +3151,7 @@
    "url": "https://api.stlouisfed.org/fred/series/observations?series_id=DFEDTARU",
    "kind": "data",
    "country": "US",
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "source": "FRED API"
   },
   "s:us.fedfunds": {
@@ -3408,7 +3159,7 @@
    "url": "https://api.stlouisfed.org/fred/series/observations?series_id=DFF",
    "kind": "data",
    "country": "US",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "source": "FRED API"
   },
   "s:us.tips10": {
@@ -3416,7 +3167,7 @@
    "url": "https://api.stlouisfed.org/fred/series/observations?series_id=DFII10",
    "kind": "data",
    "country": "US",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "source": "FRED API"
   },
   "s:us.usd.broad": {
@@ -3432,7 +3183,7 @@
    "url": "https://api.stlouisfed.org/fred/series/observations?series_id=DGS10",
    "kind": "data",
    "country": "US",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "source": "FRED API"
   },
   "s:us.ust2y": {
@@ -3440,7 +3191,7 @@
    "url": "https://api.stlouisfed.org/fred/series/observations?series_id=DGS2",
    "kind": "data",
    "country": "US",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "source": "FRED API"
   },
   "s:us.vix": {
@@ -3448,7 +3199,7 @@
    "url": "https://api.stlouisfed.org/fred/series/observations?series_id=VIXCLS",
    "kind": "data",
    "country": "US",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "source": "FRED API"
   },
   "sc:br-fiscal-2027": {
@@ -3493,10 +3244,10 @@
   }
  },
  "cost": {
-  "today_usd": 0.0045,
-  "month_usd": 0.0205,
+  "today_usd": 0.0034,
+  "month_usd": 0.0239,
   "cap_usd": 15.0,
   "month": "2026-12",
-  "expected_month_usd": 9.48
+  "expected_month_usd": 10.15
  }
 }
