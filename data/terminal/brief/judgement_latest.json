@@ -1,8 +1,8 @@
 {
- "date": "2026-11-30",
- "generated_at": "2026-11-30T04:45:52Z",
- "why": "weekly judgement",
- "verified": true,
+ "date": "2026-12-06",
+ "generated_at": "2026-12-06T04:26:39Z",
+ "why": "within 3 days of Copom decision (8-9 Dec) (2026-12-09)",
+ "verified": false,
  "questions": [
   {
    "question_id": "sc:fr-budget-2027",
@@ -158,16 +158,16 @@
   },
   {
    "question_id": "sc:br-fiscal-2027",
-   "base_rate_used": "No computed base rate: em-macro records no Brazilian fiscal-target revisions. My starting point is the two context cases on the scenario page. Brazil cut a self-set target in July 2015 and in April 2024, and both cuts came after March. Revisions tend to arrive with the April budget-guidelines bill or mid-year reports, not in the first quarter. From that timing alone I start around 70% that nothing formal is sent by 31 March.",
+   "base_rate_used": "The scenario page has no computed base rate; em-macro records no Brazilian fiscal-target revisions. My starting point is the two context cases on the page. The 2015 target was cut in July, and the 2025 target was cut in April 2024 through the PLDO 2025. Both cuts fell outside a January-to-March window, so a formal change to the current year's target inside the first quarter of a term is uncommon. I start from a YES-leaning prior near 75% and adjust from there.",
    "p_yes": 70,
    "branches": [
     {
      "id": "credible",
-     "p": 25
+     "p": 20
     },
     {
      "id": "kept_exclusions",
-     "p": 45
+     "p": 50
     },
     {
      "id": "target_cut",
@@ -176,61 +176,61 @@
    ],
    "factors": [
     {
-     "text": "Lula named a Bradesco banker as finance minister, and the pick lifted markets. A market-friendly minister arriving on 5 January is unlikely to open his term by sending a bill to cut the target. He is more likely to defend 0.5% on paper and buy time.",
-     "effect": "raises",
+     "text": "The official numbers rest on thin ground. The 2027 budget bill counts a R$83.4 billion surplus (0.6% of GDP) toward the 0.5% target. IFI's scenario gives only R$0.9 billion, below the lower tolerance bound, so about R$35.7 billion of discretionary spending would have to be frozen. IFI also notes that measures announced after the bill was sent add R$40.1 billion of spending. A government starting a new term on 5 January may prefer changing the target to a large freeze.",
+     "effect": "lowers",
      "source_ids": [
-      "h:00ee7192",
-      "h:08150ffd",
-      "h:73abc170",
+      "pol:br-fiscal-framework",
+      "fa:ifi",
+      "pol:br-ploa-2027",
       "ev:2027-01-05-br-presidential-inauguration-5-jan-not-1-jan"
      ]
     },
     {
-     "text": "The numbers do not add up without pain. The budget bill shows R$83.4 billion counted for the target (0.6% of GDP). IFI's scenario gives only R$0.9 billion, which would need a freeze of about R$35.7 billion of discretionary spending. The Focus median for 2027 is -0.4% of GDP, far below the target. That gap is what pushes governments toward exclusions or, eventually, a target change.",
+     "text": "Forecasters already expect a miss. The Focus median for the 2027 primary balance is -0.4% of GDP, against a target of 0.5%, with 60 respondents. That raises the political cost of keeping the target. But this dispersion gauge is untested. And expecting a miss is not the same as a bill being sent: Brazil has often kept targets on paper and used exclusions, which still resolves YES.",
      "effect": "lowers",
      "source_ids": [
-      "pol:br-fiscal-framework",
-      "pol:br-ploa-2027",
-      "fc:BR.primary.2027",
       "disp:2",
-      "fa:ifi"
+      "fc:BR.primary.2027",
+      "badge:series"
      ]
     },
     {
-     "text": "The resolution window is short and the question counts 'kept on paper through exclusions' as YES. Exclusions, such as the R$33.8 billion state-compensation payment that sits outside the spending cap, are the path of least resistance before the first bimonthly report around 22 March. So a formal bill by 31 March is the less likely way to loosen policy.",
+     "text": "The timing favours YES. Past cuts came with the April budget-guidelines bill or mid-year, after 31 March. The kept_exclusions route, meaning the target is kept on paper but met through carve-outs or one-offs, also counts as YES. Long rates rallied in the last week: the DI Jan-29 proxy fell from 14.59% to 13.81% and the longest fixed-rate bond from 14.97% to 14.33%. That is not a market expecting an imminent rewrite.",
      "effect": "raises",
      "source_ids": [
-      "pol:br-consumption-tax",
-      "ev:2026-12-17-br-2027-budget-ploa-vote-in-congress"
+      "sc:br-fiscal-2027",
+      "s:br.di.f29.proxy",
+      "s:br.td.pre_longest"
      ]
     }
    ],
-   "what_would_change_view": "I would lower P(yes) if the 17 December budget vote or the new minister's first statements question the 0.5% target, if a bill to change the target or LC 200/2023 is floated before March, or if the Focus 2027 primary median keeps sliding below -0.4%. I would raise it if the budget passes without new exclusions and the minister commits early to a spending freeze.",
-   "confidence": "low",
-   "most_likely_wrong": "A new term is the moment governments reset fiscal rules. The new team could send a bill to rewrite the framework in its first weeks, blaming the IFI gap on its predecessor's assumptions, rather than wait for April. The crowd's euphoria over the banker pick may then turn out to be the same mistake I am making. Leveraged funds are long BRL at the 99.4th percentile, though that badge is tested_no_lead. The 25 Nov DI rally, which took the Jan-29 proxy to 14.95%, came after a 255bp run-off shock driven by exactly this fear.",
+   "what_would_change_view": "Lower: ministers publicly questioning the 0.5% target; a new finance minister in January who signals a framework rewrite; the December budget vote adding exclusions on top of the R$40.1 billion of extra spending IFI flagged; the Focus 2027 primary median falling below -0.4. Higher: the budget passing in December without new exclusions, and a January finance-minister pick who commits to a freeze.",
+   "confidence": "medium",
+   "most_likely_wrong": "The re-elected government uses the start of its new term on 5 January to send a bill rewriting the target or the LC 200/2023 limits early, before the March bimonthly report. The crowd may be complacent here: last week's long-end rally and leveraged-fund BRL positioning at the 97.4th percentile (a tested_no_lead signal, so little weight) both lean optimistic. A second risk is resolution wording: PLP 299/2026, which is already before Congress, could be read as a bill changing the framework.",
    "source_ids": [
-    "h:00ee7192",
-    "h:08150ffd",
-    "h:73abc170",
+    "sc:br-fiscal-2027",
     "pol:br-fiscal-framework",
     "pol:br-ploa-2027",
-    "pol:br-consumption-tax",
-    "fc:BR.primary.2027",
-    "disp:2",
     "fa:ifi",
+    "disp:2",
+    "fc:BR.primary.2027",
+    "badge:series",
+    "s:br.di.f29.proxy",
+    "s:br.td.pre_longest",
     "cot:br.cot.brl",
     "badge:e",
-    "em:6",
-    "s:br.di.f29.proxy",
-    "ev:2026-12-17-br-2027-budget-ploa-vote-in-congress",
-    "ev:2027-01-05-br-presidential-inauguration-5-jan-not-1-jan"
+    "ev:2027-01-05-br-presidential-inauguration-5-jan-not-1-jan",
+    "ev:2026-12-17-br-2027-budget-ploa-vote-in-congress"
    ],
    "scenario_id": "br-fiscal-2027",
    "title": "Brazil 2027: fiscal-framework credibility",
    "country": "BR",
-   "ok": true,
-   "problems": [],
-   "date": "2026-11-30"
+   "ok": false,
+   "problems": [
+    "number 40.1 is not a snapshot value",
+    "number 40.1 is not a snapshot value"
+   ],
+   "date": "2026-12-06"
   },
   {
    "question_id": "sc:mx-midterms-2027",
@@ -392,48 +392,59 @@
   "BR": {
    "why_it_matters": [
     {
-     "text": "Lula has named a Bradesco banker as finance minister, and headlines say markets rose on the news. Our currency data stop before that reaction. USD/BRL PTAX fell 1.9% to 5.8573 on 24 Nov but was still up 1.25% on the week from 5.7851. For scale, after the 25 Oct run-off the real fell 8.4% and the 10-year yield jumped 255bp in a day. The appointment is the first test of whether that risk premium can come back out.",
-     "for": "currency",
+     "text": "Brazilian bonds have partly recovered from the post-run-off shock. em-macro recorded a +255bp jump in the 10-year the day after Lula's 25 Oct win. In the week to 3 Dec the longest fixed-rate Tesouro bond fell from 14.97% to 14.33%, the DI Jan-29 proxy from 14.59% to 13.81% and the longest IPCA+ real yield from 7.49% to 7.22%. This happened while the US 10-year rose from 4.85% to 5.08%, so the rally was home-grown: a bet that fiscal credibility holds. The last daily print already turned, with the DI Jan-29 proxy up from 13.71% to 13.81%.",
+     "for": "bonds",
      "source_ids": [
-      "h:00ee7192",
-      "h:08150ffd",
-      "h:73abc170",
-      "s:br.usdbrl.ptax",
+      "s:br.td.pre_longest",
+      "s:br.di.f29.proxy",
+      "s:br.td.ipca_longest",
+      "s:us.ust10y",
       "em:6"
      ]
     },
     {
-     "text": "Look at which yields fell on 25 Nov. The fixed-rate curve dropped: the DI Jan-29 proxy fell 21bp to 14.95% and the Jan-31 proxy fell 18bp to 15.24%. The longest fixed-rate Tesouro bond fell 11bp to 15.28%. The longest inflation-linked bond rose 2bp to 7.63%. So the rally came from lower inflation and risk compensation, not lower real rates. Even so, long nominal yields remain well above the 13.75% Selic.",
-     "for": "bonds",
-     "source_ids": [
-      "s:br.di.f29.proxy",
-      "s:br.di.f31.proxy",
-      "s:br.td.pre_longest",
-      "s:br.td.ipca_longest",
-      "s:br.selic.target"
-     ]
-    },
-    {
-     "text": "The fiscal arithmetic is still unresolved. The 2027 budget bill counts a surplus of R$83.4 billion (0.6% of GDP) against a 0.5% target. The Senate's fiscal watchdog (IFI) gets R$0.9 billion, which would require freezing about R$35.7 billion of spending. Economists in the Focus survey expect a deficit of 0.4% of GDP. The scenario's bad-case analog, the November 2024 spending package, moved the DI Jan-29 by 112bp and USD/BRL by 4.39% in three days.",
+     "text": "The fiscal gap is the core bond risk. The 2027 budget bill counts a R$83.4 billion surplus (0.6% of GDP) against the R$73.2 billion (0.5%) target. In IFI's scenario the result is only R$0.9 billion, which would require freezing about R$35.7 billion of discretionary spending. IFI also counts R$40,1 billion of spending added after the bill was sent. The Focus median for the 2027 primary balance is -0.4% of GDP, a deficit, so surveyed economists already expect the target to be missed in substance.",
      "for": "bonds",
      "source_ids": [
       "pol:br-fiscal-framework",
+      "fa:ifi",
       "fc:BR.primary.2027",
-      "sc:br-fiscal-2027"
+      "disp:2"
      ]
     },
     {
-     "text": "The 9 Dec Copom meets with unusually wide disagreement among forecasters. The Focus spread for the next decision is at the 82.5th percentile, flagged as extreme. This gauge has tested as leading misses against the survey median in Brazil. In-sample, a 25bp surprise moved the real about 0.4–0.7%. Out of sample, however, rate-surprise effects were weak.",
+     "text": "The official assumptions sit far from the surveys. The budget bill assumes 2.5% growth and 3.6% IPCA inflation for 2027. Focus expects 0.9% growth (cut 0.601 point in three months) and 5.19% inflation (raised 0.909 point). The 2027 year-end Selic median has risen to 13.0%. Weaker growth means less revenue, and stickier inflation means rates stay high for longer. Both push against the long-end rally.",
+     "for": "bonds",
+     "source_ids": [
+      "pol:br-ploa-2027",
+      "fc:BR.gdp.2027",
+      "fc:BR.inflation.2027",
+      "fc:BR.policy_rate.2027",
+      "badge:d"
+     ]
+    },
+    {
+     "text": "The real moved the opposite way to bonds. USD/BRL PTAX rose 2.71% in the week to 5.6934, including 1.55% on 4 Dec alone. That day coincided with the central bank liquidating three small non-bank lenders, and came two days after USTR proposed changes to its Section 301 action on Brazil. Neither is shown to be the cause. A weakening currency alongside falling local yields is a split worth watching, not yet a signal.",
      "for": "currency",
      "source_ids": [
-      "disp:1",
-      "badge:c",
-      "em:5",
-      "em:6"
+      "s:br.usdbrl.ptax",
+      "h:c1a8f5dd",
+      "h:a632ed0c",
+      "h:09c1be82"
      ]
     },
     {
-     "text": "Leveraged funds are net long the real by 27429 contracts, at the 99.4th percentile, so the good news is already widely owned. This positioning gauge is tested_no_lead, so it says little about timing. It does mean any disappointment would meet a crowded trade.",
+     "text": "The Copom meeting on 9 Dec is likely a non-event for the real unless it surprises. em-macro finds holds barely move currencies. A hawkish surprise lifted the real by 0.016% per basis point on day 1 (about 0.4–0.7% for a 25bp surprise), but rate-surprise regressions added almost nothing out of sample. Focus disagreement on this meeting is low (37.5th percentile). That gauge has a tested lead on misses against the survey median, so a surprise looks unlikely.",
+     "for": "currency",
+     "source_ids": [
+      "em:5",
+      "em:6",
+      "disp:1",
+      "badge:c"
+     ]
+    },
+    {
+     "text": "Leveraged funds hold a net long in the real of 22.1% of open interest, at the 97.4th percentile. This positioning gauge is tested_no_lead, so treat it as context only, not a timing signal. It does mean any fiscal disappointment meets a crowd already leaning the same way.",
      "for": "currency",
      "source_ids": [
       "cot:br.cot.brl",
@@ -443,114 +454,122 @@
    ],
    "watch": [
     {
-     "event_id": "ev:2026-11-30-br-focus-survey-bcb",
-     "what_to_watch": "This is the first Focus survey that can partly reflect the new finance minister. Watch whether the 2027 primary-balance median moves from -0.4% toward the 0.5% target, whether 2027 inflation (5.12%) stops rising, and whether the 2027 Selic median (13.0%) changes.",
-     "event": "Focus survey (BCB)",
-     "date": "2026-11-30"
-    },
-    {
      "event_id": "ev:2026-12-07-br-focus-survey-bcb",
-     "what_to_watch": "This is the last survey before Copom. Check whether the spread of forecasts for the December Selic narrows from its extreme reading, and whether any forecasters move away from 13.75%. A spread that stays wide means a higher chance of a surprise.",
+     "what_to_watch": "Whether the 2027 primary-balance median moves from -0.4% after the real's weak week, and whether 2027 IPCA (5.19%) and the 2027 Selic (13.0%) keep rising. Also check the spread of answers for the 9 Dec Selic, currently a tight 13.75%.",
      "event": "Focus survey (BCB)",
      "date": "2026-12-07"
     },
     {
      "event_id": "ev:2026-12-09-br-copom-decision-8-9-dec",
-     "what_to_watch": "A hold at 13.75% is expected by Focus and by Kalshi's 92% on exactly five cuts in 2026. A cut would be a dovish surprise. The bigger signal is the guidance for 2027 under the incoming government and rising inflation expectations. The FOMC decides the same day, so separate the US effect from the Copom effect.",
+     "what_to_watch": "A hold at 13.75% is expected. The statement matters more: does Copom cite fiscal risk or the gap between Focus inflation and the 3.6% budget assumption, and does it signal how long rates stay high? A hawkish tone could support the real. Note the FOMC also decides the same day.",
      "event": "Copom decision (8-9 Dec)",
      "date": "2026-12-09"
     },
     {
      "event_id": "ev:2026-12-14-br-focus-survey-bcb",
-     "what_to_watch": "Watch how forecasters read the Copom statement. Does the 2027 Selic median stay at 13.0% or move up toward what long fixed-rate yields already imply?",
+     "what_to_watch": "The first post-Copom survey. Watch whether the 2027 Selic median and its wide range (10.75% to 15.0%) shift in response to the statement.",
      "event": "Focus survey (BCB)",
      "date": "2026-12-14"
     },
     {
      "event_id": "ev:2026-12-15-br-senate-deadline-to-set-the-cbs-reference-rate",
-     "what_to_watch": "Check whether the Senate sets the CBS reference rate on time and at a level consistent with the bill's R$636 billion revenue projection. Also watch the R$33.8 billion compensation-fund payment, which sits outside the spending cap but counts toward the target.",
+     "what_to_watch": "Whether the Senate sets a CBS reference rate consistent with the R$636 billion of 2027 revenue the budget assumes. IFI lists the CBS rate as a main revenue risk. A delay or a lower rate weakens the target arithmetic.",
      "event": "Senate deadline to set the CBS reference rate",
      "date": "2026-12-15"
     },
     {
      "event_id": "ev:2026-12-17-br-2027-budget-ploa-vote-in-congress",
-     "what_to_watch": "This is the key event of the month, though the date is an estimate. Watch for new exclusions from the spending limit, revenue that Congress has not passed being counted, or amendments that shrink the R$83.4 billion counted surplus. These are the signposts for the 'kept through exclusions' branch, not the credible one.",
+     "what_to_watch": "No date is set yet. Watch whether Congress adds new carve-outs from the spending limit or counts revenue it has not passed (the 'kept through exclusions' branch), and whether the R$83.4 billion counted result survives amendments.",
      "event": "2027 budget (PLOA) vote in Congress",
      "date": "2026-12-17"
     },
     {
      "event_id": "ev:2026-12-21-br-focus-survey-bcb",
-     "what_to_watch": "Watch whether the 2027 primary-balance median and its spread react to the budget vote. A move further below -0.4% would be a signpost of a cut target.",
+     "what_to_watch": "The 2027 primary-balance median after the budget vote. A move further below -0.4% would signal economists reading the budget as loosening.",
      "event": "Focus survey (BCB)",
      "date": "2026-12-21"
     },
     {
      "event_id": "ev:2026-12-28-br-focus-survey-bcb",
-     "what_to_watch": "Holiday-thin survey. It gives a final read on 2027 inflation and Selic expectations before the 5 Jan inauguration. Treat small moves with caution.",
+     "what_to_watch": "A thin holiday week. Watch 2026 IPCA (5.17%) as the year closes and any drift in 2027 inflation expectations.",
      "event": "Focus survey (BCB)",
      "date": "2026-12-28"
+    },
+    {
+     "event_id": "ev:2027-01-04-br-focus-survey-bcb",
+     "what_to_watch": "The last survey before the inauguration. Check whether the 2027 primary balance and Selic medians price in a change of fiscal stance.",
+     "event": "Focus survey (BCB)",
+     "date": "2027-01-04"
+    },
+    {
+     "event_id": "ev:2027-01-05-br-presidential-inauguration-5-jan-not-1-jan",
+     "what_to_watch": "Who is named finance minister and whether they commit to the 0.5% target and the spending rule. Any talk of revising LC 200/2023 or the target is the key bad signpost for the real and the long end.",
+     "event": "Presidential inauguration (5 Jan, not 1 Jan)",
+     "date": "2027-01-05"
     }
    ],
    "risks": [
     {
-     "text": "Congress keeps the 0.5% target on paper but meets it through exclusions or one-off measures. Brazil has cut its own targets before, in 2015 and 2024. A full target cut has an analog of 112bp on the DI Jan-29 and 4.39% on USD/BRL.",
+     "text": "The budget passes with new exclusions or unfunded spending. The scenario page's judgement for that branch is DI Jan-29 +35bp and USD/BRL +1.5%. An outright target cut, by the Nov 2024 analog, was DI Jan-29 +112bp and USD/BRL +4.39% in three days. This would undo most of the last week's bond rally.",
      "source_ids": [
       "sc:br-fiscal-2027",
-      "pol:br-fiscal-framework",
+      "fa:ifi",
+      "pol:br-fiscal-framework"
+     ]
+    },
+    {
+     "text": "The new team questions the framework in January. Brazil cut its own primary targets in July 2015 and April 2024, so a revision is not unprecedented.",
+     "source_ids": [
+      "sc:br-fiscal-2027",
+      "primer:BR"
+     ]
+    },
+    {
+     "text": "US shocks arrive outside the calendar: the Section 301 changes on Brazil proposed on 2 Dec, or US 10-year yields (now 5.08%) continuing to rise. Either could weigh on the real regardless of domestic news.",
+     "source_ids": [
+      "h:09c1be82",
+      "s:us.ust10y",
+      "primer:US"
+     ]
+    },
+    {
+     "text": "Revenue shortfalls: the CBS rate, the unconverted Imposto Seletivo measure or a diesel-subsidy extension. Any of these would widen the gap between the budget's counted R$83.4 billion and IFI's R$0.9 billion.",
+     "source_ids": [
+      "pol:br-consumption-tax",
       "fa:ifi"
      ]
     },
     {
-     "text": "The relief rally fades if the minister's first moves do not include a spending freeze. Funds' record long-real position would then add to the selling, though the positioning signal has no tested timing value.",
+     "text": "Low-probability but worth tracking: the 4 Dec liquidations of a payment institution and two small credit companies turn into a wider confidence problem among non-bank lenders.",
      "source_ids": [
-      "cot:br.cot.brl",
-      "badge:e",
-      "h:f756fa0c"
-     ]
-    },
-    {
-     "text": "A Copom surprise in either direction, given the extreme spread of forecasts for the decision.",
-     "source_ids": [
-      "disp:1",
-      "badge:c",
-      "em:5"
-     ]
-    },
-    {
-     "text": "Inflation expectations keep drifting up. The 2027 IPCA median is 5.12%, up 0.881 over three months, which would force the 2027 Selic path higher than the 13.0% median.",
-     "source_ids": [
-      "fc:BR.inflation.2027",
-      "fc:BR.policy_rate.2027"
-     ]
-    },
-    {
-     "text": "US trade action that arrives off any calendar. USTR has invited comment on modifying its Section 301 action against Brazil.",
-     "source_ids": [
-      "h:8d711197",
-      "primer:US"
+      "h:c1a8f5dd",
+      "h:a632ed0c",
+      "h:fea978a9"
      ]
     }
    ],
    "consensus": {
-    "view": "Focus expects the Selic to stay at 13.75% through year-end, and Kalshi puts 92% on exactly five cuts in 2026, so no December move. Focus then sees the Selic at 13.0% at end-2027 despite 2027 inflation of 5.12% and growth of only 1.0%. Economists already doubt the fiscal target, with a median 2027 primary deficit of 0.4% of GDP against the official 0.5% surplus. Markets are more cautious than the survey on rates: fixed-rate yields sit near 15% (Jan-29 proxy 14.95%, Jan-31 proxy 15.24%). They are optimistic on the real, with headlines saying the banker pick lifted markets and leveraged funds at a record long.",
+    "view": "Surveys and markets expect a Selic hold at 13.75% on 9 Dec: the Focus median is 13.75% with very low dispersion across 144 respondents, and Kalshi puts 95% on exactly five cuts in 2026. Focus sees inflation near 5.17% for 2026 and 5.19% for 2027, a 2027 year-end Selic of 13.0% and 2027 growth of 0.9%. On fiscal policy, Focus expects a 2027 primary deficit of 0.4% of GDP, against the government's counted surplus of 0.6%. Markets have meanwhile priced a partial fiscal relief rally: DI Jan-29 at 13.81% from 14.59% a week earlier. Leveraged funds are heavily long the real (97.4th percentile), even though USD/BRL rose to 5.6934.",
     "source_ids": [
-     "fc:BR.policy_rate.2026",
      "disp:1",
      "ks:KXBRRATECUT-27JAN01-E5",
-     "fc:BR.policy_rate.2027",
+     "fc:BR.inflation.2026",
      "fc:BR.inflation.2027",
+     "fc:BR.policy_rate.2027",
      "fc:BR.gdp.2027",
      "fc:BR.primary.2027",
+     "pol:br-fiscal-framework",
      "s:br.di.f29.proxy",
-     "s:br.di.f31.proxy",
-     "h:00ee7192",
-     "cot:br.cot.brl"
+     "cot:br.cot.brl",
+     "s:usdbrl"
     ]
    },
-   "might_be_wrong": "The shared error may be treating the finance minister as the fiscal fix. What actually decides the outcome is Congress and the gap between the bill's R$83.4 billion and IFI's R$0.9 billion, and that is voted on around 17 Dec, before the minister even takes office on 5 Jan. The Focus path also looks internally inconsistent: Selic cuts to 13.0% in 2027 alongside rising inflation expectations and a missed primary target. The fixed-rate curve already disagrees with it. The case against my scepticism is the '2003 comparison' in the headlines: a credible minister who freezes spending early would deliver the credible branch (DI Jan-29 -30bp, USD/BRL -1.5%). Neither mispricing models nor positioning have shown forecasting power out of sample, so this is a judgement on fiscal politics, not a model signal.",
-   "date": "2026-11-30",
-   "verified": true,
-   "problems": []
+   "might_be_wrong": "The shared error may be framing fiscal credibility as 'is the 0.5% target formally kept?' Formal compliance can be met through legal deductions while the effective result (R$18.6 billion in the bill, about R$0.9 billion counted in IFI's scenario) and the Focus -0.4% median point to a substantive miss. A bond rally priced on 'target kept' can unwind on 'kept through exclusions' without any headline target cut, and the 2024 precedent of cutting a target came in April, after a 31 March checkpoint. Second, everyone is watching Copom, but holds are non-events and dispersion says a surprise is unlikely. The real risk to the long end is the budget vote and the January team. Third, the bond-currency split last week (yields down, real down 2.71%) suggests foreign money is less convinced than local rates. em-macro found Brazil currency-mispricing signals worse than no change, and long-BRL positioning is untested as a lead, so neither side's comfort is evidence. The single most likely way this note is wrong: the budget passes cleanly, a credible finance minister is named, and the rally simply extends.",
+   "date": "2026-12-06",
+   "verified": false,
+   "problems": [
+    "unknown source id s:usdbrl"
+   ]
   },
   "MX": {
    "why_it_matters": [
@@ -811,7 +830,7 @@
   "GOLD": {
    "why_it_matters": [
     {
-     "text": "Gold rose 4.36% over the week to 3668.5 USD per ounce. Over roughly the same week the US 10-year real yield (the after-inflation return on Treasuries, which is gold's main competitor) fell 15 bp to 2.73%. Falling real yields are the textbook support for gold, so the direction fits. The size does not: gold jumped 3.75% between 25 and 27 November, while the real yield fell only 6 bp on its latest day.",
+     "text": "Gold rose 4.96% in a week, from 3639.6 to 3820.1, while the usual brake on gold tightened: the US 10-year real yield (the return on inflation-protected Treasuries) rose from 2.73% to 2.95%. Gold normally falls when real yields rise, because holding it means giving up that return. A rally against rising real yields means something else is driving it, and that driver can reverse faster than rates.",
      "for": "gold",
      "source_ids": [
       "s:gl.gold",
@@ -819,127 +838,113 @@
      ]
     },
     {
-     "text": "Treasuries rallied hard. The 10-year fell 22 bp over the week to 4.85% and the 2-year fell 19 bp to 4.61%. Even so, the 2-year still sits above the effective fed funds rate of 3.88% and the 4.0% upper limit of the target range. The bond market has trimmed its view of how high rates go, but it is not pricing a run of Fed cuts.",
-     "for": "bonds",
+     "text": "The most likely other driver is fear. The Geopolitical Risk index jumped from 105.259 to 136.601 in a week. Yet the VIX, the US stock-market fear gauge, fell from 26.8 to 18.46, so this is not a broad flight from risk. Silver rose 7.72% to 46.5, faster than gold. That points to speculative momentum as much as safe-haven buying.",
+     "for": "gold",
      "source_ids": [
-      "s:us.ust10y",
-      "s:us.ust2y",
-      "s:us.fedfunds",
-      "s:us.fed.upper"
+      "s:gl.gpr",
+      "s:us.vix",
+      "s:gl.silver"
      ]
     },
     {
-     "text": "The dollar does not explain the gold move. In the latest data the broad dollar index rose 0.77% in the week to 20 November, to 123.5978, and EUR/USD slipped 0.48% to 1.0981. Both series stop before gold's jump, so a weaker dollar behind the late-November rally is not shown in the data we have.",
+     "text": "Central-bank buying, the slow structural support under gold, showed 0.0 tonnes among IMF reporters in the month to 30 November, after 38.06 tonnes the month before. A flat zero may partly be incomplete reporting. Even so, the latest leg up cannot be credited to official demand.",
+     "for": "gold",
+     "source_ids": [
+      "s:gl.cbgold"
+     ]
+    },
+    {
+     "text": "US rates set the bar for emerging-market bonds. The 2-year Treasury yield jumped from 4.61% to 4.86% in a week, well above the Fed funds upper limit of 4.0% (effective rate 3.89%), and the 10-year reached 5.08%. A higher US yield floor makes it harder for Brazil's and Mexico's long yields to keep falling.",
+     "for": "bonds",
+     "source_ids": [
+      "s:us.ust2y",
+      "s:us.fed.upper",
+      "s:us.fedfunds",
+      "s:us.ust10y"
+     ]
+    },
+    {
+     "text": "The broad dollar barely moved: it stood at 123.9881 on 27 November, slightly up on the week. EUR/USD drifted down to 1.0894. The gold rally is therefore not a weak-dollar story. Off-calendar US trade actions matter more for individual currencies: USTR proposed changes to its Section 301 action on Brazil on 2 December, the same week USD/BRL rose 2.71%.",
      "for": "currency",
      "source_ids": [
       "s:us.usd.broad",
-      "s:eu.eurusd"
-     ]
-    },
-    {
-     "text": "Silver rose 9.11% between 25 and 27 November, to 43.702, far more than gold. Moves that sharp in the smaller, more speculative metal often reflect momentum buying and short covering rather than a change in fundamentals. The frozen gold model expects silver to fall 1.95% over the next five trading days and gold to gain only 0.28%. That model has been scored out of sample on just 3 weeks, so treat it as a weak check, not a forecast to lean on.",
-     "for": "gold",
-     "source_ids": [
-      "s:gl.silver",
-      "gold:model",
-      "badge:series"
-     ]
-    },
-    {
-     "text": "Central-bank net gold purchases fell to 15.1 tonnes in October from 41.96 in September. Over the same week the Geopolitical Risk index fell from 189.29 to 150.145. Two of the drivers usually cited for gold, official buying and geopolitical fear, were weakening while the price rose.",
-     "for": "gold",
-     "source_ids": [
-      "s:gl.cbgold",
-      "s:gl.gpr"
-     ]
-    },
-    {
-     "text": "US trade policy is a two-way risk. USTR proposed actions in 14 Section 301 investigations on manufacturing overcapacity, and the administration is reported to be considering higher tariffs on India and China. USTR also said the proposed tariffs are unlikely to take effect for a couple of months. Tariff shocks can lift gold as a haven or lift the dollar, which works against gold.",
-     "for": "gold",
-     "source_ids": [
-      "h:6145ff93",
-      "h:8fcc03d3",
-      "h:51aa543f",
-      "h:65163b10"
+      "s:eu.eurusd",
+      "h:09c1be82",
+      "s:br.usdbrl.ptax"
      ]
     }
    ],
    "watch": [
     {
      "event_id": "ev:2026-12-09-global-fomc-decision",
-     "what_to_watch": "Whether the Fed holds the target range at an upper limit of 4.0%, and whether the statement validates last week's 19 bp fall in the 2-year yield or pushes back on it. Most rate decisions are anticipated and move markets little; the reaction comes from surprises. If the 2-year climbs back toward the 4.8% it held a week earlier, the support under gold weakens.",
+     "what_to_watch": "Whether the Fed holds the upper limit at 4.0% and, above all, whether its statement backs the bond market's view. The 2-year Treasury at 4.86% sits far above that ceiling, so the market is pricing tighter policy than today's. If the Fed sounds relaxed about rates, expect a sharp fall in the 2-year and 10-year (5.08%), a softer dollar and relief for Brazil and Mexico. A hawkish tone would push US yields further up. The em-macro findings show that rate decisions are mostly anticipated, so the message matters more than the decision itself.",
      "event": "FOMC decision",
      "date": "2026-12-09"
     },
     {
      "event_id": "gev:2026-12-09-fomc-rate-decision-and-projections",
-     "what_to_watch": "The dot plot (each official's expected rate path). Watch whether the dots imply cuts that would pull the 2-year, now 4.61%, down toward the 3.88% effective rate, or confirm higher for longer. The key gauge for gold is the 10-year real yield. If it stays near 2.73% or falls, the rally has a rates basis. If it moves back to the 2.88% of a week earlier, gold's 3668.5 looks exposed, and silver more so.",
+     "what_to_watch": "The projections ('dot plot') and how gold reacts to them. The key test is whether gold keeps ignoring real yields: if the 10-year real yield climbs above 2.95% after hawkish projections and gold still holds near 3820.1, the fear and momentum bid is strong. If gold falls hard on the same move, last week's rally was borrowed and the usual link to real yields is back. A dovish surprise would add a rates tailwind to a market already up 4.96% in a week.",
      "event": "FOMC rate decision and projections",
      "date": "2026-12-09"
     },
     {
      "event_id": "ev:2026-12-17-global-ecb-monetary-policy-decision",
-     "what_to_watch": "Gold feels the ECB mainly through EUR/USD, last at 1.0981. A hawkish ECB that lifts the euro would weaken the dollar and help gold; a dovish one would do the reverse. Also check whether the Bund, at 3.33%, moves with Treasuries. The only short-rate consensus in the snapshot is a single OECD figure of 2.24% from June, so it is a poor guide.",
+     "what_to_watch": "The euro-area rate path and its effect on EUR/USD (1.0894) and the Bund (3.29%). The OECD's 3-month euro rate forecast for 2027, at 2.77%, has risen 0.533 point in three months, so some tightening is already expected. A hawkish ECB that lifts the euro would weaken the broad dollar and help gold in dollar terms. A dovish one would strengthen the dollar against gold. For France, watch whether ECB language on fiscal discipline touches the OAT-Bund spread in the same week as the 10 December budget deadline.",
      "event": "ECB monetary policy decision",
      "date": "2026-12-17"
     }
    ],
    "risks": [
     {
-     "text": "A hawkish Fed surprise on 9 December could undo the bond rally. Real yields could go back toward 2.88% and the 2-year toward 4.8%, removing the main support for gold's latest leg higher.",
+     "text": "Real-yield gravity comes back. If the FOMC projections lift the 10-year real yield above 2.95% and the fear premium fades at the same time, gold has no rates support under a 4.96% weekly gain.",
      "source_ids": [
       "s:us.tips10",
-      "s:us.ust2y",
-      "ev:2026-12-09-global-fomc-decision"
-     ]
-    },
-    {
-     "text": "A speculative reversal. Silver's 9.11% jump and gold's 3.75% move both outran the rate changes, and the frozen model points to a pullback in silver. A fast unwind in silver could drag gold down with it.",
-     "source_ids": [
-      "s:gl.silver",
       "s:gl.gold",
-      "gold:model"
+      "gev:2026-12-09-fomc-rate-decision-and-projections"
      ]
     },
     {
-     "text": "Fading official demand. If central-bank buying stays near October's 15.1 tonnes rather than September's 41.96, a structural buyer is less present to absorb selling on dips.",
+     "text": "The geopolitical spike fades. The Geopolitical Risk index at 136.601 jumped in a single day. Daily spikes in this index often reverse, and the falling VIX suggests markets do not see a wider crisis.",
      "source_ids": [
-      "s:gl.cbgold"
-     ]
-    },
-    {
-     "text": "Tariff escalation could strengthen the dollar instead of driving buyers into gold, especially with the VIX still elevated at 26.8 and markets fragile.",
-     "source_ids": [
-      "h:6145ff93",
-      "h:8fcc03d3",
+      "s:gl.gpr",
       "s:us.vix"
      ]
     },
     {
-     "text": "Data blind spots. The dollar index and EUR/USD stop at 20 November and central-bank buying is monthly, so the drivers of last week's move cannot be fully checked.",
+     "text": "Official demand stays absent. If the next IMF reserves reading confirms near-zero central-bank buying after 38.06 tonnes in October, a key argument for gold's floor weakens.",
      "source_ids": [
-      "s:us.usd.broad",
-      "s:eu.eurusd",
       "s:gl.cbgold"
+     ]
+    },
+    {
+     "text": "Speculative overshoot in silver. A 7.72% weekly jump to 46.5 can unwind quickly, and a silver sell-off tends to drag gold with it.",
+     "source_ids": [
+      "s:gl.silver"
+     ]
+    },
+    {
+     "text": "US trade announcements arrive off calendar, as with the Section 301 proposal on Brazil. They can move the dollar and emerging-market currencies abruptly in either direction.",
+     "source_ids": [
+      "h:09c1be82",
+      "primer:US"
      ]
     }
    ],
    "consensus": {
-    "view": "No survey of gold or Fed expectations is in the snapshot, so consensus has to be read from prices. Markets moved toward a calmer, lower-rate story. The 10-year fell to 4.85%, the real yield to 2.73% and the VIX eased to 26.8 from 28.29, while gold rose 4.36% on the week and silver 6.5%. The 2-year at 4.61% is still above the 3.88% effective fed funds rate, so bonds are not pricing an easing cycle. The frozen gold model expects only a 0.28% gold move and a 1.95% fall in silver over the next five days. The project's evidence badges mark gold and US rate series as background only, not tested as leading signals.",
+    "view": "Market prices point in two directions. The bond market expects tighter US policy: the 2-year at 4.86% is well above the 4.0% upper limit, and real yields have risen to 2.95%. The gold market behaves as if that does not matter, pricing fear and momentum (gold at 3820.1, silver at 46.5). The frozen gold-events model expects a further 0.83% for gold and 0.49% for silver over five days. That model uses data only to 27 November, before last week's real-yield jump, and has been scored out of sample on just 4 weeks, so it deserves little weight. For the euro area, the OECD expects the 3-month rate to rise from 2.4% for 2026 to 2.77% for 2027.",
     "source_ids": [
-     "s:us.ust10y",
+     "s:us.ust2y",
+     "s:us.fed.upper",
      "s:us.tips10",
-     "s:us.vix",
      "s:gl.gold",
      "s:gl.silver",
-     "s:us.ust2y",
-     "s:us.fedfunds",
      "gold:model",
-     "badge:series"
+     "fc:FR.rate.2026",
+     "fc:FR.rate.2027"
     ]
    },
-   "might_be_wrong": "The shared error may be reading last week as a coherent turn toward Fed easing that justifies gold at 3668.5. The data do not line up. The 2-year at 4.61% still sits well above the 3.88% effective rate, and the real yield fell far less than gold rose. Geopolitical risk fell over the week from 189.29 to 150.145, central-bank buying dropped to 15.1 tonnes, and the latest dollar data show a firmer dollar, not a weaker one. That leaves momentum, concentrated in silver's 9.11% jump, as the likeliest driver, and momentum moves can reverse quickly if the 9 December FOMC sounds firm. The most likely way this sceptical view is wrong: a dovish dot plot or a sharp tariff escalation gives the rally the fundamental basis it currently lacks.",
-   "date": "2026-11-30",
+   "might_be_wrong": "The shared error may be that both bond and gold traders are extrapolating one week. The bond market has repriced the 2-year by 25bp toward tighter policy, and gold traders have bought a geopolitical spike. If the FOMC on 9 December does not validate tightening, the 2-year yield and the dollar fall and gold could extend. But then the reason would be lower real yields, not fear. If the Fed does validate it and the Geopolitical Risk index drops back from 136.601, gold loses both supports at once, with no central-bank buying underneath (0.0 tonnes last month). Either way, the current rally's explanation is the weak point, not its direction. Nothing tested in the evidence badges gives an edge here. The em-macro results show rate-surprise effects add almost nothing out of sample (em:6), so confidence should be low.",
+   "date": "2026-12-06",
    "verified": true,
    "problems": []
   }
