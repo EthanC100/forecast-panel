@@ -19,12 +19,12 @@
    }
   },
   "2026-12": {
-   "usd": 0.582116,
-   "calls": 12,
+   "usd": 1.359015,
+   "calls": 22,
    "by_role": {
-    "extraction": 0.023741,
+    "extraction": 0.028084,
     "assessments": 0.003626,
-    "judgement": 0.554749
+    "judgement": 1.327305
    }
   }
  },
@@ -1733,25 +1733,135 @@
    "cache_read": 0,
    "output": 2733,
    "usd": 0.226518
+  },
+  {
+   "at": "2026-12-07T04:44:17Z",
+   "role": "extraction",
+   "mode": "batch",
+   "input": 38837,
+   "cache_write_5m": 0,
+   "cache_write_1h": 0,
+   "cache_read": 0,
+   "output": 9606,
+   "usd": 0.004343
+  },
+  {
+   "at": "2026-12-07T04:46:19Z",
+   "role": "judgement",
+   "mode": "batch",
+   "input": 288,
+   "cache_write_5m": 0,
+   "cache_write_1h": 0,
+   "cache_read": 48399,
+   "output": 2264,
+   "usd": 0.028056
+  },
+  {
+   "at": "2026-12-07T04:46:19Z",
+   "role": "judgement",
+   "mode": "batch",
+   "input": 281,
+   "cache_write_5m": 0,
+   "cache_write_1h": 0,
+   "cache_read": 48399,
+   "output": 2159,
+   "usd": 0.026992
+  },
+  {
+   "at": "2026-12-07T04:46:19Z",
+   "role": "judgement",
+   "mode": "batch",
+   "input": 216,
+   "cache_write_5m": 0,
+   "cache_write_1h": 48399,
+   "cache_read": 0,
+   "output": 2501,
+   "usd": 0.219038
+  },
+  {
+   "at": "2026-12-07T04:46:19Z",
+   "role": "judgement",
+   "mode": "batch",
+   "input": 250,
+   "cache_write_5m": 0,
+   "cache_write_1h": 48280,
+   "cache_read": 0,
+   "output": 4577,
+   "usd": 0.23939
+  },
+  {
+   "at": "2026-12-07T04:46:19Z",
+   "role": "judgement",
+   "mode": "batch",
+   "input": 578,
+   "cache_write_5m": 0,
+   "cache_write_1h": 0,
+   "cache_read": 48280,
+   "output": 7969,
+   "usd": 0.085674
+  },
+  {
+   "at": "2026-12-07T04:46:19Z",
+   "role": "judgement",
+   "mode": "batch",
+   "input": 236,
+   "cache_write_5m": 0,
+   "cache_write_1h": 0,
+   "cache_read": 48280,
+   "output": 7155,
+   "usd": 0.07685
+  },
+  {
+   "at": "2026-12-07T04:46:19Z",
+   "role": "judgement",
+   "mode": "batch",
+   "input": 282,
+   "cache_write_5m": 0,
+   "cache_write_1h": 0,
+   "cache_read": 48280,
+   "output": 3573,
+   "usd": 0.041122
+  },
+  {
+   "at": "2026-12-07T04:46:19Z",
+   "role": "judgement",
+   "mode": "batch",
+   "input": 251,
+   "cache_write_5m": 0,
+   "cache_write_1h": 0,
+   "cache_read": 48399,
+   "output": 2128,
+   "usd": 0.026622
+  },
+  {
+   "at": "2026-12-07T04:46:19Z",
+   "role": "judgement",
+   "mode": "batch",
+   "input": 346,
+   "cache_write_5m": 0,
+   "cache_write_1h": 0,
+   "cache_read": 48399,
+   "output": 2328,
+   "usd": 0.028812
   }
  ],
  "cap_usd": 15.0,
  "expected_month_usd": {
-  "total_usd": 9.88,
+  "total_usd": 9.66,
   "cap_usd": 15.0,
-  "computed_on": "2026-12-06",
+  "computed_on": "2026-12-07",
   "breakdown": {
-   "extraction_daily_x30": 0.12,
-   "judgement_weekly_x4.3": 3.72,
-   "judgement_near_catalysts": 6.03,
+   "extraction_daily_x30": 0.118,
+   "judgement_weekly_x4.3": 3.67,
+   "judgement_near_catalysts": 5.86,
    "assessments_monthly": 0.004
   },
   "assumptions": {
-   "extraction_per_day_usd": 0.004,
-   "judgement_per_week_usd": 0.865,
+   "extraction_per_day_usd": 0.0039,
+   "judgement_per_week_usd": 0.854,
    "catalyst_refresh_days_next_30": 10,
    "requests_per_weekly_judgement": 9,
-   "prefix_tokens": 46514,
+   "prefix_tokens": 45160,
    "batch_discount": 0.5,
    "output_tokens_per_judgement_request": 5000,
    "output_tokens_per_extraction": 8000
