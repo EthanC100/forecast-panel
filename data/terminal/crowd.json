@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T02:19:56Z",
+ "generated_at": "2026-12-08T07:58:39Z",
  "gauges": [
   {
    "id": "a",
@@ -1011,7 +1011,7 @@
       "source_id": "ExpectativasMercadoSelic/baseCalculo=0",
       "source_url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoSelic",
       "as_of": "2026-12-04",
-      "fetched_at": "2026-12-08T02:19:51Z",
+      "fetched_at": "2026-12-08T07:44:28Z",
       "frequency": "daily (business days)",
       "series": "br.focus.selic_meeting",
       "evidence": {
@@ -1043,7 +1043,7 @@
       "source_id": "ExpectativasMercadoAnuais/Resultado primário/baseCalculo=0",
       "source_url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais",
       "as_of": "2026-12-04",
-      "fetched_at": "2026-12-08T02:19:49Z",
+      "fetched_at": "2026-12-08T07:44:26Z",
       "frequency": "daily (business days)",
       "series": "br.focus.primary",
       "evidence": {
@@ -1076,7 +1076,7 @@
       "source_id": "SIE SR14139, SR14144, SR14142, SR14143, SR14146, SR14151, SR14149, SR14150 (median, sd, min, max for years t and t+1)",
       "source_url": "https://www.banxico.org.mx/SieInternet/consultaSerieGrafica.do?s=SR14139,SR14144,SR14142,SR14143,SR14146,SR14151,SR14149,SR14150,CF300,1",
       "as_of": "2026-11-01",
-      "fetched_at": "2026-12-05T03:41:17Z",
+      "fetched_at": "2026-12-08T07:46:10Z",
       "frequency": "monthly",
       "series": "mx.survey.inflation",
       "evidence": {
@@ -1192,7 +1192,7 @@
       "source_id": "CFTC contract 102741: TFF gpe5-46if + legacy 6dca-aqww",
       "source_url": "https://publicreporting.cftc.gov/resource/gpe5-46if.json",
       "as_of": "2026-12-01",
-      "fetched_at": "2026-12-05T03:41:58Z",
+      "fetched_at": "2026-12-08T07:47:12Z",
       "frequency": "weekly (Tuesday positions, released Friday)",
       "series": "br.cot.brl",
       "evidence": {
@@ -1222,7 +1222,7 @@
       "source_id": "CFTC contract 095741: TFF gpe5-46if + legacy 6dca-aqww",
       "source_url": "https://publicreporting.cftc.gov/resource/gpe5-46if.json",
       "as_of": "2026-12-01",
-      "fetched_at": "2026-12-05T03:42:00Z",
+      "fetched_at": "2026-12-08T07:47:13Z",
       "frequency": "weekly (Tuesday positions, released Friday)",
       "series": "mx.cot.mxn",
       "evidence": {
@@ -1377,9 +1377,9 @@
      "scenarios": [
       "br-fiscal-2027"
      ],
-     "distance": "20-day move in DI Jan-29 (proxy) is 138 bp, percentile 95.4 over 3 years",
-     "near": true,
-     "percentile": 95.4,
+     "distance": "20-day move in DI Jan-29 (proxy) is 91 bp, percentile 87.6 over 3 years",
+     "near": false,
+     "percentile": 87.6,
      "why": "When rates gap, the Treasury cuts fixed-rate supply and leans on floating (LFT) issuance; a move above the 90th percentile is the zone where that has happened."
     }
    ]
@@ -1392,7 +1392,7 @@
    "question": "By 31 March 2027, will Brazil keep its 2027 primary-balance target at +0.5% of GDP and the LC 200/2023 spending rule unchanged, with no bill sent to Congress to change either?",
    "date": "2027-01-05",
    "days": 28,
-   "score": 1.0,
+   "score": 0.7,
    "signals": [
     {
      "signal": "positioning near the event",
@@ -1405,12 +1405,23 @@
      "detail": "2027 Primary balance (official: central government; Focus: consolidated public sector): official 0.5 vs independent -0.4",
      "strength": 0.9,
      "badge": "untested"
-    },
+    }
+   ]
+  },
+  {
+   "scenario": "fr-budget-2027",
+   "title": "France 2027 budget and the Article 47 deadline",
+   "question": "Will France's 2027 budget law (loi de finances pour 2027) be promulgated by 31 December 2026?",
+   "date": "2026-12-10",
+   "days": 2,
+   "score": 0.4,
+   "signals": [
     {
-     "signal": "forced-flow threshold",
-     "detail": "Auction stress: Tesouro shrinks or cancels fixed-rate auctions in volatile weeks: 20-day move in DI Jan-29 (proxy) is 138 bp, percentile 95.4 over 3 years",
-     "strength": 1.0,
-     "badge": "context"
+     "signal": "market vs base rate",
+     "detail": "market 74% vs base rate 50%",
+     "strength": 0.8,
+     "badge": "untested",
+     "hidden_market": true
     }
    ]
   },
@@ -1427,23 +1438,6 @@
      "detail": "Investment-grade index eligibility (middle rating BBB- or better): 1 notch (Fitch) and 1 notch (Moody's) cuts take the middle rating to junk",
      "strength": 1.0,
      "badge": "context"
-    }
-   ]
-  },
-  {
-   "scenario": "fr-budget-2027",
-   "title": "France 2027 budget and the Article 47 deadline",
-   "question": "Will France's 2027 budget law (loi de finances pour 2027) be promulgated by 31 December 2026?",
-   "date": "2026-12-10",
-   "days": 2,
-   "score": 0.008,
-   "signals": [
-    {
-     "signal": "market vs base rate",
-     "detail": "market 50% vs base rate 50%",
-     "strength": 0.016666666666666684,
-     "badge": "untested",
-     "hidden_market": true
     }
    ]
   },
