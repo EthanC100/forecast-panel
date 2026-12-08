@@ -1,230 +1,38 @@
 {
- "date": "2026-12-07",
- "generated_at": "2026-12-07T04:46:19Z",
- "why": "weekly judgement",
- "verified": true,
+ "date": "2026-12-08",
+ "generated_at": "2026-12-08T08:40:10Z",
+ "why": "within 3 days of Copom decision (8-9 Dec) (2026-12-09)",
+ "verified": false,
  "questions": [
   {
    "question_id": "sc:fr-budget-2027",
-   "base_rate_used": "The scenario page's base rate is 19 of 21 budgets promulgated by 31 December (90.5%), covering the 2006-2026 budget laws. That class is dominated by years when governments had majorities. The two failures are the last two cycles under the minority regime: the Barnier government fell in December 2024, and a special law replaced the budget in December 2025. I therefore treat the minority-era record since June 2022 as the relevant class and start well below 90.5%, near a coin flip.",
-   "p_yes": 45,
-   "branches": [
-    {
-     "id": "adopted",
-     "p": 40
-    },
-    {
-     "id": "ordinance",
-     "p": 5
-    },
-    {
-     "id": "special_law",
-     "p": 40
-    },
-    {
-     "id": "censure_fall",
-     "p": 15
-    }
-   ],
-   "factors": [
-    {
-     "text": "The regime has changed. Since the 2024 dissolution the government is a minority, and each of the last two budget cycles ended without a budget law by 31 December: a censure in 2024 and a special law in 2025. A special law is now a familiar, low-cost fallback that the market treated calmly, so parties pay little price for withholding votes.",
-     "effect": "lowers",
-     "source_ids": [
-      "sc:fr-budget-2027",
-      "primer:FR"
-     ]
-    },
-    {
-     "text": "The politics are harder than last year. The 2027 bill freezes basic pensions except the lowest and the civil-service pay index, while the 2026 law only suspended the pension reform. The presidential election is in spring 2027 and the RN candidate is priced near half. Opposition parties gain little from co-signing austerity months before that vote. The High Council of Public Finance (HCFP) calls the 1.0% growth assumption optimistic, which invites amendments that widen the gap.",
-     "effect": "lowers",
-     "source_ids": [
-      "pol:fr-budget-2027",
-      "pol:fr-pensions",
-      "fa:hcfp",
-      "pm:679018",
-      "ks:KXFRENCHPRES-27-MLEP"
-     ]
-    },
-    {
-     "text": "There is real pressure to finish. The OAT-Bund spread jumped from 96.7 bp to 147.4 bp in the October monthly average, and Kalshi prices use of Article 49.3 at 71.0%. A government willing to force the text through with 49.3 and survive a censure vote, as in the 2022 and 2023 cycles, can still get a law promulgated before year-end. Article 47 ordinances are a further, untested route.",
-     "effect": "raises",
-     "source_ids": [
-      "s:fr.spread.oat_bund.ecb_m",
-      "ks:KXFRANCE493-27JAN01",
-      "sc:fr-budget-2027"
-     ]
-    }
-   ],
-   "what_would_change_view": "I would move up if the Socialists or Les Républicains (LR) say they will not censure a 49.3 text, or if the joint committee (CMP) agrees in mid-December. I would move up further if the government says it will use Article 47 after the 10 Dec deadline, since the ordinance route counts as YES. I would move down if a loi spéciale is tabled, if no CMP agreement is reached by mid-December, or if a censure motion gathers Socialist votes.",
-   "confidence": "low",
-   "most_likely_wrong": "The government uses 49.3 on the CMP text and survives the censure vote, as happened in the 2022 and 2023 cycles. A wider spread and fear of a rating action (the KBRA review on 11 Dec) could make the opposition abstain, so the budget is promulgated by 31 December. Markets near 50% (Polymarket 49.5%, Kalshi 51.0%) carry little information on their own, because prediction-market signals are badged tested_no_lead and these markets are thinly traded. Both they and I may be anchoring too heavily on the last two years.",
-   "source_ids": [
-    "sc:fr-budget-2027",
-    "primer:FR",
-    "pol:fr-budget-2027",
-    "pol:fr-pensions",
-    "fa:hcfp",
-    "s:fr.spread.oat_bund.ecb_m",
-    "ks:KXFRANCE493-27JAN01",
-    "pm:1722538",
-    "ks:KXFRANCEBUDGET-27JAN01",
-    "pm:679018",
-    "ks:KXFRENCHPRES-27-MLEP",
-    "badge:series",
-    "ev:2026-12-10-fr-budget-plf-2027-article-47-70-day-deadline",
-    "ev:2026-12-11-fr-kbra-sovereign-rating-review-france"
-   ],
    "scenario_id": "fr-budget-2027",
    "title": "France 2027 budget and the Article 47 deadline",
-   "country": "FR",
-   "ok": true,
-   "problems": [],
-   "date": "2026-12-07"
+   "ok": false,
+   "problems": [
+    "API error: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChoxYzy3uvpyxhKNp9jf7, path: /v1/messages, type: invali"
+   ],
+   "date": "2026-12-08"
   },
   {
    "question_id": "sc:fr-pres-2027",
-   "base_rate_used": "The scenario's base rate ('final-poll leader won 4 of 4; RMS poll error 5.78 pp') applies only to final polls, and the snapshot has no polls. Even with polls, the error six months out would be larger than 5.78 pp. So I start from the market price as a last resort: Polymarket gives Le Pen 45.6% plus Bardella 1.2% (pm:679018, pm:679019), and Kalshi gives Le Pen 48.0% (ks:KXFRENCHPRES-27-MLEP). That puts the RN candidate at roughly 47-48%.",
-   "p_yes": 45,
-   "branches": [
-    {
-     "id": "rn",
-     "p": 45
-    },
-    {
-     "id": "centre_right",
-     "p": 40
-    },
-    {
-     "id": "left",
-     "p": 15
-    }
-   ],
-   "factors": [
-    {
-     "text": "France's fiscal strain helps an anti-establishment candidate. The monthly OAT-Bund spread rose to 147.4 bp from 96.7 bp. The 2027 budget is a coin flip in the markets (49.5% and 51.0%). The HCFP calls the 2026 forecasts fragile, with debt reaching 119.4% of GDP. A repeat of the special-law or censure saga in December would feed the RN case that the mainstream cannot govern.",
-     "effect": "raises",
-     "source_ids": [
-      "s:fr.spread.oat_bund.ecb_m",
-      "pm:1722538",
-      "ks:KXFRANCEBUDGET-27JAN01",
-      "fa:hcfp"
-     ]
-    },
-    {
-     "text": "The two-round format lets anti-RN voters gather behind one finalist. In the markets the centre and centre-right are split across Lisnard 31.4%, Philippe 2.1%, Lagarde 1.1% and others, but they would back a single run-off candidate. One of the scenario's signposts is exactly this consolidation of the centre-right field. I think the market is slightly underpricing that run-off pooling.",
-     "effect": "lowers",
-     "source_ids": [
-      "sc:fr-pres-2027",
-      "pm:679022",
-      "pm:679021",
-      "pm:679060"
-     ]
-    },
-    {
-     "text": "Prediction-market signals are badged tested_no_lead: the poll-versus-market gap and the pm. series did not lead outcomes. So the roughly 47% market starting point deserves only modest anchoring weight. With no polls in the snapshot, that pulls my estimate toward the middle rather than toward a confident call.",
-     "effect": "lowers",
-     "source_ids": [
-      "badge:a",
-      "badge:series"
-     ]
-    }
-   ],
-   "what_would_change_view": "Run-off polls putting the RN candidate clearly ahead of a single consolidated centre-right candidate would push me above 50, all the more if they hold through the March 2027 sponsorship (parrainages) count. So would a government falling over the 2027 budget in December. A ruling that settles Le Pen's eligibility would also matter: the markets price Bardella at only 1.2%, so a forced switch of candidate could reprice the RN branch either way. In the other direction, centre-right candidates withdrawing early in favour of one name, or polls of a hypothetical Le Pen-versus-left run-off showing the RN losing, would pull me toward 35-40.",
-   "confidence": "low",
-   "most_likely_wrong": "The usual run-off pattern of voters uniting against the RN may have faded after years of minority governments and fiscal drift. The RN candidate could then win comfortably, and my trim below the market would be the wrong direction.",
-   "source_ids": [
-    "sc:fr-pres-2027",
-    "pm:679018",
-    "pm:679019",
-    "ks:KXFRENCHPRES-27-MLEP",
-    "pm:679022",
-    "pm:679021",
-    "pm:679060",
-    "pm:679030",
-    "pm:679028",
-    "s:fr.spread.oat_bund.ecb_m",
-    "pm:1722538",
-    "ks:KXFRANCEBUDGET-27JAN01",
-    "fa:hcfp",
-    "badge:a",
-    "badge:series"
-   ],
    "scenario_id": "fr-pres-2027",
    "title": "France 2027 presidential election",
-   "country": "FR",
-   "ok": true,
-   "problems": [],
-   "date": "2026-12-07"
+   "ok": false,
+   "problems": [
+    "API error: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChoxZ1ZX4pTCiJFoC77GN, path: /v1/messages, type: invali"
+   ],
+   "date": "2026-12-08"
   },
   {
    "question_id": "sc:br-fiscal-2027",
-   "base_rate_used": "The scenario page has no computed base rate; em-macro records no Brazilian fiscal-target revisions. My starting point is a judgement reference class built from the page's context. Brazil has cut a target it set for itself, in July 2015 and in the April 2024 guidelines bill. Both cuts came mid-year or with the April guidelines cycle, not in the first quarter. Inside a short window that ends 31 March, keeping the target on paper is the usual outcome. I start at about 70% YES.",
-   "p_yes": 65,
-   "branches": [
-    {
-     "id": "credible",
-     "p": 20
-    },
-    {
-     "id": "kept_exclusions",
-     "p": 45
-    },
-    {
-     "id": "target_cut",
-     "p": 35
-    }
-   ],
-   "factors": [
-    {
-     "text": "There is a wide gap between the official numbers and independent estimates. The budget bill claims R$83.4 billion counted for the target, against a R$73.2 billion target. The IFI's scenario gives only R$0.9 billion, below even the lower tolerance bound, and would need about R$35.7 billion of spending frozen. Measures added after the bill was sent add R$ 40,1 bilhões of spending and cut revenue by R$ 6,4 bilhões. The bigger the hole, the more tempting it is to cut the target rather than freeze spending, especially when the first bimonthly report arrives around 22 March.",
-     "effect": "lowers",
-     "source_ids": [
-      "pol:br-fiscal-framework",
-      "pol:br-ploa-2027",
-      "fa:ifi"
-     ]
-    },
-    {
-     "text": "The Focus survey median for the 2027 primary balance is -0.4% of GDP, far below the 0.5% target and below the 0.25% lower bound. That signals forecasters do not believe the target. The badge is untested, though, so I give it little weight: forecasters expecting a miss does not mean a formal bill arrives by March.",
-     "effect": "lowers",
-     "source_ids": [
-      "disp:2",
-      "fc:BR.primary.2027",
-      "badge:series"
-     ]
-    },
-    {
-     "text": "Timing and incentives favour keeping the target on paper until after 31 March. The same president continues, the new term starts on 5 January, and the government's own budget bill still claims compliance. The usual escape routes keep the question at YES: exclusions, one-offs and using the tolerance band. The natural moment for a reset is the April guidelines cycle, after the window closes. Long Brazilian bond yields also fell sharply last week (the DI Jan-29 proxy fell 78 bp), which suggests markets are not braced for an imminent rewrite. That signal is a degraded proxy and untested, so it adds little.",
-     "effect": "raises",
-     "source_ids": [
-      "ev:2027-01-05-br-presidential-inauguration-5-jan-not-1-jan",
-      "pol:br-fiscal-framework",
-      "s:br.di.f29.proxy"
-     ]
-    }
-   ],
-   "what_would_change_view": "Toward NO: the December budget vote adds new exclusions alongside talk of revising the target; a new finance minister in January questions the 0.5% target; or a bill to change LC 200/2023 is floated. Toward YES: the 2027 budget passes in December without new carve-outs; the Senate sets a CBS rate consistent with the R$636 billion revenue assumption; and the first bimonthly report around 22 March freezes spending instead of proposing a cut.",
-   "confidence": "low",
-   "most_likely_wrong": "A re-elected government with a fresh mandate may move fast. It could announce a new target or a framework change in its first weeks, as Lula did with the transition amendment in 2022–23, rather than waiting for April. That would make my YES lean too generous. Separately, the leveraged-fund long BRL position is at the 97.4 percentile (a badge of tested_no_lead, so I do not weight it). It shows the crowd is leaning on fiscal calm, which would make a January surprise more painful but no more likely.",
-   "source_ids": [
-    "pol:br-fiscal-framework",
-    "pol:br-ploa-2027",
-    "fa:ifi",
-    "disp:2",
-    "fc:BR.primary.2027",
-    "s:br.di.f29.proxy",
-    "ev:2027-01-05-br-presidential-inauguration-5-jan-not-1-jan",
-    "cot:br.cot.brl",
-    "badge:series",
-    "badge:e"
-   ],
    "scenario_id": "br-fiscal-2027",
    "title": "Brazil 2027: fiscal-framework credibility",
-   "country": "BR",
-   "ok": true,
-   "problems": [],
-   "date": "2026-12-07"
+   "ok": false,
+   "problems": [
+    "API error: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChoxZ28kKZdrRr2GmCq1t, path: /v1/messages, type: invali"
+   ],
+   "date": "2026-12-08"
   },
   {
    "question_id": "sc:mx-midterms-2027",
@@ -377,175 +185,12 @@
  ],
  "regions": {
   "BR": {
-   "why_it_matters": [
-    {
-     "text": "Brazil's government bonds have already rallied hard ahead of the budget vote. In the week to 3 December, the Jan-29 rate proxy fell 78bp to 13.81% and the Jan-31 proxy fell 74bp to 14.14%. The longest fixed-rate bond fell 64bp to 14.33%, and the inflation-linked real yield fell 27bp to 7.22%. That is a partial unwinding of the +255bp jump after the 25 October run-off. The scenario page's own judgement for the 'credible' outcome is only -30bp on the Jan-29 proxy. The curve is therefore already pricing good fiscal news that Congress has not yet delivered. These are Tesouro bond yields standing in for the DI futures curve, not the curve itself.",
-     "for": "bonds",
-     "source_ids": [
-      "s:br.di.f29.proxy",
-      "s:br.di.f31.proxy",
-      "s:br.td.pre_longest",
-      "s:br.td.ipca_longest",
-      "em:6",
-      "sc:br-fiscal-2027"
-     ]
-    },
-    {
-     "text": "The real moved the other way from bonds: USD/BRL rose 2.71% in the week to 5.6934. Over a similar week the US 10-year yield rose 23bp to 5.08% and the US real yield rose 22bp to 2.95%. On 2 December USTR also publicised proposed changes to its Section 301 action against Brazil. A currency weakening while local bonds rally points to outside pressure (US rates and trade), not a domestic fiscal verdict.",
-     "for": "currency",
-     "source_ids": [
-      "s:br.usdbrl.ptax",
-      "s:us.ust10y",
-      "s:us.tips10",
-      "h:09c1be82",
-      "primer:US"
-     ]
-    },
-    {
-     "text": "The official fiscal story and independent estimates are far apart. The budget bill counts a surplus of R$83.4 billion (0.6% of GDP) against a 0.5% target. The IFI's scenario gives only R$0.9 billion, so about R$35.7 billion of spending would need freezing. On an effective basis the IFI sees a surplus of only 0.1% of GDP, and the Focus median for 2027 is -0.4%. If the gap is closed by loosening rather than freezing, the scenario page's analog (November 2024) is +112bp on the Jan-29 proxy and +4.39% on USD/BRL.",
-     "for": "bonds",
-     "source_ids": [
-      "pol:br-fiscal-framework",
-      "pol:br-ploa-2027",
-      "fc:BR.primary.2027",
-      "sc:br-fiscal-2027"
-     ]
-    },
-    {
-     "text": "The budget's revenue rests on assumptions well above private forecasts. The bill assumes 2.5% growth and 3.6% inflation in 2027, against Focus medians of 0.9% and 5.19%. The IFI also adds R$ 40,1 bilhões of post-submission spending and a R$ 6,4 bilhões revenue cut, plus a R$33.8 billion payment to the states' compensation fund that counts toward the target. The 'official optimism gap' gauge is untested, so this is a reasoned concern, not a proven signal.",
-     "for": "bonds",
-     "source_ids": [
-      "pol:br-ploa-2027",
-      "fc:BR.gdp.2027",
-      "fc:BR.inflation.2027",
-      "fa:ifi",
-      "pol:br-consumption-tax",
-      "badge:d"
-     ]
-    },
-    {
-     "text": "The Copom meeting is unlikely to move the real on its own. The Focus median is a hold at 13.75%, with a standard deviation of 0.0293pp, at the 37.5 percentile of past pre-meeting surveys. In Brazil, survey dispersion is a tested signal for misses against the survey median, and low dispersion makes a miss less likely. In-sample, a 25bp surprise was worth about 0.4–0.7% on the real. Out of sample, rate-surprise regressions added almost nothing.",
-     "for": "currency",
-     "source_ids": [
-      "disp:1",
-      "badge:c",
-      "em:5",
-      "em:6"
-     ]
-    }
-   ],
-   "watch": [
-    {
-     "event_id": "ev:2026-12-07-br-focus-survey-bcb",
-     "what_to_watch": "Whether the 2027 primary-balance median moves away from -0.4% of GDP (further from the 0.5% target would be a 'target cut' signpost). Also the 2027 inflation median (5.19%) and 2027 year-end Selic median (13.0%), and whether the standard deviation for the 9 December Selic stays near 0.0293pp.",
-     "event": "Focus survey (BCB)",
-     "date": "2026-12-07"
-    },
-    {
-     "event_id": "ev:2026-12-09-br-copom-decision-8-9-dec",
-     "what_to_watch": "Consensus is a hold at 13.75%: the Focus median, and Kalshi's 95.0% on exactly 5 cuts in 2026. The decision itself should be quiet. Read the statement for the 2027 path and for any reference to fiscal risk or the budget. Low survey dispersion argues against a surprise.",
-     "event": "Copom decision (8-9 Dec)",
-     "date": "2026-12-09"
-    },
-    {
-     "event_id": "ev:2026-12-14-br-focus-survey-bcb",
-     "what_to_watch": "The post-Copom reaction in the 2027 Selic median (13.0%, up 1.0 point over three months) and in the 2027 primary-balance median. A further rise in expected 2027 rates alongside weaker fiscal expectations would undercut the recent bond rally.",
-     "event": "Focus survey (BCB)",
-     "date": "2026-12-14"
-    },
-    {
-     "event_id": "ev:2026-12-15-br-senate-deadline-to-set-the-cbs-reference-rate",
-     "what_to_watch": "Whether the Senate sets the CBS reference rate on time and at a level consistent with the bill's R$636 billion of 2027 CBS revenue. The IFI names the CBS rate as a main revenue risk. A low rate or a slip past the deadline widens the hole the budget must fill.",
-     "event": "Senate deadline to set the CBS reference rate",
-     "date": "2026-12-15"
-    },
-    {
-     "event_id": "ev:2026-12-17-br-2027-budget-ploa-vote-in-congress",
-     "what_to_watch": "This is the first hard test of the fiscal framework (the date is not yet scheduled). Watch whether any new spending is carved out of the limit, which is the 'kept on paper' signpost. Watch whether the R$ 40,1 bilhões of added spending is offset. Watch whether the vote slips into 2027. A clean vote with no exclusions is what the bond rally already assumes.",
-     "event": "2027 budget (PLOA) vote in Congress",
-     "date": "2026-12-17"
-    },
-    {
-     "event_id": "ev:2026-12-21-br-focus-survey-bcb",
-     "what_to_watch": "The first Focus after the budget vote. Check whether the 2027 primary median moves toward or away from 0.5%, and whether the 2027 GDP median (0.9%) falls further below the bill's 2.5% assumption.",
-     "event": "Focus survey (BCB)",
-     "date": "2026-12-21"
-    },
-    {
-     "event_id": "ev:2026-12-28-br-focus-survey-bcb",
-     "what_to_watch": "A holiday-week survey with likely fewer respondents. Watch mainly the 2026 inflation median (5.17%) as December data come in, and any drift in 2027 fiscal expectations. Treat small changes with caution.",
-     "event": "Focus survey (BCB)",
-     "date": "2026-12-28"
-    },
-    {
-     "event_id": "ev:2027-01-04-br-focus-survey-bcb",
-     "what_to_watch": "The first survey of 2027. Watch whether the year roll leaves 2027 primary and inflation expectations unchanged, which shows how much fiscal doubt is already priced before the new term starts.",
-     "event": "Focus survey (BCB)",
-     "date": "2027-01-04"
-    },
-    {
-     "event_id": "ev:2027-01-05-br-presidential-inauguration-5-jan-not-1-jan",
-     "what_to_watch": "The new term begins. Look for who runs the finance ministry and whether they commit to the 0.5% target and the LC 200/2023 limit. Ministers publicly questioning the target would be a 'target cut' signpost, which on the scenario page's analog is worth +112bp on the Jan-29 proxy and +4.39% on USD/BRL.",
-     "event": "Presidential inauguration (5 Jan, not 1 Jan)",
-     "date": "2027-01-05"
-    }
-   ],
-   "risks": [
-    {
-     "text": "The budget passes with exclusions from the spending limit, or a bill to change the 2027 target follows the inauguration, repeating the 2015 and 2024 target cuts. The IFI says about R$35.7 billion would need freezing just to hit the floor. The November 2024 analog was +112bp on the Jan-29 proxy and +4.39% on USD/BRL.",
-     "source_ids": [
-      "sc:br-fiscal-2027",
-      "pol:br-fiscal-framework",
-      "fa:ifi"
-     ]
-    },
-    {
-     "text": "Revenue falls short. The bill assumes 2.5% growth against a Focus median of 0.9%. The IFI also flags the unconverted Imposto Seletivo provisional measure, the CBS rate and a possible diesel-subsidy extension.",
-     "source_ids": [
-      "pol:br-ploa-2027",
-      "fc:BR.gdp.2027",
-      "fa:ifi"
-     ]
-    },
-    {
-     "text": "Leveraged funds hold an extreme long-BRL position of 24854 contracts (22.1% of open interest, 97.4 percentile) while the real is already weakening. A forced unwind could deepen any sell-off. The positioning gauge is tested_no_lead, though, so this is a possible amplifier, not a forecast.",
-     "source_ids": [
-      "cot:br.cot.brl",
-      "badge:e",
-      "s:br.usdbrl.ptax"
-     ]
-    },
-    {
-     "text": "US trade and rate shocks arrive off-calendar. USTR is publicising proposed changes to its Section 301 action against Brazil, and the US real yield rose 22bp to 2.95% in a week. Either could keep pushing the real weaker regardless of the domestic budget.",
-     "source_ids": [
-      "h:09c1be82",
-      "primer:US",
-      "s:us.tips10"
-     ]
-    }
-   ],
-   "consensus": {
-    "view": "Copom is expected to hold at 13.75%: that is the Focus median for this meeting and for 2026 year-end. Kalshi prices exactly 5 cuts in 2026 at 95.0% and 6 at 3.0%. For 2027, Focus sees the Selic at 13.0%, inflation at 5.19% and growth at 0.9%. Economists expect the 0.5% primary target to be missed, with a 2027 median of -0.4% of GDP. The government's bill claims 0.6% on the counting used for the target. Bond prices have rallied 64-78bp along the fixed-rate curve in a week, as if fiscal risk had eased. Leveraged funds are at an extreme long-BRL position even though the real fell 2.71%.",
-    "source_ids": [
-     "disp:1",
-     "fc:BR.policy_rate.2026",
-     "fc:BR.policy_rate.2027",
-     "fc:BR.inflation.2027",
-     "fc:BR.gdp.2027",
-     "fc:BR.primary.2027",
-     "ks:KXBRRATECUT-27JAN01-E5",
-     "ks:KXBRRATECUT-27JAN01-E6",
-     "pol:br-fiscal-framework",
-     "s:br.di.f29.proxy",
-     "s:br.td.pre_longest",
-     "cot:br.cot.brl",
-     "s:br.usdbrl.ptax"
-    ]
-   },
-   "might_be_wrong": "The Copom call is probably safe, since low dispersion is a tested signal that a miss is unlikely. The shared error is more likely in fiscal policy. The bond market and the government both treat formal compliance, a 0.6% result on target-counting rules, as credibility. Economists already put the 2027 result at -0.4%, and the IFI's effective number is 0.1%. Closing that gap needs a R$35.7 billion freeze in the first months of a new term, on growth assumptions of 2.5% against 0.9%. The 64-78bp rally may be pricing a clean budget vote before it has happened. Rewarding exclusions as 'kept on paper' is exactly the path that preceded the 2015 and 2024 target cuts. The weaker real points the other way. Neither the positioning gauge nor the mispricing models (Brazil currency model 1.09–1.29 against no change) can say which market is right, so the budget vote and January ministerial signals, not models, should decide it.",
-   "date": "2026-12-07",
-   "verified": true,
-   "problems": []
+   "date": "2026-12-08",
+   "ok": false,
+   "verified": false,
+   "problems": [
+    "API error: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChoxZ2khV1VxCu1bFRSsP, path: /v1/messages, type: invali"
+   ]
   },
   "MX": {
    "why_it_matters": [
@@ -691,237 +336,20 @@
    "problems": []
   },
   "FR": {
-   "why_it_matters": [
-    {
-     "text": "France's 10-year borrowing premium over Germany jumped from 96.7 bp (September average) to 147.4 bp (October average), and the French 10-year average rose from 4.44% to 4.89%. That widening happened while the budget fight was live. Both are monthly averages up to five weeks old, so we cannot see November or early December. The latest daily anchor is the Bund at 3.29% on 2026-12-04.",
-     "for": "bonds",
-     "source_ids": [
-      "s:fr.spread.oat_bund.ecb_m",
-      "s:fr.oat10y.ecb_m",
-      "s:de.bund10y"
-     ]
-    },
-    {
-     "text": "The Article 47 deadline on 10 December sorts the outcomes. Past analogs on monthly averages: a budget adopted moved the spread by -6.7 bp, and a widely expected special law by -3.6 bp. When the government fell in December 2024 it moved +4.7 bp, though monthly averages understate the daily move. em-macro's what-if for losing more seats gives 19.08 bp, with a range of 9.0 to 29.16. An ordinance has never been used under the Fifth Republic and is judged at 8.0 bp. Most of the downside sits in the censure branch.",
-     "for": "bonds",
-     "source_ids": [
-      "sc:fr-budget-2027",
-      "ev:2026-12-10-fr-budget-plf-2027-article-47-70-day-deadline"
-     ]
-    },
-    {
-     "text": "Even a passed budget does not close the fiscal gap. The bill targets a deficit falling from 5.4% to 5.0% of GDP on 1.0% growth in 2027. The IMF/OECD/Commission medians are a 2027 deficit of -5.37% and growth of 0.65%. The HCFP calls the growth assumption optimistic and the 2026 numbers fragile, with debt reaching 119.4 points of GDP. Spread pressure can outlast the budget headlines.",
-     "for": "bonds",
-     "source_ids": [
-      "pol:fr-budget-2027",
-      "fc:FR.balance.2027",
-      "fc:FR.gdp.2027",
-      "fa:hcfp"
-     ]
-    },
-    {
-     "text": "The pension reform is suspended until 1 January 2028, and the 2027 savings lean on a pension freeze that Parliament must accept. The HCFP still counts pensions among the biggest 2027 spending increases, at +9 billion euros. If the freeze is traded away to avoid a censure vote, the deficit path worsens.",
-     "for": "bonds",
-     "source_ids": [
-      "pol:fr-pensions",
-      "pol:fr-budget-2027"
-     ]
-    },
-    {
-     "text": "France has no currency of its own, so French stress shows up in the euro only in diluted form. The ECB's backstop (TPI) is conditional on fiscal compliance, which links French budget slippage to euro-area risk. EUR/USD was 1.0894 on 2026-11-23, down 0.79% on the day. That series is untested as a signal and too stale to read French politics from.",
-     "for": "currency",
-     "source_ids": [
-      "primer:FR",
-      "s:eu.eurusd",
-      "badge:series"
-     ]
-    }
-   ],
-   "watch": [
-    {
-     "event_id": "ev:2026-12-10-fr-budget-plf-2027-article-47-70-day-deadline",
-     "what_to_watch": "Watch three signals. First, does the government say it will enact by ordinance (Article 47)? That resolves the scenario YES but opens a constitutional fight. Second, does it table a special law, the 2024 and 2025 pattern, which resolves NO? Third, does it use 49.3 on a joint-committee text? If 49.3 is used, check whether the PS or LR have signalled they will not censure. 49.3 without a non-censure deal is the signpost for the government-falls branch. Also watch whether the pension freeze survives, since it is part of the savings.",
-     "event": "Budget (PLF 2027): Article 47 70-day deadline",
-     "date": "2026-12-10"
-    },
-    {
-     "event_id": "ev:2026-12-11-fr-kbra-sovereign-rating-review-france",
-     "what_to_watch": "Agencies often affirm the rating but change the outlook, so read the outlook and the wording, not just the letter grade. A move that takes France out of the AA band matters for some reserve managers. Check whether the agency cites the deficit gap: the bill's 5.0% for 2027 against the IMF/OECD/Commission median of -5.37%. Also check whether it cites the April 2027 election. Coming one day after the Article 47 deadline, the review may react to whatever happened on 10 December.",
-     "event": "KBRA sovereign rating review: France",
-     "date": "2026-12-11"
-    }
-   ],
-   "risks": [
-    {
-     "text": "The government falls on a censure motion after using 49.3. The what-if for losing more seats puts the spread move at 19.08 bp, with a range of 9.0 to 29.16. Daily moves would be larger than the monthly averages show.",
-     "source_ids": [
-      "sc:fr-budget-2027",
-      "ks:KXFRANCE493-27JAN01"
-     ]
-    },
-    {
-     "text": "An Article 47 ordinance gets a budget into force but triggers a constitutional dispute. There is no precedent, so the 8.0 bp estimate is pure judgement.",
-     "source_ids": [
-      "sc:fr-budget-2027",
-      "primer:FR"
-     ]
-    },
-    {
-     "text": "Fiscal slippage, through weaker growth or diluted savings, makes the 5.0% 2027 deficit target unreachable. That would raise rating pressure, and the ECB backstop is conditional on fiscal compliance.",
-     "source_ids": [
-      "pol:fr-budget-2027",
-      "fa:hcfp",
-      "fc:FR.gdp.2027",
-      "primer:FR"
-     ]
-    },
-    {
-     "text": "Election risk is building on top of the budget risk. Le Pen is priced at 45.6% on Polymarket and 48.0% on Kalshi. The June 2024 analog for an RN majority becoming possible was +17.0 bp on the spread.",
-     "source_ids": [
-      "pm:679018",
-      "ks:KXFRENCHPRES-27-MLEP",
-      "sc:fr-pres-2027"
-     ]
-    }
-   ],
-   "consensus": {
-    "view": "Markets see the December outcome as a coin flip. Polymarket prices a budget by 31 December at 49.5% and Kalshi prices enactment in 2026 at 51.0. That is far below the historical base rate of 19 of 21 budgets promulgated by 31 December, reflecting the minority-government years. Kalshi puts 49.3 use at 71.0%, on thin volume. Read together, the crowd expects 49.3 to be used often without it reliably delivering a promulgated law. That implies a real censure or special-law risk. On fiscal numbers, the international consensus is more pessimistic than the government: a 2026 deficit of -5.47%, a 2027 deficit of -5.37% and 2027 growth of 0.65%, against the bill's 5.0% and 1.0%. For the 2027 presidential race, markets lean towards Le Pen (45.6% and 48.0%) over Lisnard (31.4%).",
-    "source_ids": [
-     "pm:1722538",
-     "ks:KXFRANCEBUDGET-27JAN01",
-     "ks:KXFRANCE493-27JAN01",
-     "sc:fr-budget-2027",
-     "fc:FR.balance.2026",
-     "fc:FR.balance.2027",
-     "fc:FR.gdp.2027",
-     "pol:fr-budget-2027",
-     "pm:679018",
-     "ks:KXFRENCHPRES-27-MLEP",
-     "pm:679022"
-    ]
-   },
-   "might_be_wrong": "The shared error is likely treating the December budget date as the event and a special law as harmless. The calm December 2025 analog of -3.6 bp started from a spread near 75 bp. The last observed reading is 147.4 bp, with the presidential vote due on 2027-04-25. A budget that 'passes' on a 5.0% deficit path and 1.0% growth, which the HCFP calls optimistic, may give little relief. Meanwhile the gap between official targets and independent forecasts goes unmeasured: the official-optimism gauge is untested. The evidence also argues against fading the widening. em-macro's spread-mispricing model did far worse than 'no change' for France, because the spread kept widening while the model called it too wide. In the other direction, the prediction-market prices themselves carry a tested_no_lead badge. And our spread data is up to five weeks stale, so November may already have reversed part of the October jump.",
-   "date": "2026-12-07",
-   "verified": true,
-   "problems": []
+   "date": "2026-12-08",
+   "ok": false,
+   "verified": false,
+   "problems": [
+    "API error: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChoxZ3NuNh2DX35FTUbiF, path: /v1/messages, type: invali"
+   ]
   },
   "GOLD": {
-   "why_it_matters": [
-    {
-     "text": "Gold rose 4.96% in a week to 3820.1 dollars an ounce, even though the US 10-year real yield (the inflation-adjusted return on Treasuries, gold's usual rival) rose 22 bp to 2.95% and the broad dollar firmed 0.32%. Normally both would weigh on gold. The rally coincided with the Geopolitical Risk index jumping 29.78% to 136.601. That means the move rests on a fear premium rather than on cheaper money, and fear premiums can unwind quickly.",
-     "for": "gold",
-     "source_ids": [
-      "s:gl.gold",
-      "s:us.tips10",
-      "s:us.usd.broad",
-      "s:gl.gpr"
-     ]
-    },
-    {
-     "text": "US yields rose sharply across the curve in a week: the 2-year yield rose 25 bp to 4.86% and the 10-year rose 23 bp to 5.08%. Meanwhile the Fed's target range tops out at 4.0% and the effective funds rate is 3.89%. A 2-year yield this far above the policy rate means bond markets are leaning toward tighter policy, not cuts, ahead of the 9 December FOMC.",
-     "for": "bonds",
-     "source_ids": [
-      "s:us.ust2y",
-      "s:us.ust10y",
-      "s:us.fed.upper",
-      "s:us.fedfunds"
-     ]
-    },
-    {
-     "text": "The dollar is the other side of gold's price. The broad index was 123.9881 on 27 November. EUR/USD fell to 1.0894 on 23 November from 1.0981. Both readings are more than a week old, so the dollar's reaction to the jump in US yields may not be fully visible yet. A stronger dollar after a hawkish Fed would be a second headwind for gold.",
-     "for": "currency",
-     "source_ids": [
-      "s:us.usd.broad",
-      "s:eu.eurusd"
-     ]
-    },
-    {
-     "text": "Reported central-bank net gold buying among IMF reporters fell to 0.0 tonnes for the month to 30 November, from 38.06 tonnes the month before. Official buying has been a structural support for gold. However, an exact zero (a 100% drop) looks more like a reporting lag or missing data than a real halt, so treat it as unconfirmed.",
-     "for": "gold",
-     "source_ids": [
-      "s:gl.cbgold"
-     ]
-    },
-    {
-     "text": "Market stress eased even as geopolitical risk rose: the VIX fell from 26.8 to 18.46 over the week. Gold rallying while equity fear subsides suggests the bid is geopolitical rather than a broad flight from risk. That makes gold more exposed if the geopolitical headlines fade.",
-     "for": "gold",
-     "source_ids": [
-      "s:us.vix",
-      "s:gl.gpr",
-      "s:gl.gold"
-     ]
-    }
-   ],
-   "watch": [
-    {
-     "event_id": "ev:2026-12-09-global-fomc-decision",
-     "what_to_watch": "Whether the Fed holds the range at an upper limit of 4.0% and whether the statement leans hawkish. The 2-year at 4.86% already prices a tighter path. A statement that merely matches that could let yields ease. A statement that goes further could push the 10-year above 5.08% and lift the dollar.",
-     "event": "FOMC decision",
-     "date": "2026-12-09"
-    },
-    {
-     "event_id": "gev:2026-12-09-fomc-rate-decision-and-projections",
-     "what_to_watch": "The dot plot. If officials' projected rates rise toward what the 2-year implies, watch whether the US 10-year real yield climbs further from 2.95% and whether gold, at 3820.1, keeps ignoring it. If gold falls on a hawkish dot plot, the geopolitical premium is thinner than the past week suggests. If projections show cuts, real yields should fall and support gold.",
-     "event": "FOMC rate decision and projections",
-     "date": "2026-12-09"
-    },
-    {
-     "event_id": "ev:2026-12-17-global-ecb-monetary-policy-decision",
-     "what_to_watch": "Whether the ECB signals tightening, consistent with the OECD's 3-month euro rate of 2.4% for 2026 rising to 2.77% for 2027. A hawkish ECB would support EUR/USD from 1.0894 and soften the dollar, a mild help for gold. Also watch the Bund at 3.29%: if European yields rise with US yields, the global real-yield headwind for gold grows.",
-     "event": "ECB monetary policy decision",
-     "date": "2026-12-17"
-    }
-   ],
-   "risks": [
-    {
-     "text": "Geopolitical premium unwinds: the Geopolitical Risk index spiked from 105.259 to 136.601 in a week. Daily spikes in this index tend to fade, and gold could give back much of its 4.96% weekly gain if they do, especially with real yields now at 2.95%.",
-     "source_ids": [
-      "s:gl.gpr",
-      "s:gl.gold",
-      "s:us.tips10"
-     ]
-    },
-    {
-     "text": "Hawkish FOMC projections on 9 December could push real yields and the dollar higher together. That would be the classic double headwind for gold, and silver (up 7.72% to 46.5) would likely fall harder.",
-     "source_ids": [
-      "gev:2026-12-09-fomc-rate-decision-and-projections",
-      "s:us.tips10",
-      "s:gl.silver"
-     ]
-    },
-    {
-     "text": "If the 0.0-tonne central-bank purchase reading proves genuine rather than a data gap, a key structural buyer has stepped away just as prices hit 3820.1.",
-     "source_ids": [
-      "s:gl.cbgold",
-      "s:gl.gold"
-     ]
-    },
-    {
-     "text": "Unscheduled US trade actions, such as the proposed Section 301 modifications on Brazil and the broader tariff action USTR announced on 2 December, can move the dollar and risk appetite without warning, in either direction for gold.",
-     "source_ids": [
-      "h:09c1be82",
-      "h:70a2a3fb",
-      "primer:US"
-     ]
-    }
-   ],
-   "consensus": {
-    "view": "Markets expect a firm Fed: the 2-year Treasury at 4.86% sits well above the 3.89% effective funds rate and the 4.0% upper limit, and US yields rose over the past week. Gold has nonetheless been bid on geopolitical risk, and the frozen gold-events model, driven by last week's moves in real yields, the dollar, the VIX and the Geopolitical Risk index, expects a further 5-day gain of 0.83% for gold and 0.49% for silver from data as of 27 November. In Europe, the OECD's 3-month euro rate forecast rising from 2.4% for 2026 to 2.77% for 2027 implies some ECB tightening.",
-    "source_ids": [
-     "s:us.ust2y",
-     "s:us.fedfunds",
-     "s:us.fed.upper",
-     "s:us.ust10y",
-     "gold:model",
-     "s:gl.gpr",
-     "fc:FR.rate.2026",
-     "fc:FR.rate.2027"
-    ]
-   },
-   "might_be_wrong": "The shared error may be treating gold's indifference to rising real yields as durable. Last week's 4.96% gain coincided with a 29.78% jump in the Geopolitical Risk index, while the 10-year real yield rose to 2.95% and the dollar firmed. The model's positive forecast of 0.83% mechanically extrapolates that geopolitical jump, and it has been scored out of sample on only 4 weeks, so it is close to untested. If the fear premium fades while the Fed validates the higher yields priced in the 2-year at 4.86%, gold faces both forces at once, with no visible official buying cushion (the reading for the month to 30 November is 0.0 tonnes). The single most likely way this sceptical view is wrong: geopolitical risk stays elevated, or the dots surprise dovishly, and gold keeps rising regardless of real yields, as it did last week.",
-   "date": "2026-12-07",
-   "verified": true,
-   "problems": []
+   "date": "2026-12-08",
+   "ok": false,
+   "verified": false,
+   "problems": [
+    "API error: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChoxZ3xdeDixWSLBi16Kq, path: /v1/messages, type: invali"
+   ]
   }
  }
 }

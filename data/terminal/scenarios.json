@@ -708,46 +708,8 @@
    },
    "mine": null,
    "ai": {
-    "available": true,
-    "p_yes": 0.45,
-    "date": "2026-12-07",
-    "confidence": "low",
-    "verified": true,
-    "problems": [],
-    "base_rate_used": "The scenario page's base rate is 19 of 21 budgets promulgated by 31 December (90.5%), covering the 2006-2026 budget laws. That class is dominated by years when governments had majorities. The two failures are the last two cycles under the minority regime: the Barnier government fell in December 2024, and a special law replaced the budget in December 2025. I therefore treat the minority-era record since June 2022 as the relevant class and start well below 90.5%, near a coin flip.",
-    "factors": [
-     {
-      "text": "The regime has changed. Since the 2024 dissolution the government is a minority, and each of the last two budget cycles ended without a budget law by 31 December: a censure in 2024 and a special law in 2025. A special law is now a familiar, low-cost fallback that the market treated calmly, so parties pay little price for withholding votes.",
-      "effect": "lowers",
-      "source_ids": [
-       "sc:fr-budget-2027",
-       "primer:FR"
-      ]
-     },
-     {
-      "text": "The politics are harder than last year. The 2027 bill freezes basic pensions except the lowest and the civil-service pay index, while the 2026 law only suspended the pension reform. The presidential election is in spring 2027 and the RN candidate is priced near half. Opposition parties gain little from co-signing austerity months before that vote. The High Council of Public Finance (HCFP) calls the 1.0% growth assumption optimistic, which invites amendments that widen the gap.",
-      "effect": "lowers",
-      "source_ids": [
-       "pol:fr-budget-2027",
-       "pol:fr-pensions",
-       "fa:hcfp",
-       "pm:679018",
-       "ks:KXFRENCHPRES-27-MLEP"
-      ]
-     },
-     {
-      "text": "There is real pressure to finish. The OAT-Bund spread jumped from 96.7 bp to 147.4 bp in the October monthly average, and Kalshi prices use of Article 49.3 at 71.0%. A government willing to force the text through with 49.3 and survive a censure vote, as in the 2022 and 2023 cycles, can still get a law promulgated before year-end. Article 47 ordinances are a further, untested route.",
-      "effect": "raises",
-      "source_ids": [
-       "s:fr.spread.oat_bund.ecb_m",
-       "ks:KXFRANCE493-27JAN01",
-       "sc:fr-budget-2027"
-      ]
-     }
-    ],
-    "what_would_change_view": "I would move up if the Socialists or Les Républicains (LR) say they will not censure a 49.3 text, or if the joint committee (CMP) agrees in mid-December. I would move up further if the government says it will use Article 47 after the 10 Dec deadline, since the ordinance route counts as YES. I would move down if a loi spéciale is tabled, if no CMP agreement is reached by mid-December, or if a censure motion gathers Socialist votes.",
-    "most_likely_wrong": "The government uses 49.3 on the CMP text and survives the censure vote, as happened in the 2022 and 2023 cycles. A wider spread and fear of a rating action (the KBRA review on 11 Dec) could make the opposition abstain, so the budget is promulgated by 31 December. Markets near 50% (Polymarket 49.5%, Kalshi 51.0%) carry little information on their own, because prediction-market signals are badged tested_no_lead and these markets are thinly traded. Both they and I may be anchoring too heavily on the last two years.",
-    "brief": "#brief/2026-12-07"
+    "available": false,
+    "note": "No AI judgement yet for this question."
    },
    "calculator": {
     "instrument": "OATBUND",
@@ -1149,46 +1111,8 @@
    },
    "mine": null,
    "ai": {
-    "available": true,
-    "p_yes": 0.45,
-    "date": "2026-12-07",
-    "confidence": "low",
-    "verified": true,
-    "problems": [],
-    "base_rate_used": "The scenario's base rate ('final-poll leader won 4 of 4; RMS poll error 5.78 pp') applies only to final polls, and the snapshot has no polls. Even with polls, the error six months out would be larger than 5.78 pp. So I start from the market price as a last resort: Polymarket gives Le Pen 45.6% plus Bardella 1.2% (pm:679018, pm:679019), and Kalshi gives Le Pen 48.0% (ks:KXFRENCHPRES-27-MLEP). That puts the RN candidate at roughly 47-48%.",
-    "factors": [
-     {
-      "text": "France's fiscal strain helps an anti-establishment candidate. The monthly OAT-Bund spread rose to 147.4 bp from 96.7 bp. The 2027 budget is a coin flip in the markets (49.5% and 51.0%). The HCFP calls the 2026 forecasts fragile, with debt reaching 119.4% of GDP. A repeat of the special-law or censure saga in December would feed the RN case that the mainstream cannot govern.",
-      "effect": "raises",
-      "source_ids": [
-       "s:fr.spread.oat_bund.ecb_m",
-       "pm:1722538",
-       "ks:KXFRANCEBUDGET-27JAN01",
-       "fa:hcfp"
-      ]
-     },
-     {
-      "text": "The two-round format lets anti-RN voters gather behind one finalist. In the markets the centre and centre-right are split across Lisnard 31.4%, Philippe 2.1%, Lagarde 1.1% and others, but they would back a single run-off candidate. One of the scenario's signposts is exactly this consolidation of the centre-right field. I think the market is slightly underpricing that run-off pooling.",
-      "effect": "lowers",
-      "source_ids": [
-       "sc:fr-pres-2027",
-       "pm:679022",
-       "pm:679021",
-       "pm:679060"
-      ]
-     },
-     {
-      "text": "Prediction-market signals are badged tested_no_lead: the poll-versus-market gap and the pm. series did not lead outcomes. So the roughly 47% market starting point deserves only modest anchoring weight. With no polls in the snapshot, that pulls my estimate toward the middle rather than toward a confident call.",
-      "effect": "lowers",
-      "source_ids": [
-       "badge:a",
-       "badge:series"
-      ]
-     }
-    ],
-    "what_would_change_view": "Run-off polls putting the RN candidate clearly ahead of a single consolidated centre-right candidate would push me above 50, all the more if they hold through the March 2027 sponsorship (parrainages) count. So would a government falling over the 2027 budget in December. A ruling that settles Le Pen's eligibility would also matter: the markets price Bardella at only 1.2%, so a forced switch of candidate could reprice the RN branch either way. In the other direction, centre-right candidates withdrawing early in favour of one name, or polls of a hypothetical Le Pen-versus-left run-off showing the RN losing, would pull me toward 35-40.",
-    "most_likely_wrong": "The usual run-off pattern of voters uniting against the RN may have faded after years of minority governments and fiscal drift. The RN candidate could then win comfortably, and my trim below the market would be the wrong direction.",
-    "brief": "#brief/2026-12-07"
+    "available": false,
+    "note": "No AI judgement yet for this question."
    },
    "calculator": {
     "instrument": "OATBUND",
@@ -1518,45 +1442,8 @@
    },
    "mine": null,
    "ai": {
-    "available": true,
-    "p_yes": 0.65,
-    "date": "2026-12-07",
-    "confidence": "low",
-    "verified": true,
-    "problems": [],
-    "base_rate_used": "The scenario page has no computed base rate; em-macro records no Brazilian fiscal-target revisions. My starting point is a judgement reference class built from the page's context. Brazil has cut a target it set for itself, in July 2015 and in the April 2024 guidelines bill. Both cuts came mid-year or with the April guidelines cycle, not in the first quarter. Inside a short window that ends 31 March, keeping the target on paper is the usual outcome. I start at about 70% YES.",
-    "factors": [
-     {
-      "text": "There is a wide gap between the official numbers and independent estimates. The budget bill claims R$83.4 billion counted for the target, against a R$73.2 billion target. The IFI's scenario gives only R$0.9 billion, below even the lower tolerance bound, and would need about R$35.7 billion of spending frozen. Measures added after the bill was sent add R$ 40,1 bilhões of spending and cut revenue by R$ 6,4 bilhões. The bigger the hole, the more tempting it is to cut the target rather than freeze spending, especially when the first bimonthly report arrives around 22 March.",
-      "effect": "lowers",
-      "source_ids": [
-       "pol:br-fiscal-framework",
-       "pol:br-ploa-2027",
-       "fa:ifi"
-      ]
-     },
-     {
-      "text": "The Focus survey median for the 2027 primary balance is -0.4% of GDP, far below the 0.5% target and below the 0.25% lower bound. That signals forecasters do not believe the target. The badge is untested, though, so I give it little weight: forecasters expecting a miss does not mean a formal bill arrives by March.",
-      "effect": "lowers",
-      "source_ids": [
-       "disp:2",
-       "fc:BR.primary.2027",
-       "badge:series"
-      ]
-     },
-     {
-      "text": "Timing and incentives favour keeping the target on paper until after 31 March. The same president continues, the new term starts on 5 January, and the government's own budget bill still claims compliance. The usual escape routes keep the question at YES: exclusions, one-offs and using the tolerance band. The natural moment for a reset is the April guidelines cycle, after the window closes. Long Brazilian bond yields also fell sharply last week (the DI Jan-29 proxy fell 78 bp), which suggests markets are not braced for an imminent rewrite. That signal is a degraded proxy and untested, so it adds little.",
-      "effect": "raises",
-      "source_ids": [
-       "ev:2027-01-05-br-presidential-inauguration-5-jan-not-1-jan",
-       "pol:br-fiscal-framework",
-       "s:br.di.f29.proxy"
-      ]
-     }
-    ],
-    "what_would_change_view": "Toward NO: the December budget vote adds new exclusions alongside talk of revising the target; a new finance minister in January questions the 0.5% target; or a bill to change LC 200/2023 is floated. Toward YES: the 2027 budget passes in December without new carve-outs; the Senate sets a CBS rate consistent with the R$636 billion revenue assumption; and the first bimonthly report around 22 March freezes spending instead of proposing a cut.",
-    "most_likely_wrong": "A re-elected government with a fresh mandate may move fast. It could announce a new target or a framework change in its first weeks, as Lula did with the transition amendment in 2022–23, rather than waiting for April. That would make my YES lean too generous. Separately, the leveraged-fund long BRL position is at the 97.4 percentile (a badge of tested_no_lead, so I do not weight it). It shows the crowd is leaning on fiscal calm, which would make a January surprise more painful but no more likely.",
-    "brief": "#brief/2026-12-07"
+    "available": false,
+    "note": "No AI judgement yet for this question."
    },
    "calculator": {
     "instrument": "DI29",

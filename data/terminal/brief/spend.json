@@ -1847,21 +1847,21 @@
  ],
  "cap_usd": 15.0,
  "expected_month_usd": {
-  "total_usd": 9.66,
+  "total_usd": 10.08,
   "cap_usd": 15.0,
-  "computed_on": "2026-12-07",
+  "computed_on": "2026-12-08",
   "breakdown": {
-   "extraction_daily_x30": 0.118,
-   "judgement_weekly_x4.3": 3.67,
-   "judgement_near_catalysts": 5.86,
+   "extraction_daily_x30": 0.124,
+   "judgement_weekly_x4.3": 3.8,
+   "judgement_near_catalysts": 6.15,
    "assessments_monthly": 0.004
   },
   "assumptions": {
-   "extraction_per_day_usd": 0.0039,
-   "judgement_per_week_usd": 0.854,
+   "extraction_per_day_usd": 0.0041,
+   "judgement_per_week_usd": 0.885,
    "catalyst_refresh_days_next_30": 10,
    "requests_per_weekly_judgement": 9,
-   "prefix_tokens": 45160,
+   "prefix_tokens": 48704,
    "batch_discount": 0.5,
    "output_tokens_per_judgement_request": 5000,
    "output_tokens_per_extraction": 8000
