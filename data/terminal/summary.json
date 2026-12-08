@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T03:54:01Z",
+ "generated_at": "2026-12-08T02:19:53Z",
  "tiles": [
   {
    "key": "usdbrl",
@@ -1131,7 +1131,7 @@
        "note": "Focus measures the consolidated public sector, a broader perimeter than the target",
        "value": -0.5,
        "source": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais",
-       "as_of": "2026-11-27",
+       "as_of": "2026-12-04",
        "source_label": "BCB Focus (Olinda)",
        "verified": true
       },
@@ -1160,7 +1160,7 @@
        "auto": "br.focus.primary",
        "value": -0.4,
        "source": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais",
-       "as_of": "2026-11-27",
+       "as_of": "2026-12-04",
        "source_label": "BCB Focus (Olinda)",
        "verified": true
       }
@@ -1176,8 +1176,8 @@
       "source": "BCB Focus (Olinda)",
       "source_id": "ExpectativasMercadoAnuais/IPCA/baseCalculo=0",
       "source_url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais",
-      "as_of": "2026-11-27",
-      "fetched_at": "2026-12-05T03:39:28Z",
+      "as_of": "2026-12-04",
+      "fetched_at": "2026-12-08T02:19:46Z",
       "frequency": "daily (business days)",
       "series": "br.focus.ipca",
       "evidence": {
@@ -1189,21 +1189,21 @@
      "rows": [
       {
        "ref": "2026",
-       "median": 5.1715,
-       "sd": 0.1408,
-       "respondents": 147,
+       "median": 5.1822,
+       "sd": 0.1342,
+       "respondents": 143,
        "min": 4.7481,
-       "max": 5.6427,
-       "sd_pct_10y": 10.4
+       "max": 5.5064,
+       "sd_pct_10y": 9.5
       },
       {
        "ref": "2027",
-       "median": 5.1885,
-       "sd": 0.5952,
-       "respondents": 146,
+       "median": 5.316,
+       "sd": 0.5687,
+       "respondents": 142,
        "min": 3.5046,
        "max": 6.5002,
-       "sd_pct_10y": 95.4
+       "sd_pct_10y": 93.7
       }
      ]
     },
@@ -1214,8 +1214,8 @@
       "source": "BCB Focus (Olinda)",
       "source_id": "ExpectativasMercadoAnuais/Selic/baseCalculo=0",
       "source_url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais",
-      "as_of": "2026-11-27",
-      "fetched_at": "2026-12-05T03:39:29Z",
+      "as_of": "2026-12-04",
+      "fetched_at": "2026-12-08T02:19:47Z",
       "frequency": "daily (business days)",
       "series": "br.focus.selic",
       "evidence": {
@@ -1228,20 +1228,20 @@
       {
        "ref": "2026",
        "median": 13.75,
-       "sd": 0.0293,
-       "respondents": 144,
+       "sd": 0.0209,
+       "respondents": 142,
        "min": 13.5,
        "max": 13.75,
-       "sd_pct_10y": 4.8
+       "sd_pct_10y": 3.6
       },
       {
        "ref": "2027",
        "median": 13.0,
-       "sd": 0.7564,
-       "respondents": 143,
-       "min": 10.75,
+       "sd": 0.7246,
+       "respondents": 140,
+       "min": 10.5,
        "max": 15.0,
-       "sd_pct_10y": 47.4
+       "sd_pct_10y": 42.1
       }
      ]
     },
@@ -1252,8 +1252,8 @@
       "source": "BCB Focus (Olinda)",
       "source_id": "ExpectativasMercadoAnuais/Câmbio/baseCalculo=0",
       "source_url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais",
-      "as_of": "2026-11-27",
-      "fetched_at": "2026-12-05T03:39:30Z",
+      "as_of": "2026-12-04",
+      "fetched_at": "2026-12-08T02:19:47Z",
       "frequency": "daily (business days)",
       "series": "br.focus.brl",
       "evidence": {
@@ -1266,20 +1266,20 @@
       {
        "ref": "2026",
        "median": 5.6,
-       "sd": 0.2097,
-       "respondents": 120,
+       "sd": 0.1649,
+       "respondents": 117,
        "min": 5.0755,
        "max": 6.0,
-       "sd_pct_10y": 82.4
+       "sd_pct_10y": 55.3
       },
       {
        "ref": "2027",
        "median": 5.5,
-       "sd": 0.2417,
-       "respondents": 119,
+       "sd": 0.2211,
+       "respondents": 117,
        "min": 4.8,
-       "max": 6.3,
-       "sd_pct_10y": 63.3
+       "max": 6.29,
+       "sd_pct_10y": 49.1
       }
      ]
     },
@@ -1290,8 +1290,8 @@
       "source": "BCB Focus (Olinda)",
       "source_id": "ExpectativasMercadoAnuais/PIB Total/baseCalculo=0",
       "source_url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais",
-      "as_of": "2026-11-27",
-      "fetched_at": "2026-12-05T03:39:30Z",
+      "as_of": "2026-12-04",
+      "fetched_at": "2026-12-08T02:19:48Z",
       "frequency": "daily (business days)",
       "series": "br.focus.gdp",
       "evidence": {
@@ -1303,21 +1303,21 @@
      "rows": [
       {
        "ref": "2026",
-       "median": 1.6952,
-       "sd": 0.1433,
-       "respondents": 116,
-       "min": 1.4273,
-       "max": 2.2825,
-       "sd_pct_10y": 7.7
+       "median": 1.7,
+       "sd": 0.1158,
+       "respondents": 114,
+       "min": 1.48,
+       "max": 2.2466,
+       "sd_pct_10y": 3.0
       },
       {
        "ref": "2027",
-       "median": 0.8988,
-       "sd": 0.4962,
-       "respondents": 115,
-       "min": -0.3315,
-       "max": 2.3755,
-       "sd_pct_10y": 54.8
+       "median": 0.7061,
+       "sd": 0.4676,
+       "respondents": 113,
+       "min": -0.403,
+       "max": 2.1514,
+       "sd_pct_10y": 48.8
       }
      ]
     },
@@ -1328,8 +1328,8 @@
       "source": "BCB Focus (Olinda)",
       "source_id": "ExpectativasMercadoAnuais/Resultado primário/baseCalculo=0",
       "source_url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais",
-      "as_of": "2026-11-27",
-      "fetched_at": "2026-12-05T03:39:32Z",
+      "as_of": "2026-12-04",
+      "fetched_at": "2026-12-08T02:19:49Z",
       "frequency": "daily (business days)",
       "series": "br.focus.primary",
       "evidence": {
@@ -1342,20 +1342,20 @@
       {
        "ref": "2026",
        "median": -0.5,
-       "sd": 0.1338,
-       "respondents": 60,
+       "sd": 0.1303,
+       "respondents": 57,
        "min": -0.7,
        "max": 0.13,
-       "sd_pct_10y": 3.1
+       "sd_pct_10y": 2.5
       },
       {
        "ref": "2027",
        "median": -0.4,
-       "sd": 0.3028,
-       "respondents": 60,
+       "sd": 0.3076,
+       "respondents": 57,
        "min": -1.0,
        "max": 0.5,
-       "sd_pct_10y": 33.7
+       "sd_pct_10y": 34.8
       }
      ]
     }
@@ -1606,28 +1606,6 @@
    ],
    "events": [
     {
-     "date": "2026-12-07",
-     "country": "BR",
-     "type": "survey",
-     "title": "Focus survey (BCB)",
-     "importance": 1,
-     "status": "estimated",
-     "source": "https://www.bcb.gov.br/publicacoes/focus",
-     "query": "\"Focus survey\" Brazil",
-     "note": "Published Mondays ~08:25 BRT; moves to the next business day on holidays.",
-     "origin": "rule:focus",
-     "id": "2026-12-07-br-focus-survey-bcb",
-     "attention": {
-      "score": 3.079,
-      "share_30d": 9.91485968348935e-06,
-      "share_12m": 3.2197893535047498e-06,
-      "as_of": "2026-12-05",
-      "source": "GDELT DOC 2.0 (timelinevolraw)",
-      "query": "\"Focus survey\" Brazil"
-     },
-     "under_attended": false
-    },
-    {
      "date": "2026-12-09",
      "country": "BR",
      "type": "rates",
@@ -1866,6 +1844,33 @@
       "query": "\"Focus survey\" Brazil"
      },
      "under_attended": false
+    },
+    {
+     "date": "2027-01-27",
+     "country": "BR",
+     "type": "rates",
+     "title": "Copom decision (26-27 Jan)",
+     "importance": 3,
+     "status": "confirmed",
+     "source": "https://www.bcb.gov.br/en/monetarypolicy/copomcalendar",
+     "query": "(Copom OR \"Selic rate\")",
+     "note": "2027 calendar published by the BCB on 23 Jun 2026 (as reported; the BCB page is not machine-readable from the build).",
+     "origin": "manual",
+     "id": "2027-01-27-br-copom-decision-26-27-jan",
+     "attention": {
+      "score": 1.323,
+      "share_30d": 0.00012650403231603008,
+      "share_12m": 9.564211778633025e-05,
+      "as_of": "2026-12-03",
+      "source": "GDELT DOC 2.0 (timelinevolraw)",
+      "query": "(Copom OR \"Selic rate\")"
+     },
+     "under_attended": false,
+     "base_rate": {
+      "text": "Copom changed the rate at 17 of its last 24 scheduled decisions (10 cuts, 7 hikes) since 2023-11-01; last: Selic target: cut -25.0bp to 13.75% on 2026-09-16 (em-macro)",
+      "changed": 17,
+      "of": 24
+     }
     }
    ]
   },
@@ -2807,8 +2812,8 @@
     "country": "BR",
     "error": null,
     "fallback_for": null,
-    "last_attempt": "2026-12-05T03:39:27Z",
-    "last_success": "2026-12-05T03:39:27Z",
+    "last_attempt": "2026-12-08T02:19:46Z",
+    "last_success": "2026-12-08T02:19:46Z",
     "n_series": 8,
     "name": "BCB Focus survey (Olinda)",
     "note": null,
@@ -3292,7 +3297,7 @@
     "state": "ok"
    }
   },
-  "updated_at": "2026-12-05T03:53:58Z"
+  "updated_at": "2026-12-08T02:19:52Z"
  },
  "series_index": [
   "br.cot.brl",

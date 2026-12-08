@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T03:54:07Z",
+ "generated_at": "2026-12-08T02:19:56Z",
  "gauges": [
   {
    "id": "a",
@@ -989,12 +989,12 @@
     {
      "label": "Focus: Selic for the next Copom (R8/2026)",
      "country": "BR",
-     "value": 0.0293,
+     "value": 0.0209,
      "unit": "pp (sd)",
      "median": 13.75,
-     "respondents": 144.0,
-     "as_of": "2026-11-27",
-     "percentile": 37.5,
+     "respondents": 142.0,
+     "as_of": "2026-12-04",
+     "percentile": 32.5,
      "percentile_basis": "vs the last survey before each of the previous 40 meetings",
      "extreme": false,
      "event": {
@@ -1010,8 +1010,8 @@
       "source": "BCB Focus (Olinda)",
       "source_id": "ExpectativasMercadoSelic/baseCalculo=0",
       "source_url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoSelic",
-      "as_of": "2026-11-27",
-      "fetched_at": "2026-12-05T03:39:35Z",
+      "as_of": "2026-12-04",
+      "fetched_at": "2026-12-08T02:19:51Z",
       "frequency": "daily (business days)",
       "series": "br.focus.selic_meeting",
       "evidence": {
@@ -1023,12 +1023,12 @@
     {
      "label": "Focus: 2027 primary balance",
      "country": "BR",
-     "value": 0.3028,
+     "value": 0.3076,
      "unit": "pp of GDP (sd)",
      "median": -0.4,
-     "respondents": 60,
-     "as_of": "2026-11-27",
-     "percentile": 33.7,
+     "respondents": 57,
+     "as_of": "2026-12-04",
+     "percentile": 34.8,
      "percentile_basis": "vs readings at the same horizon over 10 years",
      "extreme": false,
      "scenarios": [
@@ -1042,8 +1042,8 @@
       "source": "BCB Focus (Olinda)",
       "source_id": "ExpectativasMercadoAnuais/Resultado primário/baseCalculo=0",
       "source_url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais",
-      "as_of": "2026-11-27",
-      "fetched_at": "2026-12-05T03:39:32Z",
+      "as_of": "2026-12-04",
+      "fetched_at": "2026-12-08T02:19:49Z",
       "frequency": "daily (business days)",
       "series": "br.focus.primary",
       "evidence": {
@@ -1180,6 +1180,10 @@
       {
        "date": "2026-12-17",
        "title": "2027 budget (PLOA) vote in Congress"
+      },
+      {
+       "date": "2027-01-05",
+       "title": "Presidential inauguration (5 Jan, not 1 Jan)"
       }
      ],
      "flag": true,
@@ -1387,9 +1391,15 @@
    "title": "Brazil 2027: fiscal-framework credibility",
    "question": "By 31 March 2027, will Brazil keep its 2027 primary-balance target at +0.5% of GDP and the LC 200/2023 spending rule unchanged, with no bill sent to Congress to change either?",
    "date": "2027-01-05",
-   "days": 31,
-   "score": 0.75,
+   "days": 28,
+   "score": 1.0,
    "signals": [
+    {
+     "signal": "positioning near the event",
+     "detail": "BRL futures, leveraged funds: percentile 97.4",
+     "strength": 1.0,
+     "badge": "tested_no_lead"
+    },
     {
      "signal": "official optimism gap",
      "detail": "2027 Primary balance (official: central government; Focus: consolidated public sector): official 0.5 vs independent -0.4",
@@ -1409,7 +1419,7 @@
    "title": "Mexico midterms, 6 Jun 2027",
    "question": "Will Morena and its allies (PVEM, PT) hold at least two-thirds of the Chamber of Deputies (334 of 500 seats) after the 6 June 2027 election?",
    "date": "2027-06-06",
-   "days": 183,
+   "days": 180,
    "score": 0.3,
    "signals": [
     {
@@ -1425,7 +1435,7 @@
    "title": "France 2027 budget and the Article 47 deadline",
    "question": "Will France's 2027 budget law (loi de finances pour 2027) be promulgated by 31 December 2026?",
    "date": "2026-12-10",
-   "days": 5,
+   "days": 2,
    "score": 0.008,
    "signals": [
     {
@@ -1442,7 +1452,7 @@
    "title": "France 2027 presidential election",
    "question": "Will the Rassemblement National's candidate (Marine Le Pen or Jordan Bardella) win the 2027 French presidential election?",
    "date": "2027-04-25",
-   "days": 141,
+   "days": 138,
    "score": 0,
    "signals": []
   }
