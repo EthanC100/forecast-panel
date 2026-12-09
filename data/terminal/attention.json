@@ -362,7 +362,8 @@
      9.580109136248634e-05
     ]
    ],
-   "last_success": "2026-12-08T07:48:49Z"
+   "last_success": "2026-12-08T07:48:49Z",
+   "error": "RuntimeError: GDELT kept returning its rate-limit notice"
   },
   "Banxico \"interest rate\"": {
    "country": "MX",
@@ -570,7 +571,8 @@
      0.00012524604443103426
     ]
    ],
-   "last_success": "2026-12-08T07:49:32Z"
+   "last_success": "2026-12-08T07:49:32Z",
+   "error": "RuntimeError: GDELT kept returning its rate-limit notice"
   },
   "France budget \"National Assembly\"": {
    "country": "FR",
@@ -720,6 +722,6 @@
    "last_success": "2026-12-08T07:56:08Z"
   }
  },
- "updated_at": "2026-12-08T07:58:33Z",
+ "updated_at": "2026-12-09T06:55:34Z",
  "definition": "score = share of GDELT-monitored articles matching the event's keywords over the last 30 days / the same share over the last 12 months (1.0 = normal coverage); under-attended = importance 3, score < 0.5, 30+ days away"
 }
