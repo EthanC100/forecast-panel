@@ -1,15 +1,15 @@
 {
- "date": "2026-12-09",
- "generated_at": "2026-12-09T08:02:23Z",
+ "date": "2026-12-10",
+ "generated_at": "2026-12-10T11:39:34Z",
  "snapshot": {
-  "items": 201,
+  "items": 199,
   "counts": {
    "assessment": 4,
    "consensus": 26,
    "data": 26,
-   "event": 37,
+   "event": 34,
    "evidence_badge": 7,
-   "headline": 25,
+   "headline": 26,
    "market": 50,
    "model": 1,
    "policy": 8,
@@ -82,43 +82,37 @@
    },
    {
     "source": "GDELT US",
-    "ok": false,
-    "n": 0,
-    "error": "skipped: GDELT time budget used up"
+    "ok": true,
+    "n": 1,
+    "error": null
    }
   ],
   "notes": [],
-  "prev_date": "2026-12-08"
+  "prev_date": "2026-12-09"
  },
  "status": "failed",
  "mode": "full",
  "verified": false,
  "problems": [
-  "Extraction failed: API error: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChqoUxvcd8bgvN9Jo6k9C, path: /v1/messages, type: invali",
-  "Judgement sc:fr-budget-2027: API error: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChqoV1KyS1bPHabJgD16Q, path: /v1/messages, type: invali",
-  "Judgement sc:fr-pres-2027: API error: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChqoV24sXCGyN8m3x9HNq, path: /v1/messages, type: invali",
-  "Judgement sc:br-fiscal-2027: API error: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChqoV2nHhTxnvY6GdPBCK, path: /v1/messages, type: invali",
-  "Region BR: API error: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChqoV3Tib8PqiKoa1WuFC, path: /v1/messages, type: invali",
-  "Region FR: API error: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChqoV4ageKpvkaNdBak7y, path: /v1/messages, type: invali",
-  "Region GOLD: API error: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChqoV5LKkofC9D9ZUBfta, path: /v1/messages, type: invali"
+  "Extraction failed: API error: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChsyrWaP3do7mTuVFj3ox, path: /v1/messages, type: invali",
+  "Judgement sc:fr-budget-2027: API error: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChsyrYZSUPfvofnhF2Px3, path: /v1/messages, type: invali",
+  "Judgement sc:fr-pres-2027: API error: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChsyrZ5SUKCGeEWhBUY9d, path: /v1/messages, type: invali",
+  "Region FR: API error: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChsyrZh9vjoCxTsajcV9a, path: /v1/messages, type: invali"
  ],
  "top": [],
  "facts": [],
  "moved_to_judgement": [],
  "judgement": {
   "ran": true,
-  "why": "within 3 days of Copom decision (8-9 Dec) (2026-12-09)",
-  "date": "2026-12-09",
+  "why": "within 3 days of Budget (PLF 2027): Article 47 70-day deadline (2026-12-10)",
+  "date": "2026-12-10",
   "scope": {
    "regions": [
-    "BR",
-    "FR",
-    "GOLD"
+    "FR"
    ],
    "questions": [
     "sc:fr-budget-2027",
-    "sc:fr-pres-2027",
-    "sc:br-fiscal-2027"
+    "sc:fr-pres-2027"
    ]
   },
   "questions": [
@@ -128,9 +122,9 @@
     "title": "France 2027 budget and the Article 47 deadline",
     "ok": false,
     "problems": [
-     "API error: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChqoV1KyS1bPHabJgD16Q, path: /v1/messages, type: invali"
+     "API error: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChsyrYZSUPfvofnhF2Px3, path: /v1/messages, type: invali"
     ],
-    "date": "2026-12-09"
+    "date": "2026-12-10"
    },
    {
     "question_id": "sc:fr-pres-2027",
@@ -138,9 +132,9 @@
     "title": "France 2027 presidential election",
     "ok": false,
     "problems": [
-     "API error: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChqoV24sXCGyN8m3x9HNq, path: /v1/messages, type: invali"
+     "API error: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChsyrZ5SUKCGeEWhBUY9d, path: /v1/messages, type: invali"
     ],
-    "date": "2026-12-09"
+    "date": "2026-12-10"
    },
    {
     "question_id": "sc:br-fiscal-2027",
@@ -303,27 +297,16 @@
   ]
  },
  "report": {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "regions": {
    "BR": {
     "developments": [],
     "week_change": [],
     "upcoming": [
      {
-      "event_id": "ev:2026-12-09-br-copom-decision-8-9-dec",
-      "date": "2026-12-09",
-      "days_to": 0,
-      "title": "Copom decision (8-9 Dec)",
-      "importance": 3,
-      "status": "confirmed",
-      "source_ids": [
-       "ev:2026-12-09-br-copom-decision-8-9-dec"
-      ]
-     },
-     {
       "event_id": "ev:2026-12-14-br-focus-survey-bcb",
       "date": "2026-12-14",
-      "days_to": 5,
+      "days_to": 4,
       "title": "Focus survey (BCB)",
       "importance": 1,
       "status": "estimated",
@@ -334,7 +317,7 @@
      {
       "event_id": "ev:2026-12-15-br-senate-deadline-to-set-the-cbs-reference-rate",
       "date": "2026-12-15",
-      "days_to": 6,
+      "days_to": 5,
       "title": "Senate deadline to set the CBS reference rate",
       "importance": 2,
       "status": "confirmed",
@@ -345,7 +328,7 @@
      {
       "event_id": "ev:2026-12-17-br-2027-budget-ploa-vote-in-congress",
       "date": "2026-12-17",
-      "days_to": 8,
+      "days_to": 7,
       "title": "2027 budget (PLOA) vote in Congress",
       "importance": 3,
       "status": "estimated",
@@ -356,7 +339,7 @@
      {
       "event_id": "ev:2026-12-21-br-focus-survey-bcb",
       "date": "2026-12-21",
-      "days_to": 12,
+      "days_to": 11,
       "title": "Focus survey (BCB)",
       "importance": 1,
       "status": "estimated",
@@ -367,7 +350,7 @@
      {
       "event_id": "ev:2026-12-28-br-focus-survey-bcb",
       "date": "2026-12-28",
-      "days_to": 19,
+      "days_to": 18,
       "title": "Focus survey (BCB)",
       "importance": 1,
       "status": "estimated",
@@ -378,7 +361,7 @@
      {
       "event_id": "ev:2027-01-04-br-focus-survey-bcb",
       "date": "2027-01-04",
-      "days_to": 26,
+      "days_to": 25,
       "title": "Focus survey (BCB)",
       "importance": 1,
       "status": "estimated",
@@ -389,7 +372,7 @@
      {
       "event_id": "ev:2027-01-05-br-presidential-inauguration-5-jan-not-1-jan",
       "date": "2027-01-05",
-      "days_to": 27,
+      "days_to": 26,
       "title": "Presidential inauguration (5 Jan, not 1 Jan)",
       "importance": 3,
       "status": "confirmed",
@@ -414,7 +397,7 @@
      {
       "event_id": "ev:2026-12-17-mx-banxico-monetary-policy-decision",
       "date": "2026-12-17",
-      "days_to": 8,
+      "days_to": 7,
       "title": "Banxico monetary policy decision",
       "importance": 3,
       "status": "confirmed",
@@ -425,7 +408,7 @@
      {
       "event_id": "ev:2027-01-01-mx-banxico-survey-of-private-sector-economists",
       "date": "2027-01-01",
-      "days_to": 23,
+      "days_to": 22,
       "title": "Banxico survey of private-sector economists",
       "importance": 1,
       "status": "estimated",
@@ -585,7 +568,7 @@
      {
       "event_id": "ev:2026-12-10-fr-budget-plf-2027-article-47-70-day-deadline",
       "date": "2026-12-10",
-      "days_to": 1,
+      "days_to": 0,
       "title": "Budget (PLF 2027): Article 47 70-day deadline",
       "importance": 3,
       "status": "confirmed",
@@ -596,7 +579,7 @@
      {
       "event_id": "ev:2026-12-11-fr-kbra-sovereign-rating-review-france",
       "date": "2026-12-11",
-      "days_to": 2,
+      "days_to": 1,
       "title": "KBRA sovereign rating review: France",
       "importance": 3,
       "status": "confirmed",
@@ -606,11 +589,11 @@
      }
     ],
     "judgement": {
-     "date": "2026-12-09",
+     "date": "2026-12-10",
      "ok": false,
      "verified": false,
      "problems": [
-      "API error: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChqoV4ageKpvkaNdBak7y, path: /v1/messages, type: invali"
+      "API error: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChsyrZh9vjoCxTsajcV9a, path: /v1/messages, type: invali"
      ]
     }
    },
@@ -619,31 +602,9 @@
     "week_change": [],
     "upcoming": [
      {
-      "event_id": "ev:2026-12-09-global-fomc-decision",
-      "date": "2026-12-09",
-      "days_to": 0,
-      "title": "FOMC decision",
-      "importance": 3,
-      "status": "confirmed",
-      "source_ids": [
-       "ev:2026-12-09-global-fomc-decision"
-      ]
-     },
-     {
-      "event_id": "gev:2026-12-09-fomc-rate-decision-and-projections",
-      "date": "2026-12-09",
-      "days_to": 0,
-      "title": "FOMC rate decision and projections",
-      "importance": 3,
-      "status": null,
-      "source_ids": [
-       "gev:2026-12-09-fomc-rate-decision-and-projections"
-      ]
-     },
-     {
       "event_id": "ev:2026-12-17-global-ecb-monetary-policy-decision",
       "date": "2026-12-17",
-      "days_to": 8,
+      "days_to": 7,
       "title": "ECB monetary policy decision",
       "importance": 3,
       "status": "confirmed",
@@ -710,22 +671,6 @@
    "kind": "research",
    "country": null,
    "date": null,
-   "source": null
-  },
-  "ev:2026-12-09-br-copom-decision-8-9-dec": {
-   "label": "Copom decision (8-9 Dec)",
-   "url": "https://www.bcb.gov.br/en/monetarypolicy/copomcalendar",
-   "kind": "event",
-   "country": "BR",
-   "date": "2026-12-09",
-   "source": null
-  },
-  "ev:2026-12-09-global-fomc-decision": {
-   "label": "FOMC decision",
-   "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-   "kind": "event",
-   "country": "GLOBAL",
-   "date": "2026-12-09",
    "source": null
   },
   "ev:2026-12-10-fr-budget-plf-2027-article-47-70-day-deadline": {
@@ -880,14 +825,6 @@
    "date": "2026-11-01",
    "source": "Banxico survey"
   },
-  "gev:2026-12-09-fomc-rate-decision-and-projections": {
-   "label": "FOMC rate decision and projections",
-   "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-   "kind": "event",
-   "country": "US",
-   "date": "2026-12-09",
-   "source": null
-  },
   "h:09c1be82": {
    "label": "American Farmers and Businesses Applaud President Trump’s Proposed Modifications to the Section 301 Action Regarding Brazil’s Unreasonable Acts, Polices, and Practices",
    "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/american-farmers-and-businesses-applaud-president-trumps-proposed-modifications-section-301-action",
@@ -917,7 +854,7 @@
    "url": "https://kalshi.com/markets/kxmorenaseats",
    "kind": "market",
    "country": "MX",
-   "date": "2026-12-09T06:49:50Z",
+   "date": "2026-12-10T10:29:19Z",
    "source": "Kalshi"
   },
   "ks:KXUSMCAOUTCOMES-27-16Y": {
@@ -925,7 +862,7 @@
    "url": "https://kalshi.com/markets/kxusmcaoutcomes",
    "kind": "market",
    "country": "MX",
-   "date": "2026-12-09T06:49:50Z",
+   "date": "2026-12-10T10:29:19Z",
    "source": "Kalshi"
   },
   "ks:KXUSMCAOUTCOMES-27-AMEND": {
@@ -933,7 +870,7 @@
    "url": "https://kalshi.com/markets/kxusmcaoutcomes",
    "kind": "market",
    "country": "MX",
-   "date": "2026-12-09T06:49:50Z",
+   "date": "2026-12-10T10:29:19Z",
    "source": "Kalshi"
   },
   "ks:KXUSMCAOUTCOMES-27-CANW": {
@@ -941,7 +878,7 @@
    "url": "https://kalshi.com/markets/kxusmcaoutcomes",
    "kind": "market",
    "country": "MX",
-   "date": "2026-12-09T06:49:50Z",
+   "date": "2026-12-10T10:29:19Z",
    "source": "Kalshi"
   },
   "ks:KXUSMCAOUTCOMES-27-TRI": {
@@ -957,7 +894,7 @@
    "url": "https://kalshi.com/markets/kxusmcaoutcomes",
    "kind": "market",
    "country": "MX",
-   "date": "2026-12-09T06:49:50Z",
+   "date": "2026-12-10T10:29:19Z",
    "source": "Kalshi"
   },
   "ks:KXUSMCAOUTCOMES-27-USW": {
@@ -965,7 +902,7 @@
    "url": "https://kalshi.com/markets/kxusmcaoutcomes",
    "kind": "market",
    "country": "MX",
-   "date": "2026-12-09T06:49:50Z",
+   "date": "2026-12-10T10:29:19Z",
    "source": "Kalshi"
   },
   "pm:2271403": {
@@ -973,7 +910,7 @@
    "url": "https://polymarket.com/event/mexico-legislative-election-winner",
    "kind": "market",
    "country": "MX",
-   "date": "2026-12-09T06:49:37Z",
+   "date": "2026-12-10T10:28:59Z",
    "source": "Polymarket"
   },
   "pm:2325445": {
@@ -981,7 +918,7 @@
    "url": "https://polymarket.com/event/mexico-legislative-election-2nd-place",
    "kind": "market",
    "country": "MX",
-   "date": "2026-12-09T06:49:37Z",
+   "date": "2026-12-10T10:28:59Z",
    "source": "Polymarket"
   },
   "pm:2761052": {
@@ -1029,7 +966,7 @@
    "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados?formato=json",
    "kind": "data",
    "country": "BR",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "source": "BCB SGS"
   },
   "s:mx.mbono10y.auction": {
@@ -1045,7 +982,7 @@
    "url": "https://www.banxico.org.mx/SieInternet/consultaSerieGrafica.do?s=SF61745,CF300,1",
    "kind": "data",
    "country": "MX",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "source": "Banxico SIE (public chart data)"
   },
   "s:mx.usdmxn.fix": {
@@ -1053,7 +990,7 @@
    "url": "https://www.banxico.org.mx/SieInternet/consultaSerieGrafica.do?s=SF43718,CF300,1",
    "kind": "data",
    "country": "MX",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "source": "Banxico SIE (public chart data)"
   },
   "s:us.fedfunds": {
@@ -1061,7 +998,7 @@
    "url": "https://api.stlouisfed.org/fred/series/observations?series_id=DFF",
    "kind": "data",
    "country": "US",
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "source": "FRED API"
   },
   "s:us.ust10y": {
@@ -1069,7 +1006,7 @@
    "url": "https://api.stlouisfed.org/fred/series/observations?series_id=DGS10",
    "kind": "data",
    "country": "US",
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "source": "FRED API"
   },
   "s:us.ust2y": {
@@ -1077,7 +1014,7 @@
    "url": "https://api.stlouisfed.org/fred/series/observations?series_id=DGS2",
    "kind": "data",
    "country": "US",
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "source": "FRED API"
   },
   "sc:br-fiscal-2027": {
@@ -1126,6 +1063,6 @@
   "month_usd": 1.359,
   "cap_usd": 15.0,
   "month": "2026-12",
-  "expected_month_usd": 9.16
+  "expected_month_usd": 8.46
  }
 }
