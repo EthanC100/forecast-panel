@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T03:26:15Z",
+ "generated_at": "2026-12-10T10:33:37Z",
  "asymmetry_rules": {
   "gap_pp": 15,
   "reward_risk": 2.0,
@@ -237,7 +237,7 @@
       "prob": 0.0,
       "question": "Moody's or S&P downgrades France by November 30, 2026?",
       "volume": 13268.651659000001,
-      "as_of": "2026-12-10T03:26:14Z",
+      "as_of": "2026-12-10T10:33:37Z",
       "url": null,
       "note": "Moody's or S&P by 30 Nov 2026; Moody's already reviewed on 23 Oct, so this is mostly S&P",
       "related": false,
@@ -251,7 +251,7 @@
       "prob": 0.13,
       "question": "France credit rating downgrade in 2026?: Downgrade before 2027?",
       "volume": 3476.86,
-      "as_of": "2026-12-09T06:49:50Z",
+      "as_of": "2026-12-10T10:29:19Z",
       "url": "https://kalshi.com/markets/kxfrancedowngrade",
       "note": "any agency, any time in 2026: wider than this question",
       "related": true,
@@ -272,8 +272,8 @@
     "name": "France OAT-Bund 10-year spread",
     "kind": "spread_bp",
     "series": "fr.spread.oat_bund.ecb_m",
-    "current": 147.4,
-    "as_of": "2026-10-01",
+    "current": 151.7,
+    "as_of": "2026-11-01",
     "unit": "bp",
     "good_branch": "affirm_stable",
     "bad_branch": "downgrade",
@@ -282,7 +282,7 @@
     "move_unit": "bp",
     "range_12m": [
      65.6,
-     147.4
+     151.7
     ],
     "proxy": false,
     "frequency": "monthly",
@@ -295,8 +295,8 @@
      "upgrade": "add the WEBSTAT_CLIENT_ID secret under Settings > Secrets and variables > Actions; the next data run uses it and every feature switches over by itself"
     },
     "default_basis": "today's level plus the expected move of the good and bad branches",
-    "good_level": 145.4,
-    "bad_level": 159.7
+    "good_level": 149.7,
+    "bad_level": 164.0
    },
    "asymmetry": {
     "yes_is_good": false,
@@ -662,10 +662,10 @@
      {
       "venue": "Polymarket",
       "id": "1722538",
-      "prob": 0.785,
+      "prob": 0.91,
       "question": "Will France pass a national budget by December 31?",
-      "volume": 39267.632409,
-      "as_of": "2026-12-09T06:49:37Z",
+      "volume": 39628.152409,
+      "as_of": "2026-12-10T10:28:59Z",
       "url": "https://polymarket.com/event/will-france-pass-a-national-budget-by-december-31",
       "note": "\"Will France pass a national budget by December 31?\"",
       "related": false,
@@ -677,10 +677,10 @@
      {
       "venue": "Kalshi",
       "id": "KXFRANCEBUDGET-27JAN01",
-      "prob": 0.73,
+      "prob": 0.87,
       "question": "Will France enact its 2027 budget in 2026?: Yes",
-      "volume": 9615.08,
-      "as_of": "2026-12-09T06:49:50Z",
+      "volume": 9821.91,
+      "as_of": "2026-12-10T10:29:19Z",
       "url": "https://kalshi.com/markets/kxfrancebudget",
       "note": "\"Will France enact its 2027 budget in 2026?\"",
       "related": false,
@@ -692,17 +692,17 @@
      {
       "venue": "Kalshi",
       "id": "KXFRANCE493-27JAN01",
-      "prob": 0.85,
+      "prob": 0.96,
       "question": "Will France use Article 49.3 on its 2027 state budget in 2026?: Yes",
-      "volume": 1072.58,
-      "as_of": "2026-12-09T06:49:50Z",
+      "volume": 1074.65,
+      "as_of": "2026-12-10T10:29:19Z",
       "url": "https://kalshi.com/markets/kxfrance493",
       "note": "49.3 used on the 2027 state budget in 2026",
       "related": true,
       "branches": []
      }
     ],
-    "yes": 0.785,
+    "yes": 0.91,
     "how": "Polymarket 1722538",
     "by_branch": null
    },
@@ -716,8 +716,8 @@
     "name": "France OAT-Bund 10-year spread",
     "kind": "spread_bp",
     "series": "fr.spread.oat_bund.ecb_m",
-    "current": 147.4,
-    "as_of": "2026-10-01",
+    "current": 151.7,
+    "as_of": "2026-11-01",
     "unit": "bp",
     "good_branch": "adopted",
     "bad_branch": "censure_fall",
@@ -726,7 +726,7 @@
     "move_unit": "bp",
     "range_12m": [
      65.6,
-     147.4
+     151.7
     ],
     "proxy": false,
     "frequency": "monthly",
@@ -739,12 +739,12 @@
      "upgrade": "add the WEBSTAT_CLIENT_ID secret under Settings > Secrets and variables > Actions; the next data run uses it and every feature switches over by itself"
     },
     "default_basis": "today's level plus the expected move of the good and bad branches",
-    "good_level": 140.7,
-    "bad_level": 152.1
+    "good_level": 145.0,
+    "bad_level": 156.4
    },
    "asymmetry": {
     "yes_is_good": true,
-    "market_yes": 0.785,
+    "market_yes": 0.91,
     "market_source": "prediction market",
     "days": 0,
     "rules": {
@@ -891,7 +891,7 @@
       }
      ],
      "p_mine": null,
-     "p_market": 0.4104,
+     "p_market": 0.407,
      "p_ai": null
     },
     {
@@ -917,7 +917,7 @@
       }
      ],
      "p_mine": null,
-     "p_market": 0.413,
+     "p_market": 0.4303,
      "p_ai": null
     },
     {
@@ -954,7 +954,7 @@
       }
      ],
      "p_mine": null,
-     "p_market": 0.1767,
+     "p_market": 0.1626,
      "p_ai": null
     }
    ],
@@ -965,8 +965,8 @@
       "id": "679018",
       "prob": 0.3785,
       "question": "Will Marine Le Pen win the 2027 French presidential election?",
-      "volume": 7446894.979868,
-      "as_of": "2026-12-09T06:49:37Z",
+      "volume": 7494200.486788001,
+      "as_of": "2026-12-10T10:28:59Z",
       "url": "https://polymarket.com/event/next-french-presidential-election",
       "note": "Le Pen",
       "related": false,
@@ -977,10 +977,10 @@
      {
       "venue": "Polymarket",
       "id": "679019",
-      "prob": 0.014,
+      "prob": 0.0145,
       "question": "Will Jordan Bardella win the 2027 French presidential election?",
-      "volume": 4719373.600466999,
-      "as_of": "2026-12-09T06:49:37Z",
+      "volume": 4750467.304086001,
+      "as_of": "2026-12-10T10:28:59Z",
       "url": "https://polymarket.com/event/next-french-presidential-election",
       "note": "Bardella",
       "related": false,
@@ -993,8 +993,8 @@
       "id": "679021",
       "prob": 0.0155,
       "question": "Will Édouard Philippe win the 2027 French presidential election?",
-      "volume": 4787993.919849,
-      "as_of": "2026-12-09T06:49:37Z",
+      "volume": 4827721.648253,
+      "as_of": "2026-12-10T10:28:59Z",
       "url": "https://polymarket.com/event/next-french-presidential-election",
       "note": "Philippe",
       "related": false,
@@ -1005,10 +1005,10 @@
      {
       "venue": "Polymarket",
       "id": "679022",
-      "prob": 0.3705,
+      "prob": 0.3925,
       "question": "Will David Lisnard win the 2027 French presidential election?",
-      "volume": 10920749.710623002,
-      "as_of": "2026-12-09T06:49:37Z",
+      "volume": 11059267.886356,
+      "as_of": "2026-12-10T10:28:59Z",
       "url": "https://polymarket.com/event/next-french-presidential-election",
       "note": "Lisnard",
       "related": false,
@@ -1019,10 +1019,10 @@
      {
       "venue": "Polymarket",
       "id": "679027",
-      "prob": 0.0015,
+      "prob": 0.0005,
       "question": "Will Bruno Retailleau win the 2027 French presidential election?",
-      "volume": 5273086.422007,
-      "as_of": "2026-12-09T06:49:37Z",
+      "volume": 5279663.818007,
+      "as_of": "2026-12-10T10:28:59Z",
       "url": "https://polymarket.com/event/next-french-presidential-election",
       "note": "Retailleau",
       "related": false,
@@ -1035,8 +1035,8 @@
       "id": "679026",
       "prob": 0.0025,
       "question": "Will Gabriel Attal win the 2027 French presidential election?",
-      "volume": 4942650.253428,
-      "as_of": "2026-12-09T06:49:37Z",
+      "volume": 5014348.827429,
+      "as_of": "2026-12-10T10:28:59Z",
       "url": "https://polymarket.com/event/next-french-presidential-election",
       "note": "Attal",
       "related": false,
@@ -1047,10 +1047,10 @@
      {
       "venue": "Polymarket",
       "id": "679060",
-      "prob": 0.005,
+      "prob": 0.0045,
       "question": "Will Christine Lagarde win the 2027 French presidential election?",
-      "volume": 4758817.736558,
-      "as_of": "2026-12-09T06:49:37Z",
+      "volume": 4809231.099416001,
+      "as_of": "2026-12-10T10:28:59Z",
       "url": "https://polymarket.com/event/next-french-presidential-election",
       "note": "Lagarde",
       "related": false,
@@ -1063,8 +1063,8 @@
       "id": "679030",
       "prob": 0.105,
       "question": "Will Jean-Luc Mélenchon win the 2027 French presidential election?",
-      "volume": 5139942.161743001,
-      "as_of": "2026-12-09T06:49:37Z",
+      "volume": 5300166.388779001,
+      "as_of": "2026-12-10T10:28:59Z",
       "url": "https://polymarket.com/event/next-french-presidential-election",
       "note": "Mélenchon",
       "related": false,
@@ -1075,10 +1075,10 @@
      {
       "venue": "Polymarket",
       "id": "679029",
-      "prob": 0.0165,
+      "prob": 0.0115,
       "question": "Will Raphaël Glucksmann win the 2027 French presidential election?",
-      "volume": 5044030.436302001,
-      "as_of": "2026-12-09T06:49:37Z",
+      "volume": 5081744.343145,
+      "as_of": "2026-12-10T10:28:59Z",
       "url": "https://polymarket.com/event/next-french-presidential-election",
       "note": "Glucksmann",
       "related": false,
@@ -1089,10 +1089,10 @@
      {
       "venue": "Polymarket",
       "id": "679028",
-      "prob": 0.0475,
+      "prob": 0.0405,
       "question": "Will François Hollande win the 2027 French presidential election?",
-      "volume": 4982454.532171999,
-      "as_of": "2026-12-09T06:49:37Z",
+      "volume": 5024887.605507,
+      "as_of": "2026-12-10T10:28:59Z",
       "url": "https://polymarket.com/event/next-french-presidential-election",
       "note": "Hollande",
       "related": false,
@@ -1101,12 +1101,12 @@
       ]
      }
     ],
-    "yes": 0.4104,
+    "yes": 0.407,
     "how": "sum of 10 candidate markets, normalised to 100%; 0.0% on unlisted outcomes",
     "by_branch": {
-     "rn": 0.4104,
-     "centre_right": 0.413,
-     "left": 0.1767
+     "rn": 0.407,
+     "centre_right": 0.4303,
+     "left": 0.1626
     }
    },
    "mine": null,
@@ -1119,8 +1119,8 @@
     "name": "France OAT-Bund 10-year spread",
     "kind": "spread_bp",
     "series": "fr.spread.oat_bund.ecb_m",
-    "current": 147.4,
-    "as_of": "2026-10-01",
+    "current": 151.7,
+    "as_of": "2026-11-01",
     "unit": "bp",
     "good_branch": "centre_right",
     "bad_branch": "rn",
@@ -1129,7 +1129,7 @@
     "move_unit": "bp",
     "range_12m": [
      65.6,
-     147.4
+     151.7
     ],
     "proxy": false,
     "frequency": "monthly",
@@ -1142,12 +1142,12 @@
      "upgrade": "add the WEBSTAT_CLIENT_ID secret under Settings > Secrets and variables > Actions; the next data run uses it and every feature switches over by itself"
     },
     "default_basis": "today's level plus the expected move of the good and bad branches",
-    "good_level": 134.96,
-    "bad_level": 164.4
+    "good_level": 139.26,
+    "bad_level": 168.7
    },
    "asymmetry": {
     "yes_is_good": false,
-    "market_yes": 0.4104,
+    "market_yes": 0.407,
     "market_source": "prediction market",
     "days": 136,
     "rules": {
@@ -1450,8 +1450,8 @@
     "name": "DI Jan-29 (proxy until B3 is reachable)",
     "kind": "yield",
     "series": "br.di.f29.proxy",
-    "current": 14.01,
-    "as_of": "2026-12-07",
+    "current": 14.03,
+    "as_of": "2026-12-09",
     "unit": "% p.a. (252)",
     "good_branch": "credible",
     "bad_branch": "target_cut",
@@ -1473,8 +1473,8 @@
      "upgrade": "none available from GitHub Actions (B3 blocks it); switches back automatically if B3 answers"
     },
     "default_basis": "today's level plus the expected move of the good and bad branches",
-    "good_level": 13.71,
-    "bad_level": 15.13
+    "good_level": 13.73,
+    "bad_level": 15.15
    },
    "asymmetry": {
     "yes_is_good": true,
@@ -1762,10 +1762,10 @@
      {
       "venue": "Polymarket",
       "id": "2271403",
-      "prob": 0.8535,
+      "prob": 0.8925,
       "question": "Will the National Regeneration Movement (Morena) win the most seats in the 2027 Mexico legislative election?",
-      "volume": 60862.274061,
-      "as_of": "2026-12-09T06:49:37Z",
+      "volume": 60887.644061000006,
+      "as_of": "2026-12-10T10:28:59Z",
       "url": "https://polymarket.com/event/mexico-legislative-election-winner",
       "note": "Morena wins the most seats: implied by every branch except a large loss",
       "related": true,
@@ -1777,7 +1777,7 @@
       "prob": 0.86,
       "question": "Mexican Chamber of Deputies election winner?: Morena",
       "volume": 1436.93,
-      "as_of": "2026-12-09T06:49:50Z",
+      "as_of": "2026-12-10T10:29:19Z",
       "url": "https://kalshi.com/markets/kxmexicodeputies",
       "note": "same: the party with most seats",
       "related": true,
@@ -1837,8 +1837,8 @@
     "name": "USD/MXN",
     "kind": "fx",
     "series": "mx.usdmxn.fix",
-    "current": 19.9158,
-    "as_of": "2026-12-08",
+    "current": 19.759,
+    "as_of": "2026-12-09",
     "unit": "MXN per USD",
     "good_branch": "majority",
     "bad_branch": "supermajority",
@@ -1860,8 +1860,8 @@
      "upgrade": "add the BANXICO_TOKEN secret under Settings > Secrets and variables > Actions; the next data run uses it and every feature switches over by itself"
     },
     "default_basis": "today's level plus the expected move of the good and bad branches",
-    "good_level": 19.862,
-    "bad_level": 21.3517
+    "good_level": 19.7057,
+    "bad_level": 21.1836
    },
    "asymmetry": {
     "yes_is_good": false,
@@ -2026,10 +2026,10 @@
      {
       "venue": "Polymarket",
       "id": "2761052",
-      "prob": 0.058,
+      "prob": 0.052,
       "question": "USMCA extended in 2026?",
       "volume": 13141.390501999997,
-      "as_of": "2026-12-09T06:49:37Z",
+      "as_of": "2026-12-10T10:28:59Z",
       "url": "https://polymarket.com/event/usmca-extended-in-2026-20260701162719768",
       "note": "USMCA extended in 2026: the earlier review",
       "related": true,
@@ -2041,7 +2041,7 @@
       "prob": 0.05,
       "question": "Which USMCA outcomes will occur in 2026?: Trilateral revised deal",
       "volume": 707.8,
-      "as_of": "2026-12-09T06:49:50Z",
+      "as_of": "2026-12-10T10:29:19Z",
       "url": "https://kalshi.com/markets/kxusmcaoutcomes",
       "note": "trilateral revised deal in 2026",
       "related": true,
@@ -2099,8 +2099,8 @@
     "name": "USD/MXN",
     "kind": "fx",
     "series": "mx.usdmxn.fix",
-    "current": 19.9158,
-    "as_of": "2026-12-08",
+    "current": 19.759,
+    "as_of": "2026-12-09",
     "unit": "MXN per USD",
     "good_branch": "extended",
     "bad_branch": "withdrawal",
@@ -2122,8 +2122,8 @@
      "upgrade": "add the BANXICO_TOKEN secret under Settings > Secrets and variables > Actions; the next data run uses it and every feature switches over by itself"
     },
     "default_basis": "today's level plus the expected move of the good and bad branches",
-    "good_level": 19.5175,
-    "bad_level": 22.6522
+    "good_level": 19.3638,
+    "bad_level": 22.4739
    },
    "asymmetry": {
     "yes_is_good": true,

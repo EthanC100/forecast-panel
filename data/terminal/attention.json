@@ -631,7 +631,7 @@
   "\"KBRA\" France rating": {
    "country": "FR",
    "history": [],
-   "error": "RuntimeError: GDELT kept returning its rate-limit notice"
+   "error": "RuntimeError: GDELT 200: The specified phrase is too short.\n"
   },
   "\"Standard\" France rating": {
    "country": "FR",
@@ -722,6 +722,6 @@
    "last_success": "2026-12-08T07:56:08Z"
   }
  },
- "updated_at": "2026-12-09T06:55:34Z",
+ "updated_at": "2026-12-10T10:33:34Z",
  "definition": "score = share of GDELT-monitored articles matching the event's keywords over the last 30 days / the same share over the last 12 months (1.0 = normal coverage); under-attended = importance 3, score < 0.5, 30+ days away"
 }

@@ -1,56 +1,7 @@
 {
- "generated_at": "2026-12-09T06:55:35Z",
- "horizon": "2027-12-10",
+ "generated_at": "2026-12-10T10:33:34Z",
+ "horizon": "2027-12-11",
  "events": [
-  {
-   "date": "2026-12-09",
-   "country": "BR",
-   "type": "rates",
-   "title": "Copom decision (8-9 Dec)",
-   "importance": 3,
-   "status": "confirmed",
-   "source": "https://www.bcb.gov.br/en/monetarypolicy/copomcalendar",
-   "query": "(Copom OR \"Selic rate\")",
-   "note": "",
-   "origin": "manual",
-   "id": "2026-12-09-br-copom-decision-8-9-dec",
-   "attention": {
-    "score": 0.986,
-    "share_30d": 9.447164729731029e-05,
-    "share_12m": 9.580109136248634e-05,
-    "as_of": "2026-12-08",
-    "source": "GDELT DOC 2.0 (timelinevolraw)",
-    "query": "(Copom OR \"Selic rate\")"
-   },
-   "under_attended": false,
-   "base_rate": {
-    "text": "Copom changed the rate at 17 of its last 24 scheduled decisions (10 cuts, 7 hikes) since 2023-11-01; last: Selic target: cut -25.0bp to 13.75% on 2026-09-16 (em-macro)",
-    "changed": 17,
-    "of": 24
-   }
-  },
-  {
-   "date": "2026-12-09",
-   "country": "GLOBAL",
-   "type": "rates",
-   "title": "FOMC decision",
-   "importance": 3,
-   "status": "confirmed",
-   "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-   "query": "\"Federal Reserve\" FOMC",
-   "note": "Second day of the meeting; statement 14:00 ET.",
-   "origin": "fed:scraped",
-   "id": "2026-12-09-global-fomc-decision",
-   "attention": {
-    "score": 0.537,
-    "share_30d": 6.725100316079714e-05,
-    "share_12m": 0.00012524604443103426,
-    "as_of": "2026-12-08",
-    "source": "GDELT DOC 2.0 (timelinevolraw)",
-    "query": "\"Federal Reserve\" FOMC"
-   },
-   "under_attended": false
-  },
   {
    "date": "2026-12-10",
    "country": "FR",
@@ -8889,7 +8840,7 @@
  "notes": [
   "France: no censure motion is scheduled as of 2026-10-29. Motions are voted 48 hours after they are filed; add one here when it is tabled.",
   "France: Moody's and Fitch review dates are taken from the AFT ratings table when it is reachable; otherwise see data/terminal/inputs/france_ratings.yaml.",
-  "GDELT attention not refreshed today (GDELT kept returning its rate-limit notice); showing the last values."
+  "GDELT attention not refreshed today (GDELT 200: The specified phrase is too short.\n); showing the last values."
  ],
  "attention_definition": "score = share of GDELT-monitored articles matching the event's keywords over the last 30 days / the same share over the last 12 months (1.0 = normal coverage); under-attended = importance 3, score < 0.5, 30+ days away",
  "sources": {
