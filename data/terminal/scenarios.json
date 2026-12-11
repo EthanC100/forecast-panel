@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T06:02:14Z",
+ "generated_at": "2026-12-11T11:43:25Z",
  "asymmetry_rules": {
   "gap_pp": 15,
   "reward_risk": 2.0,
@@ -237,7 +237,7 @@
       "prob": 0.0,
       "question": "Moody's or S&P downgrades France by November 30, 2026?",
       "volume": 13268.651659000001,
-      "as_of": "2026-12-11T06:02:13Z",
+      "as_of": "2026-12-11T11:43:25Z",
       "url": null,
       "note": "Moody's or S&P by 30 Nov 2026; Moody's already reviewed on 23 Oct, so this is mostly S&P",
       "related": false,
@@ -251,7 +251,7 @@
       "prob": 0.13,
       "question": "France credit rating downgrade in 2026?: Downgrade before 2027?",
       "volume": 3476.86,
-      "as_of": "2026-12-10T10:29:19Z",
+      "as_of": "2026-12-11T11:37:35Z",
       "url": "https://kalshi.com/markets/kxfrancedowngrade",
       "note": "any agency, any time in 2026: wider than this question",
       "related": true,
@@ -344,15 +344,8 @@
    "instruments": [
     "OATBUND"
    ],
-   "event": {
-    "id": "2026-12-10-fr-budget-plf-2027-article-47-70-day-deadline",
-    "date": "2026-12-10",
-    "title": "Budget (PLF 2027): Article 47 70-day deadline",
-    "status": "confirmed",
-    "source": "https://www.senat.fr/dossier-legislatif/pjlf2027.html",
-    "importance": 3
-   },
-   "days_to_event": -1,
+   "event": null,
+   "days_to_event": null,
    "base_rate": {
     "kind": "budget_cycles",
     "reference_class": "Every French budget cycle in em-macro's calendar (budget laws for 2006-2026): was the budget law promulgated by 31 December, and did it need Article 49.3 or a special law? The subset since June 2022, when the government lost its majority, is shown separately.",
@@ -677,10 +670,10 @@
      {
       "venue": "Kalshi",
       "id": "KXFRANCEBUDGET-27JAN01",
-      "prob": 0.87,
+      "prob": 0.86,
       "question": "Will France enact its 2027 budget in 2026?: Yes",
-      "volume": 9821.91,
-      "as_of": "2026-12-10T10:29:19Z",
+      "volume": 9826.91,
+      "as_of": "2026-12-11T11:37:35Z",
       "url": "https://kalshi.com/markets/kxfrancebudget",
       "note": "\"Will France enact its 2027 budget in 2026?\"",
       "related": false,
@@ -692,10 +685,10 @@
      {
       "venue": "Kalshi",
       "id": "KXFRANCE493-27JAN01",
-      "prob": 0.96,
+      "prob": 0.94,
       "question": "Will France use Article 49.3 on its 2027 state budget in 2026?: Yes",
-      "volume": 1074.65,
-      "as_of": "2026-12-10T10:29:19Z",
+      "volume": 1076.72,
+      "as_of": "2026-12-11T11:37:35Z",
       "url": "https://kalshi.com/markets/kxfrance493",
       "note": "49.3 used on the 2027 state budget in 2026",
       "related": true,
@@ -746,7 +739,7 @@
     "yes_is_good": true,
     "market_yes": 0.91,
     "market_source": "prediction market",
-    "days": -1,
+    "days": null,
     "rules": {
      "gap_pp": 15,
      "reward_risk": 2.0,
@@ -765,7 +758,7 @@
       "why": "needs the gap first"
      },
      "timing": {
-      "value": -1,
+      "value": null,
       "ok": false
      }
     },
@@ -1450,8 +1443,8 @@
     "name": "DI Jan-29 (proxy until B3 is reachable)",
     "kind": "yield",
     "series": "br.di.f29.proxy",
-    "current": 14.03,
-    "as_of": "2026-12-09",
+    "current": 13.92,
+    "as_of": "2026-12-10",
     "unit": "% p.a. (252)",
     "good_branch": "credible",
     "bad_branch": "target_cut",
@@ -1473,8 +1466,8 @@
      "upgrade": "none available from GitHub Actions (B3 blocks it); switches back automatically if B3 answers"
     },
     "default_basis": "today's level plus the expected move of the good and bad branches",
-    "good_level": 13.73,
-    "bad_level": 15.15
+    "good_level": 13.62,
+    "bad_level": 15.04
    },
    "asymmetry": {
     "yes_is_good": true,
@@ -1777,7 +1770,7 @@
       "prob": 0.86,
       "question": "Mexican Chamber of Deputies election winner?: Morena",
       "volume": 1436.93,
-      "as_of": "2026-12-10T10:29:19Z",
+      "as_of": "2026-12-11T11:37:35Z",
       "url": "https://kalshi.com/markets/kxmexicodeputies",
       "note": "same: the party with most seats",
       "related": true,
@@ -1837,8 +1830,8 @@
     "name": "USD/MXN",
     "kind": "fx",
     "series": "mx.usdmxn.fix",
-    "current": 19.759,
-    "as_of": "2026-12-09",
+    "current": 19.8703,
+    "as_of": "2026-12-10",
     "unit": "MXN per USD",
     "good_branch": "majority",
     "bad_branch": "supermajority",
@@ -1860,8 +1853,8 @@
      "upgrade": "add the BANXICO_TOKEN secret under Settings > Secrets and variables > Actions; the next data run uses it and every feature switches over by itself"
     },
     "default_basis": "today's level plus the expected move of the good and bad branches",
-    "good_level": 19.7057,
-    "bad_level": 21.1836
+    "good_level": 19.8167,
+    "bad_level": 21.3029
    },
    "asymmetry": {
     "yes_is_good": false,
@@ -2041,7 +2034,7 @@
       "prob": 0.05,
       "question": "Which USMCA outcomes will occur in 2026?: Trilateral revised deal",
       "volume": 707.8,
-      "as_of": "2026-12-10T10:29:19Z",
+      "as_of": "2026-12-11T11:37:35Z",
       "url": "https://kalshi.com/markets/kxusmcaoutcomes",
       "note": "trilateral revised deal in 2026",
       "related": true,
@@ -2099,8 +2092,8 @@
     "name": "USD/MXN",
     "kind": "fx",
     "series": "mx.usdmxn.fix",
-    "current": 19.759,
-    "as_of": "2026-12-09",
+    "current": 19.8703,
+    "as_of": "2026-12-10",
     "unit": "MXN per USD",
     "good_branch": "extended",
     "bad_branch": "withdrawal",
@@ -2122,8 +2115,8 @@
      "upgrade": "add the BANXICO_TOKEN secret under Settings > Secrets and variables > Actions; the next data run uses it and every feature switches over by itself"
     },
     "default_basis": "today's level plus the expected move of the good and bad branches",
-    "good_level": 19.3638,
-    "bad_level": 22.4739
+    "good_level": 19.4729,
+    "bad_level": 22.6005
    },
    "asymmetry": {
     "yes_is_good": true,
