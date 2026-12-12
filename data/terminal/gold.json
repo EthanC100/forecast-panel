@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-12T10:45:05Z",
+ "generated_at": "2026-12-12T12:01:27Z",
  "as_of": "2026-12-12",
  "prices": {
   "gold": {
-   "value": 3752.3,
+   "value": 3743.7,
    "date": "2026-12-11",
    "series": "gl.gold",
    "source": "Yahoo Finance chart data (COMEX front-month futures)",
@@ -12,16 +12,16 @@
    "frequency": "daily",
    "degraded": null,
    "unit": "USD per troy ounce",
-   "chg_1w_pct": -0.82,
-   "chg_1m_pct": -6.2,
-   "chg_1y_pct": -13.0,
-   "z_1y": -1.72,
+   "chg_1w_pct": -1.05,
+   "chg_1m_pct": -6.42,
+   "chg_1y_pct": -13.2,
+   "z_1y": -1.74,
    "high_1y": 5318.3999,
    "low_1y": 3515.3999,
    "history_from": "2000-08-29"
   },
   "silver": {
-   "value": 44.19,
+   "value": 43.292,
    "date": "2026-12-11",
    "series": "gl.silver",
    "source": "Yahoo Finance chart data (COMEX front-month futures)",
@@ -30,16 +30,16 @@
    "frequency": "daily",
    "degraded": null,
    "unit": "USD per troy ounce",
-   "chg_1w_pct": -3.27,
-   "chg_1m_pct": -14.82,
-   "chg_1y_pct": -30.88,
-   "z_1y": -1.79,
+   "chg_1w_pct": -5.23,
+   "chg_1m_pct": -16.56,
+   "chg_1y_pct": -32.28,
+   "z_1y": -1.85,
    "high_1y": 115.08,
    "low_1y": 40.052,
    "history_from": "2000-08-29"
   },
   "ratio": {
-   "value": 84.9,
+   "value": 86.5,
    "date": "2026-12-11",
    "meaning": "Ounces of silver one ounce of gold buys. It rises when investors prefer gold's safety to silver's industrial demand."
   }
@@ -48,17 +48,17 @@
   {
    "id": "real_yield",
    "name": "Real interest rates (US 10-year TIPS yield)",
-   "value": 2.81,
-   "date": "2026-12-09",
+   "value": 2.8,
+   "date": "2026-12-10",
    "unit": "%",
-   "chg_1m": 15,
+   "chg_1m": 2,
    "chg_unit": "bp",
    "series": "us.tips10",
    "source": "FRED API",
    "source_id": "FRED DFII10",
    "url": "https://api.stlouisfed.org/fred/series/observations?series_id=DFII10",
    "frequency": "daily",
-   "reading": "The 10-year real yield is 2.81%, up 15bp over the past month. Gold pays no interest, so a higher real yield raises the cost of holding it: rising real yields are a headwind for gold and falling ones a tailwind. gold-events finds the link is not stable: gold's sensitivity to real yields was near zero before 2013, strong in 2014-2021 and weaker now.",
+   "reading": "The 10-year real yield is 2.80%, up 2bp over the past month. Gold pays no interest, so a higher real yield raises the cost of holding it: rising real yields are a headwind for gold and falling ones a tailwind. gold-events finds the link is not stable: gold's sensitivity to real yields was near zero before 2013, strong in 2014-2021 and weaker now.",
    "finding_url": "https://github.com/EthanC100/gold-events#findings"
   },
   {
@@ -96,10 +96,10 @@
   {
    "id": "cb_buying",
    "name": "Central-bank gold buying (IMF reporters)",
-   "value": 1.68,
+   "value": -64.82,
    "date": "2026-11-30",
    "unit": "tonnes in the month",
-   "last_12m_tonnes": 288.5,
+   "last_12m_tonnes": 222.0,
    "prior_12m_tonnes": 243.0,
    "chg_1m": null,
    "chg_unit": null,
@@ -108,7 +108,7 @@
    "source_id": "IRFCLDT1_IRFCL56V_FTO",
    "url": "https://api.imf.org/external/sdmx/2.1/data/IMF.STA,IRFCL/.IRFCLDT1_IRFCL56V_FTO..M?startPeriod=1999-01",
    "frequency": "monthly",
-   "reading": "Central banks reporting to the IMF added 288 tonnes in the 12 months to 2026-11, against 243 tonnes in the 12 months before. Official buying is demand that does not depend on interest rates; gold-events finds last month's buying does not help predict next week's move, so read it as background, not a timing signal. The latest months are incomplete until every reporter files, so they understate buying.",
+   "reading": "Central banks reporting to the IMF added 222 tonnes in the 12 months to 2026-11, against 243 tonnes in the 12 months before. Official buying is demand that does not depend on interest rates; gold-events finds last month's buying does not help predict next week's move, so read it as background, not a timing signal. The latest months are incomplete until every reporter files, so they understate buying.",
    "finding_url": "https://github.com/EthanC100/gold-events#findings"
   }
  ],

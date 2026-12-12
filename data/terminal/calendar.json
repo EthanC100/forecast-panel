@@ -1,22 +1,7 @@
 {
- "generated_at": "2026-12-11T11:43:21Z",
- "horizon": "2027-12-12",
+ "generated_at": "2026-12-12T12:01:17Z",
+ "horizon": "2027-12-13",
  "events": [
-  {
-   "date": "2026-12-11",
-   "country": "FR",
-   "type": "ratings",
-   "title": "KBRA sovereign rating review: France",
-   "importance": 3,
-   "status": "confirmed",
-   "source": "https://www.aft.gouv.fr/en/frances-credit-ratings",
-   "query": "\"KBRA\" France rating",
-   "note": "Next review date from the AFT ratings table (fetched 2026-11-07).",
-   "origin": "aft",
-   "id": "2026-12-11-fr-kbra-sovereign-rating-review-france",
-   "attention": null,
-   "under_attended": false
-  },
   {
    "date": "2026-12-14",
    "country": "BR",
@@ -2434,6 +2419,28 @@
    "note": "Published Mondays ~08:25 BRT; moves to the next business day on holidays.",
    "origin": "rule:focus",
    "id": "2027-12-06-br-focus-survey-bcb",
+   "attention": {
+    "score": 3.481,
+    "share_30d": 1.1208500526799525e-05,
+    "share_12m": 3.219812617638362e-06,
+    "as_of": "2026-12-08",
+    "source": "GDELT DOC 2.0 (timelinevolraw)",
+    "query": "\"Focus survey\" Brazil"
+   },
+   "under_attended": false
+  },
+  {
+   "date": "2027-12-13",
+   "country": "BR",
+   "type": "survey",
+   "title": "Focus survey (BCB)",
+   "importance": 1,
+   "status": "estimated",
+   "source": "https://www.bcb.gov.br/publicacoes/focus",
+   "query": "\"Focus survey\" Brazil",
+   "note": "Published Mondays ~08:25 BRT; moves to the next business day on holidays.",
+   "origin": "rule:focus",
+   "id": "2027-12-13-br-focus-survey-bcb",
    "attention": {
     "score": 3.481,
     "share_30d": 1.1208500526799525e-05,
