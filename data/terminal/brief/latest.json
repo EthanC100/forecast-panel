@@ -1,16 +1,16 @@
 {
- "date": "2026-12-11",
- "generated_at": "2026-12-11T12:25:09Z",
+ "date": "2026-12-12",
+ "generated_at": "2026-12-12T12:34:47Z",
  "snapshot": {
-  "items": 203,
+  "items": 198,
   "counts": {
    "assessment": 4,
    "consensus": 26,
    "data": 26,
-   "event": 33,
+   "event": 32,
    "evidence_badge": 7,
-   "headline": 31,
-   "market": 50,
+   "headline": 28,
+   "market": 49,
    "model": 1,
    "policy": 8,
    "positioning": 2,
@@ -64,57 +64,47 @@
    },
    {
     "source": "GDELT FR",
-    "ok": false,
-    "n": 0,
-    "error": "GDELT kept returning its rate-limit notice"
+    "ok": true,
+    "n": 6,
+    "error": null
    },
    {
     "source": "GDELT BR",
-    "ok": true,
-    "n": 8,
-    "error": null
-   },
-   {
-    "source": "GDELT MX",
-    "ok": true,
-    "n": 5,
-    "error": null
-   },
-   {
-    "source": "GDELT US",
     "ok": false,
     "n": 0,
     "error": "GDELT kept returning its rate-limit notice"
+   },
+   {
+    "source": "GDELT MX",
+    "ok": false,
+    "n": 0,
+    "error": "GDELT kept returning its rate-limit notice"
+   },
+   {
+    "source": "GDELT US",
+    "ok": true,
+    "n": 2,
+    "error": null
    }
   ],
   "notes": [],
-  "prev_date": "2026-12-10"
+  "prev_date": "2026-12-11"
  },
  "status": "failed",
  "mode": "full",
  "verified": false,
  "problems": [
-  "Extraction failed: API error: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chuw8zVm9ApG7K6kfCW9X, path: /v1/messages, type: invali",
-  "Judgement sc:fr-budget-2027: API error: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chuw92L8xE8SxwGQQnqNX, path: /v1/messages, type: invali",
-  "Judgement sc:fr-pres-2027: API error: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chuw931KJyfE5uxV9dxUr, path: /v1/messages, type: invali",
-  "Region FR: API error: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chuw93ijMXLtnMPMqmWn9, path: /v1/messages, type: invali"
+  "Extraction failed: API error: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChwqgYMb1ekFx7v1zVobW, path: /v1/messages, type: invali"
  ],
  "top": [],
  "facts": [],
  "moved_to_judgement": [],
  "judgement": {
-  "ran": true,
-  "why": "within 3 days of KBRA sovereign rating review: France (2026-12-11)",
+  "ran": false,
+  "why": "not due (weekly on Monday or near an importance-3 catalyst); showing the judgement from 2026-12-11",
+  "carried": true,
   "date": "2026-12-11",
-  "scope": {
-   "regions": [
-    "FR"
-   ],
-   "questions": [
-    "sc:fr-budget-2027",
-    "sc:fr-pres-2027"
-   ]
-  },
+  "verified": false,
   "questions": [
    {
     "question_id": "sc:fr-budget-2027",
@@ -297,7 +287,7 @@
   ]
  },
  "report": {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "regions": {
    "BR": {
     "developments": [],
@@ -306,7 +296,7 @@
      {
       "event_id": "ev:2026-12-14-br-focus-survey-bcb",
       "date": "2026-12-14",
-      "days_to": 3,
+      "days_to": 2,
       "title": "Focus survey (BCB)",
       "importance": 1,
       "status": "estimated",
@@ -317,7 +307,7 @@
      {
       "event_id": "ev:2026-12-15-br-senate-deadline-to-set-the-cbs-reference-rate",
       "date": "2026-12-15",
-      "days_to": 4,
+      "days_to": 3,
       "title": "Senate deadline to set the CBS reference rate",
       "importance": 2,
       "status": "confirmed",
@@ -328,7 +318,7 @@
      {
       "event_id": "ev:2026-12-17-br-2027-budget-ploa-vote-in-congress",
       "date": "2026-12-17",
-      "days_to": 6,
+      "days_to": 5,
       "title": "2027 budget (PLOA) vote in Congress",
       "importance": 3,
       "status": "estimated",
@@ -339,7 +329,7 @@
      {
       "event_id": "ev:2026-12-21-br-focus-survey-bcb",
       "date": "2026-12-21",
-      "days_to": 10,
+      "days_to": 9,
       "title": "Focus survey (BCB)",
       "importance": 1,
       "status": "estimated",
@@ -350,7 +340,7 @@
      {
       "event_id": "ev:2026-12-28-br-focus-survey-bcb",
       "date": "2026-12-28",
-      "days_to": 17,
+      "days_to": 16,
       "title": "Focus survey (BCB)",
       "importance": 1,
       "status": "estimated",
@@ -361,7 +351,7 @@
      {
       "event_id": "ev:2027-01-04-br-focus-survey-bcb",
       "date": "2027-01-04",
-      "days_to": 24,
+      "days_to": 23,
       "title": "Focus survey (BCB)",
       "importance": 1,
       "status": "estimated",
@@ -372,12 +362,23 @@
      {
       "event_id": "ev:2027-01-05-br-presidential-inauguration-5-jan-not-1-jan",
       "date": "2027-01-05",
-      "days_to": 25,
+      "days_to": 24,
       "title": "Presidential inauguration (5 Jan, not 1 Jan)",
       "importance": 3,
       "status": "confirmed",
       "source_ids": [
        "ev:2027-01-05-br-presidential-inauguration-5-jan-not-1-jan"
+      ]
+     },
+     {
+      "event_id": "ev:2027-01-11-br-focus-survey-bcb",
+      "date": "2027-01-11",
+      "days_to": 30,
+      "title": "Focus survey (BCB)",
+      "importance": 1,
+      "status": "estimated",
+      "source_ids": [
+       "ev:2027-01-11-br-focus-survey-bcb"
       ]
      }
     ],
@@ -397,7 +398,7 @@
      {
       "event_id": "ev:2026-12-17-mx-banxico-monetary-policy-decision",
       "date": "2026-12-17",
-      "days_to": 6,
+      "days_to": 5,
       "title": "Banxico monetary policy decision",
       "importance": 3,
       "status": "confirmed",
@@ -408,7 +409,7 @@
      {
       "event_id": "ev:2027-01-01-mx-banxico-survey-of-private-sector-economists",
       "date": "2027-01-01",
-      "days_to": 21,
+      "days_to": 20,
       "title": "Banxico survey of private-sector economists",
       "importance": 1,
       "status": "estimated",
@@ -564,19 +565,7 @@
    "FR": {
     "developments": [],
     "week_change": [],
-    "upcoming": [
-     {
-      "event_id": "ev:2026-12-11-fr-kbra-sovereign-rating-review-france",
-      "date": "2026-12-11",
-      "days_to": 0,
-      "title": "KBRA sovereign rating review: France",
-      "importance": 3,
-      "status": "confirmed",
-      "source_ids": [
-       "ev:2026-12-11-fr-kbra-sovereign-rating-review-france"
-      ]
-     }
-    ],
+    "upcoming": [],
     "judgement": {
      "date": "2026-12-11",
      "ok": false,
@@ -593,7 +582,7 @@
      {
       "event_id": "ev:2026-12-17-global-ecb-monetary-policy-decision",
       "date": "2026-12-17",
-      "days_to": 6,
+      "days_to": 5,
       "title": "ECB monetary policy decision",
       "importance": 3,
       "status": "confirmed",
@@ -635,7 +624,7 @@
    "url": "https://publicreporting.cftc.gov/resource/gpe5-46if.json",
    "kind": "positioning",
    "country": "MX",
-   "date": "2026-12-01",
+   "date": "2026-12-08",
    "source": "CFTC Commitments of Traders"
   },
   "em:5": {
@@ -660,14 +649,6 @@
    "kind": "research",
    "country": null,
    "date": null,
-   "source": null
-  },
-  "ev:2026-12-11-fr-kbra-sovereign-rating-review-france": {
-   "label": "KBRA sovereign rating review: France",
-   "url": "https://www.aft.gouv.fr/en/frances-credit-ratings",
-   "kind": "event",
-   "country": "FR",
-   "date": "2026-12-11",
    "source": null
   },
   "ev:2026-12-14-br-focus-survey-bcb": {
@@ -750,6 +731,14 @@
    "date": "2027-01-05",
    "source": null
   },
+  "ev:2027-01-11-br-focus-survey-bcb": {
+   "label": "Focus survey (BCB)",
+   "url": "https://www.bcb.gov.br/publicacoes/focus",
+   "kind": "event",
+   "country": "BR",
+   "date": "2027-01-11",
+   "source": null
+  },
   "fa:imef": {
    "label": "Información estratégica para líderes financieros: nuevo reporte IMEF",
    "url": "https://www.imef.org.mx/2026/02/19/informacion-clave-para-lideres-financieros/",
@@ -806,14 +795,6 @@
    "date": "2026-11-01",
    "source": "Banxico survey"
   },
-  "h:09c1be82": {
-   "label": "American Farmers and Businesses Applaud President Trump’s Proposed Modifications to the Section 301 Action Regarding Brazil’s Unreasonable Acts, Polices, and Practices",
-   "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/american-farmers-and-businesses-applaud-president-trumps-proposed-modifications-section-301-action",
-   "kind": "headline",
-   "country": "US",
-   "date": "2026-12-02",
-   "source": "USTR (press releases)"
-  },
   "h:70a2a3fb": {
    "label": "American Farmers, Manufacturers, and Producers Praise the Trump Administration’s Proposed Tariff Action to Chart a More Sustainable Course for the World Economy",
    "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/american-farmers-manufacturers-and-producers-praise-trump-administrations-proposed-tariff-action",
@@ -835,7 +816,7 @@
    "url": "https://kalshi.com/markets/kxmorenaseats",
    "kind": "market",
    "country": "MX",
-   "date": "2026-12-11T11:37:35Z",
+   "date": "2026-12-12T11:55:40Z",
    "source": "Kalshi"
   },
   "ks:KXUSMCAOUTCOMES-27-16Y": {
@@ -843,7 +824,7 @@
    "url": "https://kalshi.com/markets/kxusmcaoutcomes",
    "kind": "market",
    "country": "MX",
-   "date": "2026-12-11T11:37:35Z",
+   "date": "2026-12-12T11:55:40Z",
    "source": "Kalshi"
   },
   "ks:KXUSMCAOUTCOMES-27-AMEND": {
@@ -851,7 +832,7 @@
    "url": "https://kalshi.com/markets/kxusmcaoutcomes",
    "kind": "market",
    "country": "MX",
-   "date": "2026-12-11T11:37:35Z",
+   "date": "2026-12-12T11:55:40Z",
    "source": "Kalshi"
   },
   "ks:KXUSMCAOUTCOMES-27-CANW": {
@@ -859,7 +840,7 @@
    "url": "https://kalshi.com/markets/kxusmcaoutcomes",
    "kind": "market",
    "country": "MX",
-   "date": "2026-12-11T11:37:35Z",
+   "date": "2026-12-12T11:55:40Z",
    "source": "Kalshi"
   },
   "ks:KXUSMCAOUTCOMES-27-TRI": {
@@ -875,7 +856,7 @@
    "url": "https://kalshi.com/markets/kxusmcaoutcomes",
    "kind": "market",
    "country": "MX",
-   "date": "2026-12-11T11:37:35Z",
+   "date": "2026-12-12T11:55:40Z",
    "source": "Kalshi"
   },
   "ks:KXUSMCAOUTCOMES-27-USW": {
@@ -883,7 +864,7 @@
    "url": "https://kalshi.com/markets/kxusmcaoutcomes",
    "kind": "market",
    "country": "MX",
-   "date": "2026-12-11T11:37:35Z",
+   "date": "2026-12-12T11:55:40Z",
    "source": "Kalshi"
   },
   "pm:2271403": {
@@ -947,7 +928,7 @@
    "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados?formato=json",
    "kind": "data",
    "country": "BR",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "source": "BCB SGS"
   },
   "s:mx.mbono10y.auction": {
@@ -963,7 +944,7 @@
    "url": "https://www.banxico.org.mx/SieInternet/consultaSerieGrafica.do?s=SF61745,CF300,1",
    "kind": "data",
    "country": "MX",
-   "date": "2026-12-11",
+   "date": "2026-12-12",
    "source": "Banxico SIE (public chart data)"
   },
   "s:mx.usdmxn.fix": {
@@ -971,7 +952,7 @@
    "url": "https://www.banxico.org.mx/SieInternet/consultaSerieGrafica.do?s=SF43718,CF300,1",
    "kind": "data",
    "country": "MX",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "source": "Banxico SIE (public chart data)"
   },
   "s:us.fedfunds": {
@@ -979,7 +960,7 @@
    "url": "https://api.stlouisfed.org/fred/series/observations?series_id=DFF",
    "kind": "data",
    "country": "US",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "source": "FRED API"
   },
   "s:us.ust10y": {
@@ -987,7 +968,7 @@
    "url": "https://api.stlouisfed.org/fred/series/observations?series_id=DGS10",
    "kind": "data",
    "country": "US",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "source": "FRED API"
   },
   "s:us.ust2y": {
@@ -995,7 +976,7 @@
    "url": "https://api.stlouisfed.org/fred/series/observations?series_id=DGS2",
    "kind": "data",
    "country": "US",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "source": "FRED API"
   },
   "sc:br-fiscal-2027": {
@@ -1044,6 +1025,6 @@
   "month_usd": 1.359,
   "cap_usd": 15.0,
   "month": "2026-12",
-  "expected_month_usd": 7.86
+  "expected_month_usd": 7.3
  }
 }
