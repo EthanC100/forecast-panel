@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T06:00:19Z",
+ "generated_at": "2026-12-12T10:45:02Z",
  "gauges": [
   {
    "id": "a",
@@ -1166,12 +1166,12 @@
     {
      "country": "BR",
      "label": "BRL futures, leveraged funds",
-     "as_of": "2026-12-01",
-     "net": 24854,
-     "net_pct_oi": 22.1,
-     "percentile": 97.4,
-     "extreme": true,
-     "crowded": "long BRL",
+     "as_of": "2026-12-08",
+     "net": 7402,
+     "net_pct_oi": 9.6,
+     "percentile": 80.8,
+     "extreme": false,
+     "crowded": null,
      "catalysts_30d": [
       {
        "date": "2026-12-17",
@@ -1182,13 +1182,13 @@
        "title": "Presidential inauguration (5 Jan, not 1 Jan)"
       }
      ],
-     "flag": true,
+     "flag": false,
      "meta": {
       "source": "CFTC Commitments of Traders",
       "source_id": "CFTC contract 102741: TFF gpe5-46if + legacy 6dca-aqww",
       "source_url": "https://publicreporting.cftc.gov/resource/gpe5-46if.json",
-      "as_of": "2026-12-01",
-      "fetched_at": "2026-12-11T11:37:11Z",
+      "as_of": "2026-12-08",
+      "fetched_at": "2026-12-12T10:44:54Z",
       "frequency": "weekly (Tuesday positions, released Friday)",
       "series": "br.cot.brl",
       "evidence": {
@@ -1200,10 +1200,10 @@
     {
      "country": "MX",
      "label": "MXN futures, leveraged funds",
-     "as_of": "2026-12-01",
-     "net": 59153,
-     "net_pct_oi": 18.9,
-     "percentile": 56.4,
+     "as_of": "2026-12-08",
+     "net": 54727,
+     "net_pct_oi": 16.2,
+     "percentile": 51.9,
      "extreme": false,
      "crowded": null,
      "catalysts_30d": [
@@ -1217,8 +1217,8 @@
       "source": "CFTC Commitments of Traders",
       "source_id": "CFTC contract 095741: TFF gpe5-46if + legacy 6dca-aqww",
       "source_url": "https://publicreporting.cftc.gov/resource/gpe5-46if.json",
-      "as_of": "2026-12-01",
-      "fetched_at": "2026-12-11T11:37:12Z",
+      "as_of": "2026-12-08",
+      "fetched_at": "2026-12-12T10:44:57Z",
       "frequency": "weekly (Tuesday positions, released Friday)",
       "series": "mx.cot.mxn",
       "evidence": {
@@ -1388,14 +1388,8 @@
    "question": "By 31 March 2027, will Brazil keep its 2027 primary-balance target at +0.5% of GDP and the LC 200/2023 spending rule unchanged, with no bill sent to Congress to change either?",
    "date": "2027-01-05",
    "days": 24,
-   "score": 0.7,
+   "score": 0.45,
    "signals": [
-    {
-     "signal": "positioning near the event",
-     "detail": "BRL futures, leveraged funds: percentile 97.4",
-     "strength": 1.0,
-     "badge": "tested_no_lead"
-    },
     {
      "signal": "official optimism gap",
      "detail": "2027 Primary balance (official: central government; Focus: consolidated public sector): official 0.5 vs independent -0.4",
