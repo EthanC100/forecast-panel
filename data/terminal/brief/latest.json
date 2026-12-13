@@ -1,15 +1,15 @@
 {
- "date": "2026-12-12",
- "generated_at": "2026-12-12T12:34:47Z",
+ "date": "2026-12-13",
+ "generated_at": "2026-12-13T10:23:32Z",
  "snapshot": {
-  "items": 198,
+  "items": 190,
   "counts": {
    "assessment": 4,
    "consensus": 26,
    "data": 26,
    "event": 32,
    "evidence_badge": 7,
-   "headline": 28,
+   "headline": 20,
    "market": 49,
    "model": 1,
    "policy": 8,
@@ -64,9 +64,9 @@
    },
    {
     "source": "GDELT FR",
-    "ok": true,
-    "n": 6,
-    "error": null
+    "ok": false,
+    "n": 0,
+    "error": "GDELT kept returning its rate-limit notice"
    },
    {
     "source": "GDELT BR",
@@ -82,19 +82,19 @@
    },
    {
     "source": "GDELT US",
-    "ok": true,
-    "n": 2,
-    "error": null
+    "ok": false,
+    "n": 0,
+    "error": "skipped: GDELT time budget used up"
    }
   ],
   "notes": [],
-  "prev_date": "2026-12-11"
+  "prev_date": "2026-12-12"
  },
  "status": "failed",
  "mode": "full",
  "verified": false,
  "problems": [
-  "Extraction failed: API error: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChwqgYMb1ekFx7v1zVobW, path: /v1/messages, type: invali"
+  "Extraction failed: API error: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChyZUu2Mqx9X9ZHJd5h9S, path: /v1/messages, type: invali"
  ],
  "top": [],
  "facts": [],
@@ -287,7 +287,7 @@
   ]
  },
  "report": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "regions": {
    "BR": {
     "developments": [],
@@ -296,7 +296,7 @@
      {
       "event_id": "ev:2026-12-14-br-focus-survey-bcb",
       "date": "2026-12-14",
-      "days_to": 2,
+      "days_to": 1,
       "title": "Focus survey (BCB)",
       "importance": 1,
       "status": "estimated",
@@ -307,7 +307,7 @@
      {
       "event_id": "ev:2026-12-15-br-senate-deadline-to-set-the-cbs-reference-rate",
       "date": "2026-12-15",
-      "days_to": 3,
+      "days_to": 2,
       "title": "Senate deadline to set the CBS reference rate",
       "importance": 2,
       "status": "confirmed",
@@ -318,7 +318,7 @@
      {
       "event_id": "ev:2026-12-17-br-2027-budget-ploa-vote-in-congress",
       "date": "2026-12-17",
-      "days_to": 5,
+      "days_to": 4,
       "title": "2027 budget (PLOA) vote in Congress",
       "importance": 3,
       "status": "estimated",
@@ -329,7 +329,7 @@
      {
       "event_id": "ev:2026-12-21-br-focus-survey-bcb",
       "date": "2026-12-21",
-      "days_to": 9,
+      "days_to": 8,
       "title": "Focus survey (BCB)",
       "importance": 1,
       "status": "estimated",
@@ -340,7 +340,7 @@
      {
       "event_id": "ev:2026-12-28-br-focus-survey-bcb",
       "date": "2026-12-28",
-      "days_to": 16,
+      "days_to": 15,
       "title": "Focus survey (BCB)",
       "importance": 1,
       "status": "estimated",
@@ -351,7 +351,7 @@
      {
       "event_id": "ev:2027-01-04-br-focus-survey-bcb",
       "date": "2027-01-04",
-      "days_to": 23,
+      "days_to": 22,
       "title": "Focus survey (BCB)",
       "importance": 1,
       "status": "estimated",
@@ -362,7 +362,7 @@
      {
       "event_id": "ev:2027-01-05-br-presidential-inauguration-5-jan-not-1-jan",
       "date": "2027-01-05",
-      "days_to": 24,
+      "days_to": 23,
       "title": "Presidential inauguration (5 Jan, not 1 Jan)",
       "importance": 3,
       "status": "confirmed",
@@ -373,7 +373,7 @@
      {
       "event_id": "ev:2027-01-11-br-focus-survey-bcb",
       "date": "2027-01-11",
-      "days_to": 30,
+      "days_to": 29,
       "title": "Focus survey (BCB)",
       "importance": 1,
       "status": "estimated",
@@ -398,7 +398,7 @@
      {
       "event_id": "ev:2026-12-17-mx-banxico-monetary-policy-decision",
       "date": "2026-12-17",
-      "days_to": 5,
+      "days_to": 4,
       "title": "Banxico monetary policy decision",
       "importance": 3,
       "status": "confirmed",
@@ -409,7 +409,7 @@
      {
       "event_id": "ev:2027-01-01-mx-banxico-survey-of-private-sector-economists",
       "date": "2027-01-01",
-      "days_to": 20,
+      "days_to": 19,
       "title": "Banxico survey of private-sector economists",
       "importance": 1,
       "status": "estimated",
@@ -582,7 +582,7 @@
      {
       "event_id": "ev:2026-12-17-global-ecb-monetary-policy-decision",
       "date": "2026-12-17",
-      "days_to": 5,
+      "days_to": 4,
       "title": "ECB monetary policy decision",
       "importance": 3,
       "status": "confirmed",
@@ -1025,6 +1025,6 @@
   "month_usd": 1.359,
   "cap_usd": 15.0,
   "month": "2026-12",
-  "expected_month_usd": 7.3
+  "expected_month_usd": 7.13
  }
 }
