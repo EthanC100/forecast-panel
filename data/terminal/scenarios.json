@@ -1783,47 +1783,8 @@
    },
    "mine": null,
    "ai": {
-    "available": true,
-    "p_yes": 0.4,
-    "date": "2026-12-07",
-    "confidence": "low",
-    "verified": true,
-    "problems": [],
-    "base_rate_used": "The scenario page's base rate (final-poll leader won 3 of 3 Mexican midterms; RMS poll error 4.12 pp) tells us who wins most seats, not whether the coalition clears 334 seats, so there is no computed base rate for this exact question. I start from the same midterm reference class, read for the two-thirds threshold. In 2021, the only midterm where the coalition was defending two-thirds, it kept its majority but lost the two-thirds. On that one weak precedent I put the starting point below even odds.",
-    "factors": [
-     {
-      "text": "Governing coalitions tend to lose ground at midterms. In 2021 Morena's coalition kept its majority but lost two-thirds. Fiscal strain could weigh on voters: the 2027 package lowers the consolidation goal, Pemex keeps needing Treasury money, and private economists expect only 2.0% growth in 2027.",
-      "effect": "lowers",
-      "source_ids": [
-       "sc:mx-midterms-2027",
-       "pol:mx-paquete-2027",
-       "pol:mx-pemex",
-       "fc:MX.gdp.2027",
-       "fa:imef"
-      ]
-     },
-     {
-      "text": "Prediction markets put Morena alone at 230 or more seats at 73% and Morena winning the most seats at 85.0% (86.0 on Kalshi). With PVEM and PT added, a Morena total near 230 brings 334 within reach. These markets are thin, though, and prices from these venues carry a tested_no_lead badge, so I give them little weight.",
-      "effect": "raises",
-      "source_ids": [
-       "ks:KXMORENASEATS-27JUN06-AL230",
-       "pm:2271403",
-       "ks:KXMEXICODEPUTIES-27-MORENA",
-       "badge:series"
-      ]
-     },
-     {
-      "text": "Where the crowd may share an error: in 2024, polls about the presidential race missed the size of the congressional supermajority. Seat counts depend on how the coalition splits its candidacies and how INE applies the over-representation cap, which a vote-share poll cannot capture. That cuts both ways, so it widens my uncertainty rather than moving the point estimate.",
-      "effect": "raises",
-      "source_ids": [
-       "em:6",
-       "primer:MX"
-      ]
-     }
-    ],
-    "what_would_change_view": "Polls putting the coalition's vote share above 55% (toward YES) or below 45% (toward NO), and INE rulings on coalition over-representation before the campaign. The January 2027 candidate registration will show how the coalition splits its district candidacies, which also matters.",
-    "most_likely_wrong": "Seat allocation, not votes, decides this. If the coalition repeats its 2024 candidacy-splitting and INE does not tighten the over-representation rules, an ordinary midterm vote loss could still leave it above 334 seats. That would make my below-even estimate too low.",
-    "brief": "#brief/2026-12-07"
+    "available": false,
+    "note": "No AI judgement yet for this question."
    },
    "calculator": {
     "instrument": "USDMXN",
@@ -2047,45 +2008,8 @@
    },
    "mine": null,
    "ai": {
-    "available": true,
-    "p_yes": 0.1,
-    "date": "2026-12-07",
-    "confidence": "low",
-    "verified": true,
-    "problems": [],
-    "base_rate_used": "The scenario page has no computed base rate: this is the agreement's first review cycle and em-macro has no trade-agreement events. As a last resort I start from market prices. These only cover a 2026 extension: Polymarket 2.9%, Kalshi 3.0%. I widen that for the extra six months to 1 July 2027.",
-    "factors": [
-     {
-      "text": "Markets price a 2026 extension at only 2.9% to 3.0%, so the first review is ending without one. Getting to YES now needs all three governments to reverse course within about seven months, at the first annual review.",
-      "effect": "lowers",
-      "source_ids": [
-       "pm:2761052",
-       "ks:KXUSMCAOUTCOMES-27-16Y"
-      ]
-     },
-     {
-      "text": "The deals markets do expect are partial or bilateral. A US–Mexico interim agreement is priced at 38%, a formal amendment at 9% and a trilateral revised deal at 5%. A bilateral side deal is more likely to replace a trilateral 16-year extension than to lead to one.",
-      "effect": "lowers",
-      "source_ids": [
-       "ks:KXUSMCAOUTCOMES-27-USMEX",
-       "ks:KXUSMCAOUTCOMES-27-AMEND",
-       "ks:KXUSMCAOUTCOMES-27-TRI"
-      ]
-     },
-     {
-      "text": "The agreement itself is not under threat: a US withdrawal notice is priced at 1.0% and a Canadian one at 2.0%. That leaves room for the July 2027 review to end in an extension. But USTR's current posture leans on tariff actions (including Section 301 on Brazil), which favours keeping leverage over granting 16 years of certainty.",
-      "effect": "raises",
-      "source_ids": [
-       "ks:KXUSMCAOUTCOMES-27-USW",
-       "ks:KXUSMCAOUTCOMES-27-CANW",
-       "h:70a2a3fb",
-       "h:09c1be82"
-      ]
-     }
-    ],
-    "what_would_change_view": "I would move up if USTR's 2027 consultation (placeholder date 2027-02-01) produces a report recommending extension, or if US tariffs on Mexican goods are cut below 10%. I would move down if the US proposes separate US–Mexico and US–Canada texts, or calls withdrawal leverage. A signed US–Mexico interim deal without Canada would also push me down.",
-    "most_likely_wrong": "The US may treat extension as a cheap reward to package with a tariff deal before July 2027, giving a quick trilateral extension that markets anchored on the failed 2026 review do not price. The crowd's shared error could run either way. These markets are thin (volumes of a few thousand), cover 2026 only, and prediction-market gauges carry a tested_no_lead badge, so I give them little weight beyond setting the starting point.",
-    "brief": "#brief/2026-12-07"
+    "available": false,
+    "note": "No AI judgement yet for this question."
    },
    "calculator": {
     "instrument": "USDMXN",
