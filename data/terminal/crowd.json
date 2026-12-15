@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T04:46:43Z",
+ "generated_at": "2026-12-15T10:10:34Z",
  "gauges": [
   {
    "id": "a",
@@ -987,14 +987,14 @@
    },
    "readings": [
     {
-     "label": "Focus: Selic for the next Copom (R8/2026)",
+     "label": "Focus: Selic for the next Copom (R1/2027)",
      "country": "BR",
-     "value": 0.0209,
+     "value": 0.0655,
      "unit": "pp (sd)",
      "median": 13.75,
      "respondents": 142.0,
-     "as_of": "2026-12-04",
-     "percentile": 32.5,
+     "as_of": "2026-12-11",
+     "percentile": 45.0,
      "percentile_basis": "vs the last survey before each of the previous 40 meetings",
      "extreme": false,
      "event": {
@@ -1010,8 +1010,8 @@
       "source": "BCB Focus (Olinda)",
       "source_id": "ExpectativasMercadoSelic/baseCalculo=0",
       "source_url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoSelic",
-      "as_of": "2026-12-04",
-      "fetched_at": "2026-12-12T11:52:57Z",
+      "as_of": "2026-12-11",
+      "fetched_at": "2026-12-15T10:10:30Z",
       "frequency": "daily (business days)",
       "series": "br.focus.selic_meeting",
       "evidence": {
@@ -1023,12 +1023,12 @@
     {
      "label": "Focus: 2027 primary balance",
      "country": "BR",
-     "value": 0.3076,
+     "value": 0.306,
      "unit": "pp of GDP (sd)",
-     "median": -0.4,
+     "median": -0.3093,
      "respondents": 57,
-     "as_of": "2026-12-04",
-     "percentile": 34.8,
+     "as_of": "2026-12-11",
+     "percentile": 34.5,
      "percentile_basis": "vs readings at the same horizon over 10 years",
      "extreme": false,
      "scenarios": [
@@ -1042,8 +1042,8 @@
       "source": "BCB Focus (Olinda)",
       "source_id": "ExpectativasMercadoAnuais/Resultado primário/baseCalculo=0",
       "source_url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais",
-      "as_of": "2026-12-04",
-      "fetched_at": "2026-12-12T11:52:55Z",
+      "as_of": "2026-12-11",
+      "fetched_at": "2026-12-15T10:10:27Z",
       "frequency": "daily (business days)",
       "series": "br.focus.primary",
       "evidence": {
@@ -1127,9 +1127,9 @@
      "year": 2027,
      "measure": "Primary balance (official: central government; Focus: consolidated public sector)",
      "official": 0.5,
-     "independent_median": -0.4,
+     "independent_median": -0.31,
      "n_independent": 1,
-     "gap": 0.9,
+     "gap": 0.81,
      "verified": true
     },
     {
@@ -1387,13 +1387,13 @@
    "title": "Brazil 2027: fiscal-framework credibility",
    "question": "By 31 March 2027, will Brazil keep its 2027 primary-balance target at +0.5% of GDP and the LC 200/2023 spending rule unchanged, with no bill sent to Congress to change either?",
    "date": "2027-01-05",
-   "days": 23,
-   "score": 0.45,
+   "days": 21,
+   "score": 0.405,
    "signals": [
     {
      "signal": "official optimism gap",
-     "detail": "2027 Primary balance (official: central government; Focus: consolidated public sector): official 0.5 vs independent -0.4",
-     "strength": 0.9,
+     "detail": "2027 Primary balance (official: central government; Focus: consolidated public sector): official 0.5 vs independent -0.31",
+     "strength": 0.81,
      "badge": "untested"
     }
    ]
@@ -1403,7 +1403,7 @@
    "title": "Mexico midterms, 6 Jun 2027",
    "question": "Will Morena and its allies (PVEM, PT) hold at least two-thirds of the Chamber of Deputies (334 of 500 seats) after the 6 June 2027 election?",
    "date": "2027-06-06",
-   "days": 175,
+   "days": 173,
    "score": 0.3,
    "signals": [
     {
@@ -1419,7 +1419,7 @@
    "title": "France 2027 presidential election",
    "question": "Will the Rassemblement National's candidate (Marine Le Pen or Jordan Bardella) win the 2027 French presidential election?",
    "date": "2027-04-25",
-   "days": 133,
+   "days": 131,
    "score": 0,
    "signals": []
   }

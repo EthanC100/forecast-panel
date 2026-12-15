@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T04:46:41Z",
+ "generated_at": "2026-12-15T10:10:33Z",
  "asymmetry_rules": {
   "gap_pp": 15,
   "reward_risk": 2.0,
@@ -237,7 +237,7 @@
       "prob": 0.0,
       "question": "Moody's or S&P downgrades France by November 30, 2026?",
       "volume": 13268.651659000001,
-      "as_of": "2026-12-13T04:46:40Z",
+      "as_of": "2026-12-15T10:10:32Z",
       "url": null,
       "note": "Moody's or S&P by 30 Nov 2026; Moody's already reviewed on 23 Oct, so this is mostly S&P",
       "related": false,
@@ -788,7 +788,7 @@
     "source": "https://www.interieur.gouv.fr/Elections",
     "importance": 3
    },
-   "days_to_event": 133,
+   "days_to_event": 131,
    "base_rate": {
     "kind": "election_polls",
     "reference_class": "Final pre-vote polls in presidential run-offs: France 2012-2022, and all run-offs in em-macro's 13 countries. These are final polls; six months out the error is larger.",
@@ -1142,7 +1142,7 @@
     "yes_is_good": false,
     "market_yes": 0.407,
     "market_source": "prediction market",
-    "days": 133,
+    "days": 131,
     "rules": {
      "gap_pp": 15,
      "reward_risk": 2.0,
@@ -1161,7 +1161,7 @@
       "why": "needs the gap first"
      },
      "timing": {
-      "value": 133,
+      "value": 131,
       "ok": true
      }
     },
@@ -1194,7 +1194,7 @@
     "source": "https://www12.senado.leg.br/radio/1/noticia/2026/01/05/posse-presidencial-em-2027-sera-em-5-de-janeiro-e-governadores-tomam-posse-no-dia-6",
     "importance": 3
    },
-   "days_to_event": 23,
+   "days_to_event": 21,
    "base_rate": {
     "kind": "none",
     "reference_class": null,
@@ -1473,7 +1473,7 @@
     "yes_is_good": true,
     "market_yes": null,
     "market_source": null,
-    "days": 23,
+    "days": 21,
     "rules": {
      "gap_pp": 15,
      "reward_risk": 2.0,
@@ -1492,7 +1492,7 @@
       "why": "needs the gap first"
      },
      "timing": {
-      "value": 23,
+      "value": 21,
       "ok": true
      }
     },
@@ -1501,8 +1501,8 @@
    "indicators": [
     {
      "label": "Focus median for the 2027 primary balance (% of GDP)",
-     "value": -0.4,
-     "as_of": "2026-12-04",
+     "value": -0.3093,
+     "as_of": "2026-12-11",
      "target": 0.5,
      "three_months_ago": -0.4,
      "series": "br.focus.primary",
@@ -1511,8 +1511,8 @@
     },
     {
      "label": "Focus median for 2027 net public debt (% of GDP)",
-     "value": 74.6,
-     "as_of": "2026-12-04",
+     "value": 74.455,
+     "as_of": "2026-12-11",
      "target": null,
      "three_months_ago": 73.7,
      "series": "br.focus.net_debt",
@@ -1544,7 +1544,7 @@
     "source": "https://www.ine.mx/",
     "importance": 3
    },
-   "days_to_event": 175,
+   "days_to_event": 173,
    "base_rate": {
     "kind": "election_polls",
     "reference_class": "Mexico's midterm legislative elections in em-macro (2009, 2015, 2021): final-poll leader vs result. In 2021 the governing coalition kept its majority but lost two-thirds.",
@@ -1660,7 +1660,7 @@
      ],
      "p_mine": null,
      "p_market": null,
-     "p_ai": 0.4
+     "p_ai": null
     },
     {
      "id": "majority",
@@ -1710,7 +1710,7 @@
      ],
      "p_mine": null,
      "p_market": null,
-     "p_ai": 0.5
+     "p_ai": null
     },
     {
      "id": "lose_majority",
@@ -1747,7 +1747,7 @@
      ],
      "p_mine": null,
      "p_market": null,
-     "p_ai": 0.1
+     "p_ai": null
     }
    ],
    "markets": {
@@ -1821,7 +1821,7 @@
     "yes_is_good": false,
     "market_yes": null,
     "market_source": null,
-    "days": 175,
+    "days": 173,
     "rules": {
      "gap_pp": 15,
      "reward_risk": 2.0,
@@ -1840,7 +1840,7 @@
       "why": "needs the gap first"
      },
      "timing": {
-      "value": 175,
+      "value": 173,
       "ok": true
      }
     },
@@ -1870,7 +1870,7 @@
     "source": "https://ustr.gov/sites/default/files/files/agreements/FTA/USMCA/Text/34-Final-Provisions.pdf",
     "importance": 3
    },
-   "days_to_event": 200,
+   "days_to_event": 198,
    "base_rate": {
     "kind": "none",
     "reference_class": null,
@@ -1901,7 +1901,7 @@
      ],
      "p_mine": null,
      "p_market": null,
-     "p_ai": 0.1
+     "p_ai": null
     },
     {
      "id": "annual",
@@ -1924,7 +1924,7 @@
      ],
      "p_mine": null,
      "p_market": null,
-     "p_ai": 0.65
+     "p_ai": null
     },
     {
      "id": "bilateral",
@@ -1947,7 +1947,7 @@
      ],
      "p_mine": null,
      "p_market": null,
-     "p_ai": 0.2
+     "p_ai": null
     },
     {
      "id": "withdrawal",
@@ -1972,7 +1972,7 @@
      ],
      "p_mine": null,
      "p_market": null,
-     "p_ai": 0.05
+     "p_ai": null
     }
    ],
    "markets": {
@@ -2046,7 +2046,7 @@
     "yes_is_good": true,
     "market_yes": null,
     "market_source": null,
-    "days": 200,
+    "days": 198,
     "rules": {
      "gap_pp": 15,
      "reward_risk": 2.0,
@@ -2065,7 +2065,7 @@
       "why": "needs the gap first"
      },
      "timing": {
-      "value": 200,
+      "value": 198,
       "ok": false
      }
     },

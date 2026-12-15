@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-13T04:46:45Z",
- "as_of": "2026-12-13",
+ "generated_at": "2026-12-15T10:10:37Z",
+ "as_of": "2026-12-15",
  "prices": {
   "gold": {
    "value": 3743.7,
@@ -114,16 +114,16 @@
  ],
  "model": {
   "available": true,
-  "log_date": "2026-12-07",
+  "log_date": "2026-12-14",
   "version": "v2-rolling",
-  "data_as_of": "2026-12-04",
-  "pred_gold_5d_pct": -1.2,
-  "pred_silver_5d_pct": -0.57,
+  "data_as_of": "2026-12-11",
+  "pred_gold_5d_pct": 0.44,
+  "pred_silver_5d_pct": -1.01,
   "source_url": "https://github.com/EthanC100/gold-events/blob/main/data/forward_log.csv",
   "scorecard_url": "https://github.com/EthanC100/gold-events/blob/main/reports/forward_scorecard.md",
-  "n_scored": 5,
-  "direction_hits": 3,
-  "note": "Expected move over the next 5 trading days from the frozen gold-events model (v2-rolling): its regression on last week's changes in real yields, the dollar, VIX and the Geopolitical Risk index. The model predicts log returns; shown here as percentage changes. Out of sample it has been scored on 5 weeks so far.",
+  "n_scored": 6,
+  "direction_hits": 4,
+  "note": "Expected move over the next 5 trading days from the frozen gold-events model (v2-rolling): its regression on last week's changes in real yields, the dollar, VIX and the Geopolitical Risk index. The model predicts log returns; shown here as percentage changes. Out of sample it has been scored on 6 weeks so far.",
   "recent": [
    {
     "log_date": "2026-10-28",
@@ -186,8 +186,8 @@
     "data_as_of": "2026-11-27",
     "pred_gold_5d_pct": 0.83,
     "pred_silver_5d_pct": 0.49,
-    "realised_gold_5d_pct": null,
-    "realised_silver_5d_pct": null,
+    "realised_gold_5d_pct": 3.25,
+    "realised_silver_5d_pct": 4.0,
     "gpr_level": 150.1,
     "note": "prediction uses last week's control changes as the coming week's input"
    },
@@ -200,6 +200,17 @@
     "realised_gold_5d_pct": null,
     "realised_silver_5d_pct": null,
     "gpr_level": 136.6,
+    "note": "prediction uses last week's control changes as the coming week's input"
+   },
+   {
+    "log_date": "2026-12-14",
+    "version": "v2-rolling",
+    "data_as_of": "2026-12-11",
+    "pred_gold_5d_pct": 0.44,
+    "pred_silver_5d_pct": -1.01,
+    "realised_gold_5d_pct": null,
+    "realised_silver_5d_pct": null,
+    "gpr_level": 167.1,
     "note": "prediction uses last week's control changes as the coming week's input"
    }
   ]
