@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T10:10:33Z",
+ "generated_at": "2026-12-15T16:11:32Z",
  "asymmetry_rules": {
   "gap_pp": 15,
   "reward_risk": 2.0,
@@ -237,7 +237,7 @@
       "prob": 0.0,
       "question": "Moody's or S&P downgrades France by November 30, 2026?",
       "volume": 13268.651659000001,
-      "as_of": "2026-12-15T10:10:32Z",
+      "as_of": "2026-12-15T16:11:31Z",
       "url": null,
       "note": "Moody's or S&P by 30 Nov 2026; Moody's already reviewed on 23 Oct, so this is mostly S&P",
       "related": false,
@@ -248,10 +248,10 @@
      {
       "venue": "Kalshi",
       "id": "KXFRANCEDOWNGRADE-27JAN01-1",
-      "prob": 0.08,
+      "prob": 0.03,
       "question": "France credit rating downgrade in 2026?: Downgrade before 2027?",
-      "volume": 3477.86,
-      "as_of": "2026-12-12T11:55:40Z",
+      "volume": 3486.67,
+      "as_of": "2026-12-15T16:05:36Z",
       "url": "https://kalshi.com/markets/kxfrancedowngrade",
       "note": "any agency, any time in 2026: wider than this question",
       "related": true,
@@ -670,10 +670,10 @@
      {
       "venue": "Kalshi",
       "id": "KXFRANCEBUDGET-27JAN01",
-      "prob": 0.85,
+      "prob": 0.96,
       "question": "Will France enact its 2027 budget in 2026?: Yes",
-      "volume": 9969.67,
-      "as_of": "2026-12-12T11:55:40Z",
+      "volume": 10068.67,
+      "as_of": "2026-12-15T16:05:36Z",
       "url": "https://kalshi.com/markets/kxfrancebudget",
       "note": "\"Will France enact its 2027 budget in 2026?\"",
       "related": false,
@@ -1444,7 +1444,7 @@
     "kind": "yield",
     "series": "br.di.f29.proxy",
     "current": 13.89,
-    "as_of": "2026-12-11",
+    "as_of": "2026-12-14",
     "unit": "% p.a. (252)",
     "good_branch": "credible",
     "bad_branch": "target_cut",
@@ -1767,10 +1767,10 @@
      {
       "venue": "Kalshi",
       "id": "KXMEXICODEPUTIES-27-MORENA",
-      "prob": 0.943,
+      "prob": 0.941,
       "question": "Mexican Chamber of Deputies election winner?: Morena",
-      "volume": 1436.95,
-      "as_of": "2026-12-12T11:55:40Z",
+      "volume": 2436.95,
+      "as_of": "2026-12-15T16:05:36Z",
       "url": "https://kalshi.com/markets/kxmexicodeputies",
       "note": "same: the party with most seats",
       "related": true,
@@ -1791,8 +1791,8 @@
     "name": "USD/MXN",
     "kind": "fx",
     "series": "mx.usdmxn.fix",
-    "current": 19.9222,
-    "as_of": "2026-12-11",
+    "current": 19.8735,
+    "as_of": "2026-12-14",
     "unit": "MXN per USD",
     "good_branch": "majority",
     "bad_branch": "supermajority",
@@ -1814,8 +1814,8 @@
      "upgrade": "add the BANXICO_TOKEN secret under Settings > Secrets and variables > Actions; the next data run uses it and every feature switches over by itself"
     },
     "default_basis": "today's level plus the expected move of the good and bad branches",
-    "good_level": 19.8684,
-    "bad_level": 21.3586
+    "good_level": 19.8198,
+    "bad_level": 21.3064
    },
    "asymmetry": {
     "yes_is_good": false,
@@ -1995,7 +1995,7 @@
       "prob": 0.05,
       "question": "Which USMCA outcomes will occur in 2026?: Trilateral revised deal",
       "volume": 707.8,
-      "as_of": "2026-12-12T11:55:40Z",
+      "as_of": "2026-12-15T16:05:36Z",
       "url": "https://kalshi.com/markets/kxusmcaoutcomes",
       "note": "trilateral revised deal in 2026",
       "related": true,
@@ -2016,8 +2016,8 @@
     "name": "USD/MXN",
     "kind": "fx",
     "series": "mx.usdmxn.fix",
-    "current": 19.9222,
-    "as_of": "2026-12-11",
+    "current": 19.8735,
+    "as_of": "2026-12-14",
     "unit": "MXN per USD",
     "good_branch": "extended",
     "bad_branch": "withdrawal",
@@ -2039,8 +2039,8 @@
      "upgrade": "add the BANXICO_TOKEN secret under Settings > Secrets and variables > Actions; the next data run uses it and every feature switches over by itself"
     },
     "default_basis": "today's level plus the expected move of the good and bad branches",
-    "good_level": 19.5238,
-    "bad_level": 22.6595
+    "good_level": 19.476,
+    "bad_level": 22.6041
    },
    "asymmetry": {
     "yes_is_good": true,

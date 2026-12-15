@@ -1,29 +1,7 @@
 {
- "generated_at": "2026-12-12T12:01:17Z",
- "horizon": "2027-12-13",
+ "generated_at": "2026-12-15T16:11:27Z",
+ "horizon": "2027-12-16",
  "events": [
-  {
-   "date": "2026-12-14",
-   "country": "BR",
-   "type": "survey",
-   "title": "Focus survey (BCB)",
-   "importance": 1,
-   "status": "estimated",
-   "source": "https://www.bcb.gov.br/publicacoes/focus",
-   "query": "\"Focus survey\" Brazil",
-   "note": "Published Mondays ~08:25 BRT; moves to the next business day on holidays.",
-   "origin": "rule:focus",
-   "id": "2026-12-14-br-focus-survey-bcb",
-   "attention": {
-    "score": 3.481,
-    "share_30d": 1.1208500526799525e-05,
-    "share_12m": 3.219812617638362e-06,
-    "as_of": "2026-12-08",
-    "source": "GDELT DOC 2.0 (timelinevolraw)",
-    "query": "\"Focus survey\" Brazil"
-   },
-   "under_attended": false
-  },
   {
    "date": "2026-12-15",
    "country": "BR",
@@ -2448,6 +2426,28 @@
     "as_of": "2026-12-08",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
+   },
+   "under_attended": false
+  },
+  {
+   "date": "2027-12-16",
+   "country": "GLOBAL",
+   "type": "rates",
+   "title": "ECB monetary policy decision",
+   "importance": 3,
+   "status": "confirmed",
+   "source": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
+   "query": "\"European Central Bank\" \"interest rates\"",
+   "note": "Day 2 of the meeting, press conference follows.",
+   "origin": "ecb:scraped",
+   "id": "2027-12-16-global-ecb-monetary-policy-decision",
+   "attention": {
+    "score": 0.665,
+    "share_30d": 0.00017293115098490695,
+    "share_12m": 0.0002600815307885132,
+    "as_of": "2026-12-08",
+    "source": "GDELT DOC 2.0 (timelinevolraw)",
+    "query": "\"European Central Bank\" \"interest rates\""
    },
    "under_attended": false
   }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T10:10:34Z",
+ "generated_at": "2026-12-15T16:11:35Z",
  "gauges": [
   {
    "id": "a",
@@ -1011,7 +1011,7 @@
       "source_id": "ExpectativasMercadoSelic/baseCalculo=0",
       "source_url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoSelic",
       "as_of": "2026-12-11",
-      "fetched_at": "2026-12-15T10:10:30Z",
+      "fetched_at": "2026-12-15T16:02:28Z",
       "frequency": "daily (business days)",
       "series": "br.focus.selic_meeting",
       "evidence": {
@@ -1043,7 +1043,7 @@
       "source_id": "ExpectativasMercadoAnuais/Resultado primário/baseCalculo=0",
       "source_url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais",
       "as_of": "2026-12-11",
-      "fetched_at": "2026-12-15T10:10:27Z",
+      "fetched_at": "2026-12-15T16:02:25Z",
       "frequency": "daily (business days)",
       "series": "br.focus.primary",
       "evidence": {
@@ -1055,11 +1055,11 @@
     {
      "label": "Banxico survey: 2026 inflation",
      "country": "MX",
-     "value": 0.12,
+     "value": 0.16,
      "unit": "pp (sd)",
-     "median": 4.0,
-     "as_of": "2026-11-01",
-     "percentile": 12.9,
+     "median": 4.01,
+     "as_of": "2026-12-01",
+     "percentile": 71.4,
      "percentile_basis": "vs the same month +/-1 over the previous 10 years",
      "extreme": false,
      "event": {
@@ -1075,8 +1075,8 @@
       "source": "Banxico SIE (public chart data)",
       "source_id": "SIE SR14139, SR14144, SR14142, SR14143, SR14146, SR14151, SR14149, SR14150 (median, sd, min, max for years t and t+1)",
       "source_url": "https://www.banxico.org.mx/SieInternet/consultaSerieGrafica.do?s=SR14139,SR14144,SR14142,SR14143,SR14146,SR14151,SR14149,SR14150,CF300,1",
-      "as_of": "2026-11-01",
-      "fetched_at": "2026-12-12T11:54:39Z",
+      "as_of": "2026-12-01",
+      "fetched_at": "2026-12-15T16:04:19Z",
       "frequency": "monthly",
       "series": "mx.survey.inflation",
       "evidence": {
@@ -1188,7 +1188,7 @@
       "source_id": "CFTC contract 102741: TFF gpe5-46if + legacy 6dca-aqww",
       "source_url": "https://publicreporting.cftc.gov/resource/gpe5-46if.json",
       "as_of": "2026-12-08",
-      "fetched_at": "2026-12-12T11:55:15Z",
+      "fetched_at": "2026-12-15T16:05:04Z",
       "frequency": "weekly (Tuesday positions, released Friday)",
       "series": "br.cot.brl",
       "evidence": {
@@ -1218,7 +1218,7 @@
       "source_id": "CFTC contract 095741: TFF gpe5-46if + legacy 6dca-aqww",
       "source_url": "https://publicreporting.cftc.gov/resource/gpe5-46if.json",
       "as_of": "2026-12-08",
-      "fetched_at": "2026-12-12T11:55:17Z",
+      "fetched_at": "2026-12-15T16:05:10Z",
       "frequency": "weekly (Tuesday positions, released Friday)",
       "series": "mx.cot.mxn",
       "evidence": {
@@ -1373,9 +1373,9 @@
      "scenarios": [
       "br-fiscal-2027"
      ],
-     "distance": "20-day move in DI Jan-29 (proxy) is 82 bp, percentile 85.8 over 3 years",
+     "distance": "20-day move in DI Jan-29 (proxy) is 102 bp, percentile 89.6 over 3 years",
      "near": false,
-     "percentile": 85.8,
+     "percentile": 89.6,
      "why": "When rates gap, the Treasury cuts fixed-rate supply and leans on floating (LFT) issuance; a move above the 90th percentile is the zone where that has happened."
     }
    ]
