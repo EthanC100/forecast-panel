@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T16:11:35Z",
+ "generated_at": "2026-12-16T10:05:58Z",
  "gauges": [
   {
    "id": "a",
@@ -1011,7 +1011,7 @@
       "source_id": "ExpectativasMercadoSelic/baseCalculo=0",
       "source_url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoSelic",
       "as_of": "2026-12-11",
-      "fetched_at": "2026-12-15T16:02:28Z",
+      "fetched_at": "2026-12-16T09:51:50Z",
       "frequency": "daily (business days)",
       "series": "br.focus.selic_meeting",
       "evidence": {
@@ -1043,7 +1043,7 @@
       "source_id": "ExpectativasMercadoAnuais/Resultado primário/baseCalculo=0",
       "source_url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais",
       "as_of": "2026-12-11",
-      "fetched_at": "2026-12-15T16:02:25Z",
+      "fetched_at": "2026-12-16T09:51:47Z",
       "frequency": "daily (business days)",
       "series": "br.focus.primary",
       "evidence": {
@@ -1076,7 +1076,7 @@
       "source_id": "SIE SR14139, SR14144, SR14142, SR14143, SR14146, SR14151, SR14149, SR14150 (median, sd, min, max for years t and t+1)",
       "source_url": "https://www.banxico.org.mx/SieInternet/consultaSerieGrafica.do?s=SR14139,SR14144,SR14142,SR14143,SR14146,SR14151,SR14149,SR14150,CF300,1",
       "as_of": "2026-12-01",
-      "fetched_at": "2026-12-15T16:04:19Z",
+      "fetched_at": "2026-12-16T09:52:58Z",
       "frequency": "monthly",
       "series": "mx.survey.inflation",
       "evidence": {
@@ -1188,7 +1188,7 @@
       "source_id": "CFTC contract 102741: TFF gpe5-46if + legacy 6dca-aqww",
       "source_url": "https://publicreporting.cftc.gov/resource/gpe5-46if.json",
       "as_of": "2026-12-08",
-      "fetched_at": "2026-12-15T16:05:04Z",
+      "fetched_at": "2026-12-16T09:53:43Z",
       "frequency": "weekly (Tuesday positions, released Friday)",
       "series": "br.cot.brl",
       "evidence": {
@@ -1218,7 +1218,7 @@
       "source_id": "CFTC contract 095741: TFF gpe5-46if + legacy 6dca-aqww",
       "source_url": "https://publicreporting.cftc.gov/resource/gpe5-46if.json",
       "as_of": "2026-12-08",
-      "fetched_at": "2026-12-15T16:05:10Z",
+      "fetched_at": "2026-12-16T09:53:45Z",
       "frequency": "weekly (Tuesday positions, released Friday)",
       "series": "mx.cot.mxn",
       "evidence": {
@@ -1387,7 +1387,7 @@
    "title": "Brazil 2027: fiscal-framework credibility",
    "question": "By 31 March 2027, will Brazil keep its 2027 primary-balance target at +0.5% of GDP and the LC 200/2023 spending rule unchanged, with no bill sent to Congress to change either?",
    "date": "2027-01-05",
-   "days": 21,
+   "days": 20,
    "score": 0.405,
    "signals": [
     {
@@ -1403,7 +1403,7 @@
    "title": "Mexico midterms, 6 Jun 2027",
    "question": "Will Morena and its allies (PVEM, PT) hold at least two-thirds of the Chamber of Deputies (334 of 500 seats) after the 6 June 2027 election?",
    "date": "2027-06-06",
-   "days": 173,
+   "days": 172,
    "score": 0.3,
    "signals": [
     {
@@ -1419,7 +1419,7 @@
    "title": "France 2027 presidential election",
    "question": "Will the Rassemblement National's candidate (Marine Le Pen or Jordan Bardella) win the 2027 French presidential election?",
    "date": "2027-04-25",
-   "days": 131,
+   "days": 130,
    "score": 0,
    "signals": []
   }

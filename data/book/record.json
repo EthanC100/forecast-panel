@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T16:11:29Z",
+ "generated_at": "2026-12-16T10:05:54Z",
  "questions": {
   "n_resolved": 0,
   "n_ai_only": 0,
@@ -353,7 +353,7 @@
  },
  "trades": {
   "start_date": "2026-10-29",
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-16",
   "closed": {
    "n": 0,
    "total_r": null,
@@ -391,25 +391,25 @@
     "n_months": 2
    },
    "buy_and_hold": {
-    "equal_weight_return_pct": -0.147,
-    "n_instruments": 10,
+    "equal_weight_return_pct": -0.33,
+    "n_instruments": 11,
     "rows": [
      {
       "code": "USDBRL",
       "name": "USD/BRL",
       "description": "long USD",
       "from": "2026-10-29",
-      "to": "2026-12-14",
-      "pnl_usd": 5575.55,
-      "return_pct": 5.58
+      "to": "2026-12-15",
+      "pnl_usd": 5841.87,
+      "return_pct": 5.84
      },
      {
       "code": "USDMXN",
       "name": "USD/MXN",
       "description": "long USD",
       "from": "2026-10-29",
-      "to": "2026-12-14",
-      "pnl_usd": 5021.97,
+      "to": "2026-12-15",
+      "pnl_usd": 5017.06,
       "return_pct": 5.02
      },
      {
@@ -465,34 +465,38 @@
      {
       "code": "MX10Y",
       "name": "Mexico 10-year (auction yield; low frequency)",
-      "description": "long the bond"
+      "description": "long the bond",
+      "from": "2026-11-19",
+      "to": "2026-12-17",
+      "pnl_usd": 747.61,
+      "return_pct": 0.75
      },
      {
       "code": "US10Y",
       "name": "US 10-year Treasury",
       "description": "long the bond",
       "from": "2026-10-29",
-      "to": "2026-12-11",
-      "pnl_usd": 800.0,
-      "return_pct": 0.8
+      "to": "2026-12-14",
+      "pnl_usd": 960.0,
+      "return_pct": 0.96
      },
      {
       "code": "XAUUSD",
       "name": "Gold (XAU/USD)",
       "description": "long gold",
       "from": "2026-10-29",
-      "to": "2026-12-15",
-      "pnl_usd": -5039.79,
-      "return_pct": -5.04
+      "to": "2026-12-16",
+      "pnl_usd": -6159.6,
+      "return_pct": -6.16
      },
      {
       "code": "XAGUSD",
       "name": "Silver (XAG/USD)",
       "description": "long silver",
       "from": "2026-10-29",
-      "to": "2026-12-15",
-      "pnl_usd": -12556.98,
-      "return_pct": -12.56
+      "to": "2026-12-16",
+      "pnl_usd": -14768.51,
+      "return_pct": -14.77
      }
     ]
    },
