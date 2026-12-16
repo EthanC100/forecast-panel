@@ -1,15 +1,15 @@
 {
- "date": "2026-12-15",
- "generated_at": "2026-12-15T17:07:42Z",
+ "date": "2026-12-16",
+ "generated_at": "2026-12-16T10:23:26Z",
  "snapshot": {
-  "items": 207,
+  "items": 202,
   "counts": {
    "assessment": 4,
    "consensus": 26,
    "data": 26,
-   "event": 32,
+   "event": 31,
    "evidence_badge": 7,
-   "headline": 38,
+   "headline": 34,
    "market": 48,
    "model": 1,
    "policy": 8,
@@ -71,36 +71,36 @@
    {
     "source": "GDELT BR",
     "ok": true,
-    "n": 6,
-    "error": null
-   },
-   {
-    "source": "GDELT MX",
-    "ok": true,
     "n": 8,
     "error": null
    },
    {
-    "source": "GDELT US",
+    "source": "GDELT MX",
     "ok": false,
     "n": 0,
     "error": "GDELT kept returning its rate-limit notice"
+   },
+   {
+    "source": "GDELT US",
+    "ok": true,
+    "n": 1,
+    "error": null
    }
   ],
   "notes": [],
-  "prev_date": "2026-12-14"
+  "prev_date": "2026-12-15"
  },
  "status": "failed",
  "mode": "full",
  "verified": false,
  "problems": [
-  "Extraction failed: API error: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci3svMU9PmC8r43n8AJxj, path: /v1/messages, type: invali",
-  "Judgement sc:br-fiscal-2027: API error: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci3svRVjSNRE6wtAz2hTj, path: /v1/messages, type: invali",
-  "Judgement sc:mx-midterms-2027: API error: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci3svSzH9U2UnvytvAucm, path: /v1/messages, type: invali",
-  "Judgement sc:usmca-2027: API error: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci3svTtMJ1ybDhhATfun8, path: /v1/messages, type: invali",
-  "Region BR: API error: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci3svUfV7r36F1BNjSXWp, path: /v1/messages, type: invali",
-  "Region MX: API error: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci3svVW6DNcfCrj1GGupT, path: /v1/messages, type: invali",
-  "Region GOLD: API error: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci3svWNvgYPRktj4eyKbU, path: /v1/messages, type: invali"
+  "Extraction failed: API error: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5EuBgwx3poJax3h6TJR, path: /v1/messages, type: invali",
+  "Judgement sc:br-fiscal-2027: API error: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5EuDQ8yuMhf23WAtMGX, path: /v1/messages, type: invali",
+  "Judgement sc:mx-midterms-2027: API error: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5EuE4aAosn9PBfkr2zA, path: /v1/messages, type: invali",
+  "Judgement sc:usmca-2027: API error: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5EuEi249fMWjgkHeToy, path: /v1/messages, type: invali",
+  "Region BR: API error: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5EuFKETgz7Wi8dXvG83, path: /v1/messages, type: invali",
+  "Region MX: API error: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5EuFtDL4tJwRNWn6KhD, path: /v1/messages, type: invali",
+  "Region GOLD: API error: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5EuGWfG74q7LuMHE3Lx, path: /v1/messages, type: invali"
  ],
  "top": [],
  "facts": [],
@@ -108,7 +108,7 @@
  "judgement": {
   "ran": true,
   "why": "within 3 days of 2027 budget (PLOA) vote in Congress (2026-12-17)",
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "scope": {
    "regions": [
     "BR",
@@ -148,9 +148,9 @@
     "title": "Brazil 2027: fiscal-framework credibility",
     "ok": false,
     "problems": [
-     "API error: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci3svRVjSNRE6wtAz2hTj, path: /v1/messages, type: invali"
+     "API error: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5EuDQ8yuMhf23WAtMGX, path: /v1/messages, type: invali"
     ],
-    "date": "2026-12-15"
+    "date": "2026-12-16"
    },
    {
     "question_id": "sc:mx-midterms-2027",
@@ -158,9 +158,9 @@
     "title": "Mexico midterms, 6 Jun 2027",
     "ok": false,
     "problems": [
-     "API error: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci3svSzH9U2UnvytvAucm, path: /v1/messages, type: invali"
+     "API error: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5EuE4aAosn9PBfkr2zA, path: /v1/messages, type: invali"
     ],
-    "date": "2026-12-15"
+    "date": "2026-12-16"
    },
    {
     "question_id": "sc:usmca-2027",
@@ -168,34 +168,23 @@
     "title": "USMCA annual review, 1 Jul 2027",
     "ok": false,
     "problems": [
-     "API error: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci3svTtMJ1ybDhhATfun8, path: /v1/messages, type: invali"
+     "API error: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5EuEi249fMWjgkHeToy, path: /v1/messages, type: invali"
     ],
-    "date": "2026-12-15"
+    "date": "2026-12-16"
    }
   ]
  },
  "report": {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "regions": {
    "BR": {
     "developments": [],
     "week_change": [],
     "upcoming": [
      {
-      "event_id": "ev:2026-12-15-br-senate-deadline-to-set-the-cbs-reference-rate",
-      "date": "2026-12-15",
-      "days_to": 0,
-      "title": "Senate deadline to set the CBS reference rate",
-      "importance": 2,
-      "status": "confirmed",
-      "source_ids": [
-       "ev:2026-12-15-br-senate-deadline-to-set-the-cbs-reference-rate"
-      ]
-     },
-     {
       "event_id": "ev:2026-12-17-br-2027-budget-ploa-vote-in-congress",
       "date": "2026-12-17",
-      "days_to": 2,
+      "days_to": 1,
       "title": "2027 budget (PLOA) vote in Congress",
       "importance": 3,
       "status": "estimated",
@@ -206,7 +195,7 @@
      {
       "event_id": "ev:2026-12-21-br-focus-survey-bcb",
       "date": "2026-12-21",
-      "days_to": 6,
+      "days_to": 5,
       "title": "Focus survey (BCB)",
       "importance": 1,
       "status": "estimated",
@@ -217,7 +206,7 @@
      {
       "event_id": "ev:2026-12-28-br-focus-survey-bcb",
       "date": "2026-12-28",
-      "days_to": 13,
+      "days_to": 12,
       "title": "Focus survey (BCB)",
       "importance": 1,
       "status": "estimated",
@@ -228,7 +217,7 @@
      {
       "event_id": "ev:2027-01-04-br-focus-survey-bcb",
       "date": "2027-01-04",
-      "days_to": 20,
+      "days_to": 19,
       "title": "Focus survey (BCB)",
       "importance": 1,
       "status": "estimated",
@@ -239,7 +228,7 @@
      {
       "event_id": "ev:2027-01-05-br-presidential-inauguration-5-jan-not-1-jan",
       "date": "2027-01-05",
-      "days_to": 21,
+      "days_to": 20,
       "title": "Presidential inauguration (5 Jan, not 1 Jan)",
       "importance": 3,
       "status": "confirmed",
@@ -250,7 +239,7 @@
      {
       "event_id": "ev:2027-01-11-br-focus-survey-bcb",
       "date": "2027-01-11",
-      "days_to": 27,
+      "days_to": 26,
       "title": "Focus survey (BCB)",
       "importance": 1,
       "status": "estimated",
@@ -260,11 +249,11 @@
      }
     ],
     "judgement": {
-     "date": "2026-12-15",
+     "date": "2026-12-16",
      "ok": false,
      "verified": false,
      "problems": [
-      "API error: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci3svUfV7r36F1BNjSXWp, path: /v1/messages, type: invali"
+      "API error: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5EuFKETgz7Wi8dXvG83, path: /v1/messages, type: invali"
      ]
     }
    },
@@ -275,7 +264,7 @@
      {
       "event_id": "ev:2026-12-17-mx-banxico-monetary-policy-decision",
       "date": "2026-12-17",
-      "days_to": 2,
+      "days_to": 1,
       "title": "Banxico monetary policy decision",
       "importance": 3,
       "status": "confirmed",
@@ -286,21 +275,32 @@
      {
       "event_id": "ev:2027-01-01-mx-banxico-survey-of-private-sector-economists",
       "date": "2027-01-01",
-      "days_to": 17,
+      "days_to": 16,
       "title": "Banxico survey of private-sector economists",
       "importance": 1,
       "status": "estimated",
       "source_ids": [
        "ev:2027-01-01-mx-banxico-survey-of-private-sector-economists"
       ]
+     },
+     {
+      "event_id": "ev:2027-01-15-mx-midterms-candidate-registration-and-precampaigns",
+      "date": "2027-01-15",
+      "days_to": 30,
+      "title": "Midterms: candidate registration and precampaigns (January)",
+      "importance": 2,
+      "status": "estimated",
+      "source_ids": [
+       "ev:2027-01-15-mx-midterms-candidate-registration-and-precampaigns"
+      ]
      }
     ],
     "judgement": {
-     "date": "2026-12-15",
+     "date": "2026-12-16",
      "ok": false,
      "verified": false,
      "problems": [
-      "API error: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci3svVW6DNcfCrj1GGupT, path: /v1/messages, type: invali"
+      "API error: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5EuFtDL4tJwRNWn6KhD, path: /v1/messages, type: invali"
      ]
     }
    },
@@ -324,7 +324,7 @@
      {
       "event_id": "ev:2026-12-17-global-ecb-monetary-policy-decision",
       "date": "2026-12-17",
-      "days_to": 2,
+      "days_to": 1,
       "title": "ECB monetary policy decision",
       "importance": 3,
       "status": "confirmed",
@@ -334,25 +334,17 @@
      }
     ],
     "judgement": {
-     "date": "2026-12-15",
+     "date": "2026-12-16",
      "ok": false,
      "verified": false,
      "problems": [
-      "API error: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci3svWNvgYPRktj4eyKbU, path: /v1/messages, type: invali"
+      "API error: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5EuGWfG74q7LuMHE3Lx, path: /v1/messages, type: invali"
      ]
     }
    }
   }
  },
  "sources": {
-  "ev:2026-12-15-br-senate-deadline-to-set-the-cbs-reference-rate": {
-   "label": "Senate deadline to set the CBS reference rate",
-   "url": "https://netcpa.com.br/colunas/reforma-tributaria-tcu-tem-ate-30-de-outubro-para-enviar-ao-senado-calculos-da-aliquota-da-cbs/28404",
-   "kind": "event",
-   "country": "BR",
-   "date": "2026-12-15",
-   "source": null
-  },
   "ev:2026-12-17-br-2027-budget-ploa-vote-in-congress": {
    "label": "2027 budget (PLOA) vote in Congress",
    "url": "https://www.congressonacional.leg.br/materias/pesquisa/-/materia/",
@@ -425,6 +417,14 @@
    "date": "2027-01-11",
    "source": null
   },
+  "ev:2027-01-15-mx-midterms-candidate-registration-and-precampaigns": {
+   "label": "Midterms: candidate registration and precampaigns (January)",
+   "url": "https://www.ine.mx/",
+   "kind": "event",
+   "country": "MX",
+   "date": "2027-01-15",
+   "source": null
+  },
   "sc:br-fiscal-2027": {
    "label": "Brazil 2027: fiscal-framework credibility",
    "url": "https://ethanc100.github.io/forecast-panel/#scenarios/br-fiscal-2027",
@@ -471,6 +471,6 @@
   "month_usd": 1.359,
   "cap_usd": 15.0,
   "month": "2026-12",
-  "expected_month_usd": 7.41
+  "expected_month_usd": 6.57
  }
 }
