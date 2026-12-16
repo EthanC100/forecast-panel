@@ -7,8 +7,8 @@ Probability of each question as worded, by source. Blank = no value (see notes).
 | q1 | US-Iran ceasefire still in effect on 31 December 2026? |  |  |  |  |  | 0.300 |
 | q2 | Official Russia-Ukraine ceasefire agreed by 31 December 2026? |  |  |  |  |  | 0.120 |
 | q3 | Official Russia-Ukraine ceasefire agreed by 30 June 2027? |  |  |  |  |  | 0.450 |
-| q4 | Sudan ceasefire agreed by 31 December 2026? | 0.021 |  |  |  |  | 0.080 |
-| q5 | US or Israeli strikes on Iranian territory resume by 31 March 2027? | 0.095 |  |  | 0.020 |  | 0.700 |
+| q4 | Sudan ceasefire agreed by 31 December 2026? | 0.037 |  |  |  |  | 0.080 |
+| q5 | US or Israeli strikes on Iranian territory resume by 31 March 2027? | 0.085 |  |  | 0.020 |  | 0.700 |
 
 ## Notes
 
