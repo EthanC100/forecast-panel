@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T10:05:58Z",
+ "generated_at": "2026-12-17T02:36:47Z",
  "gauges": [
   {
    "id": "a",
@@ -1011,7 +1011,7 @@
       "source_id": "ExpectativasMercadoSelic/baseCalculo=0",
       "source_url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoSelic",
       "as_of": "2026-12-11",
-      "fetched_at": "2026-12-16T09:51:50Z",
+      "fetched_at": "2026-12-17T02:28:19Z",
       "frequency": "daily (business days)",
       "series": "br.focus.selic_meeting",
       "evidence": {
@@ -1043,7 +1043,7 @@
       "source_id": "ExpectativasMercadoAnuais/Resultado primário/baseCalculo=0",
       "source_url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais",
       "as_of": "2026-12-11",
-      "fetched_at": "2026-12-16T09:51:47Z",
+      "fetched_at": "2026-12-17T02:28:16Z",
       "frequency": "daily (business days)",
       "series": "br.focus.primary",
       "evidence": {
@@ -1076,7 +1076,7 @@
       "source_id": "SIE SR14139, SR14144, SR14142, SR14143, SR14146, SR14151, SR14149, SR14150 (median, sd, min, max for years t and t+1)",
       "source_url": "https://www.banxico.org.mx/SieInternet/consultaSerieGrafica.do?s=SR14139,SR14144,SR14142,SR14143,SR14146,SR14151,SR14149,SR14150,CF300,1",
       "as_of": "2026-12-01",
-      "fetched_at": "2026-12-16T09:52:58Z",
+      "fetched_at": "2026-12-17T02:29:36Z",
       "frequency": "monthly",
       "series": "mx.survey.inflation",
       "evidence": {
@@ -1166,10 +1166,10 @@
     {
      "country": "BR",
      "label": "BRL futures, leveraged funds",
-     "as_of": "2026-12-08",
-     "net": 7402,
-     "net_pct_oi": 9.6,
-     "percentile": 80.8,
+     "as_of": "2026-12-14",
+     "net": 6014,
+     "net_pct_oi": 7.6,
+     "percentile": 74.4,
      "extreme": false,
      "crowded": null,
      "catalysts_30d": [
@@ -1187,8 +1187,8 @@
       "source": "CFTC Commitments of Traders",
       "source_id": "CFTC contract 102741: TFF gpe5-46if + legacy 6dca-aqww",
       "source_url": "https://publicreporting.cftc.gov/resource/gpe5-46if.json",
-      "as_of": "2026-12-08",
-      "fetched_at": "2026-12-16T09:53:43Z",
+      "as_of": "2026-12-14",
+      "fetched_at": "2026-12-17T02:30:20Z",
       "frequency": "weekly (Tuesday positions, released Friday)",
       "series": "br.cot.brl",
       "evidence": {
@@ -1200,10 +1200,10 @@
     {
      "country": "MX",
      "label": "MXN futures, leveraged funds",
-     "as_of": "2026-12-08",
-     "net": 54727,
-     "net_pct_oi": 16.2,
-     "percentile": 51.9,
+     "as_of": "2026-12-14",
+     "net": 52756,
+     "net_pct_oi": 14.9,
+     "percentile": 48.7,
      "extreme": false,
      "crowded": null,
      "catalysts_30d": [
@@ -1217,8 +1217,8 @@
       "source": "CFTC Commitments of Traders",
       "source_id": "CFTC contract 095741: TFF gpe5-46if + legacy 6dca-aqww",
       "source_url": "https://publicreporting.cftc.gov/resource/gpe5-46if.json",
-      "as_of": "2026-12-08",
-      "fetched_at": "2026-12-16T09:53:45Z",
+      "as_of": "2026-12-14",
+      "fetched_at": "2026-12-17T02:30:20Z",
       "frequency": "weekly (Tuesday positions, released Friday)",
       "series": "mx.cot.mxn",
       "evidence": {
@@ -1373,9 +1373,9 @@
      "scenarios": [
       "br-fiscal-2027"
      ],
-     "distance": "20-day move in DI Jan-29 (proxy) is 102 bp, percentile 89.6 over 3 years",
+     "distance": "20-day move in DI Jan-29 (proxy) is 101 bp, percentile 89.1 over 3 years",
      "near": false,
-     "percentile": 89.6,
+     "percentile": 89.1,
      "why": "When rates gap, the Treasury cuts fixed-rate supply and leans on floating (LFT) issuance; a move above the 90th percentile is the zone where that has happened."
     }
    ]
@@ -1387,7 +1387,7 @@
    "title": "Brazil 2027: fiscal-framework credibility",
    "question": "By 31 March 2027, will Brazil keep its 2027 primary-balance target at +0.5% of GDP and the LC 200/2023 spending rule unchanged, with no bill sent to Congress to change either?",
    "date": "2027-01-05",
-   "days": 20,
+   "days": 19,
    "score": 0.405,
    "signals": [
     {
@@ -1403,7 +1403,7 @@
    "title": "Mexico midterms, 6 Jun 2027",
    "question": "Will Morena and its allies (PVEM, PT) hold at least two-thirds of the Chamber of Deputies (334 of 500 seats) after the 6 June 2027 election?",
    "date": "2027-06-06",
-   "days": 172,
+   "days": 171,
    "score": 0.3,
    "signals": [
     {
@@ -1419,7 +1419,7 @@
    "title": "France 2027 presidential election",
    "question": "Will the Rassemblement National's candidate (Marine Le Pen or Jordan Bardella) win the 2027 French presidential election?",
    "date": "2027-04-25",
-   "days": 130,
+   "days": 129,
    "score": 0,
    "signals": []
   }

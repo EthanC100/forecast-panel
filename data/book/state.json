@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-16T10:05:53Z",
- "as_of": "2026-12-16",
+ "generated_at": "2026-12-17T02:36:41Z",
+ "as_of": "2026-12-17",
  "repo": "EthanC100/forecast-panel",
  "starting_capital_usd": 100000.0,
  "start_date": "2026-10-29",
@@ -22,8 +22,8 @@
    "country": "BR",
    "series": "br.usdbrl.ptax",
    "proxy": false,
-   "value": 5.7868,
-   "date": "2026-12-15",
+   "value": 5.7691,
+   "date": "2026-12-16",
    "close_utc": "16:30",
    "low_frequency": false,
    "note": null,
@@ -45,8 +45,8 @@
    "country": "MX",
    "series": "mx.usdmxn.fix",
    "proxy": false,
-   "value": 19.8737,
-   "date": "2026-12-15",
+   "value": 19.966,
+   "date": "2026-12-16",
    "close_utc": "18:30",
    "low_frequency": false,
    "note": null,
@@ -122,8 +122,8 @@
    "country": "BR",
    "series": "br.td.pre_longest",
    "proxy": false,
-   "value": 14.5,
-   "date": "2026-12-14",
+   "value": 14.4,
+   "date": "2026-12-15",
    "close_utc": "13:00",
    "low_frequency": false,
    "note": "If Tesouro lists a longer bond during a trade, the proxy switches bonds; the trade is flagged.",
@@ -146,7 +146,7 @@
    "series": "br.di.f27.proxy",
    "proxy": true,
    "value": 13.6,
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "close_utc": "13:00",
    "low_frequency": false,
    "note": null,
@@ -172,8 +172,8 @@
    "country": "BR",
    "series": "br.di.f29.proxy",
    "proxy": true,
-   "value": 13.89,
-   "date": "2026-12-14",
+   "value": 13.8,
+   "date": "2026-12-15",
    "close_utc": "13:00",
    "low_frequency": false,
    "note": null,
@@ -199,8 +199,8 @@
    "country": "BR",
    "series": "br.di.f31.proxy",
    "proxy": true,
-   "value": 14.25,
-   "date": "2026-12-14",
+   "value": 14.13,
+   "date": "2026-12-15",
    "close_utc": "13:00",
    "low_frequency": false,
    "note": null,
@@ -253,8 +253,8 @@
    "country": "US",
    "series": "us.ust10y",
    "proxy": false,
-   "value": 4.86,
-   "date": "2026-12-14",
+   "value": 4.84,
+   "date": "2026-12-15",
    "close_utc": "21:00",
    "low_frequency": false,
    "note": null,
@@ -276,7 +276,7 @@
    "country": "GLOBAL",
    "series": "gl.gold",
    "proxy": false,
-   "value": 3679.7,
+   "value": 3700.8999,
    "date": "2026-12-16",
    "close_utc": "21:00",
    "low_frequency": false,
@@ -299,7 +299,7 @@
    "country": "GLOBAL",
    "series": "gl.silver",
    "proxy": false,
-   "value": 42.11,
+   "value": 43.01,
    "date": "2026-12-16",
    "close_utc": "21:00",
    "low_frequency": false,
@@ -461,6 +461,10 @@
    [
     "2026-12-16",
     100000.0
+   ],
+   [
+    "2026-12-17",
+    100000.0
    ]
   ],
   "worst_drawdown": {
@@ -491,15 +495,15 @@
    "description": "long USD",
    "since_start": {
     "from": "2026-10-29",
-    "to": "2026-12-15",
-    "pnl_usd": 5841.87,
-    "return_pct": 5.84
+    "to": "2026-12-16",
+    "pnl_usd": 5530.23,
+    "return_pct": 5.53
    },
    "last_12m": {
-    "from": "2025-12-16",
-    "to": "2026-12-15",
-    "pnl_usd": -4991.11,
-    "return_pct": -4.99
+    "from": "2025-12-17",
+    "to": "2026-12-16",
+    "pnl_usd": -6294.45,
+    "return_pct": -6.29
    }
   },
   {
@@ -510,15 +514,15 @@
    "description": "long USD",
    "since_start": {
     "from": "2026-10-29",
-    "to": "2026-12-15",
-    "pnl_usd": 5017.06,
-    "return_pct": 5.02
+    "to": "2026-12-16",
+    "pnl_usd": 5448.86,
+    "return_pct": 5.45
    },
    "last_12m": {
-    "from": "2025-12-16",
-    "to": "2026-12-15",
-    "pnl_usd": 6689.44,
-    "return_pct": 6.69
+    "from": "2025-12-17",
+    "to": "2026-12-16",
+    "pnl_usd": 6773.12,
+    "return_pct": 6.77
    }
   },
   {
@@ -534,10 +538,10 @@
     "return_pct": -3.52
    },
    "last_12m": {
-    "from": "2025-12-16",
+    "from": "2025-12-17",
     "to": "2026-12-11",
-    "pnl_usd": -9836.67,
-    "return_pct": -9.84
+    "pnl_usd": -9660.44,
+    "return_pct": -9.66
    }
   },
   {
@@ -562,15 +566,15 @@
    "description": "long the bond",
    "since_start": {
     "from": "2026-10-29",
-    "to": "2026-12-14",
-    "pnl_usd": 3080.0,
-    "return_pct": 3.08
+    "to": "2026-12-15",
+    "pnl_usd": 3630.0,
+    "return_pct": 3.63
    },
    "last_12m": {
-    "from": "2025-12-16",
-    "to": "2026-12-14",
-    "pnl_usd": -4565.0,
-    "return_pct": -4.57
+    "from": "2025-12-17",
+    "to": "2026-12-15",
+    "pnl_usd": -3245.0,
+    "return_pct": -3.25
    }
   },
   {
@@ -581,15 +585,15 @@
    "description": "long the bond",
    "since_start": {
     "from": "2026-10-29",
-    "to": "2026-12-14",
+    "to": "2026-12-15",
     "pnl_usd": -14.54,
     "return_pct": -0.01
    },
    "last_12m": {
-    "from": "2025-12-16",
-    "to": "2026-12-14",
-    "pnl_usd": 18.51,
-    "return_pct": 0.02
+    "from": "2025-12-17",
+    "to": "2026-12-15",
+    "pnl_usd": 101.44,
+    "return_pct": 0.1
    }
   },
   {
@@ -600,15 +604,15 @@
    "description": "long the bond",
    "since_start": {
     "from": "2026-10-29",
-    "to": "2026-12-14",
-    "pnl_usd": 1840.48,
-    "return_pct": 1.84
+    "to": "2026-12-15",
+    "pnl_usd": 2011.24,
+    "return_pct": 2.01
    },
    "last_12m": {
-    "from": "2025-12-16",
-    "to": "2026-12-14",
-    "pnl_usd": -1911.6,
-    "return_pct": -1.91
+    "from": "2025-12-17",
+    "to": "2026-12-15",
+    "pnl_usd": -1181.71,
+    "return_pct": -1.18
    }
   },
   {
@@ -619,15 +623,15 @@
    "description": "long the bond",
    "since_start": {
     "from": "2026-10-29",
-    "to": "2026-12-14",
-    "pnl_usd": 3337.39,
-    "return_pct": 3.34
+    "to": "2026-12-15",
+    "pnl_usd": 3772.7,
+    "return_pct": 3.77
    },
    "last_12m": {
-    "from": "2025-12-16",
-    "to": "2026-12-14",
-    "pnl_usd": -3334.28,
-    "return_pct": -3.33
+    "from": "2025-12-17",
+    "to": "2026-12-15",
+    "pnl_usd": -2085.39,
+    "return_pct": -2.09
    }
   },
   {
@@ -657,15 +661,15 @@
    "description": "long the bond",
    "since_start": {
     "from": "2026-10-29",
-    "to": "2026-12-14",
-    "pnl_usd": 960.0,
-    "return_pct": 0.96
+    "to": "2026-12-15",
+    "pnl_usd": 1120.0,
+    "return_pct": 1.12
    },
    "last_12m": {
-    "from": "2025-12-16",
-    "to": "2026-12-14",
-    "pnl_usd": -5680.0,
-    "return_pct": -5.68
+    "from": "2025-12-17",
+    "to": "2026-12-15",
+    "pnl_usd": -5440.0,
+    "return_pct": -5.44
    }
   },
   {
@@ -677,14 +681,14 @@
    "since_start": {
     "from": "2026-10-29",
     "to": "2026-12-16",
-    "pnl_usd": -6159.6,
-    "return_pct": -6.16
+    "pnl_usd": -5615.86,
+    "return_pct": -5.62
    },
    "last_12m": {
-    "from": "2025-12-16",
+    "from": "2025-12-17",
     "to": "2026-12-16",
-    "pnl_usd": -18932.34,
-    "return_pct": -18.93
+    "pnl_usd": -19245.06,
+    "return_pct": -19.25
    }
   },
   {
@@ -696,14 +700,14 @@
    "since_start": {
     "from": "2026-10-29",
     "to": "2026-12-16",
-    "pnl_usd": -14768.51,
-    "return_pct": -14.77
+    "pnl_usd": -12935.41,
+    "return_pct": -12.94
    },
    "last_12m": {
-    "from": "2025-12-16",
+    "from": "2025-12-17",
     "to": "2026-12-16",
-    "pnl_usd": -36707.67,
-    "return_pct": -36.71
+    "pnl_usd": -38924.84,
+    "return_pct": -38.92
    }
   }
  ],
