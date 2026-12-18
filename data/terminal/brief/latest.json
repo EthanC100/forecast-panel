@@ -1,15 +1,15 @@
 {
- "date": "2026-12-17",
- "generated_at": "2026-12-17T03:40:46Z",
+ "date": "2026-12-18",
+ "generated_at": "2026-12-18T02:50:08Z",
  "snapshot": {
-  "items": 192,
+  "items": 189,
   "counts": {
    "assessment": 4,
    "consensus": 26,
    "data": 26,
-   "event": 33,
+   "event": 31,
    "evidence_badge": 7,
-   "headline": 21,
+   "headline": 20,
    "market": 49,
    "model": 1,
    "policy": 8,
@@ -22,9 +22,9 @@
   "headline_sources": [
    {
     "source": "Banco Central do Brasil (press notes)",
-    "ok": false,
-    "n": 0,
-    "error": "ParseError: not well-formed (invalid token): line 1, column 1"
+    "ok": true,
+    "n": 5,
+    "error": null
    },
    {
     "source": "Banco de México (press releases)",
@@ -64,9 +64,9 @@
    },
    {
     "source": "GDELT FR",
-    "ok": true,
-    "n": 6,
-    "error": null
+    "ok": false,
+    "n": 0,
+    "error": "GDELT kept returning its rate-limit notice"
    },
    {
     "source": "GDELT BR",
@@ -84,43 +84,27 @@
     "source": "GDELT US",
     "ok": false,
     "n": 0,
-    "error": "GDELT kept returning its rate-limit notice"
+    "error": "skipped: GDELT time budget used up"
    }
   ],
   "notes": [],
-  "prev_date": "2026-12-16"
+  "prev_date": "2026-12-17"
  },
  "status": "failed",
  "mode": "full",
  "verified": false,
  "problems": [
-  "Extraction failed: API error: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci6c1F2jGCR2K6m2GZQta, path: /v1/messages, type: invali",
-  "Judgement sc:br-fiscal-2027: API error: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci6c1GjvKoCAFFofcwFte, path: /v1/messages, type: invali",
-  "Judgement sc:mx-midterms-2027: API error: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci6c1HGfjUtV5Ey67GFeb, path: /v1/messages, type: invali",
-  "Judgement sc:usmca-2027: API error: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci6c1HpAUKN8HX5oqnvYx, path: /v1/messages, type: invali",
-  "Region BR: API error: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci6c1JNtdD9q94naUMexN, path: /v1/messages, type: invali",
-  "Region MX: API error: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci6c1Jv9Ckpf1oq5MYKPD, path: /v1/messages, type: invali",
-  "Region GOLD: API error: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci6c1KapbCDLe5uR5Mu37, path: /v1/messages, type: invali"
+  "Extraction failed: API error: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci8RxAfoopmJSVTdaXx5G, path: /v1/messages, type: invali"
  ],
  "top": [],
  "facts": [],
  "moved_to_judgement": [],
  "judgement": {
-  "ran": true,
-  "why": "within 3 days of 2027 budget (PLOA) vote in Congress (2026-12-17)",
+  "ran": false,
+  "why": "not due (weekly on Monday or near an importance-3 catalyst); showing the judgement from 2026-12-17",
+  "carried": true,
   "date": "2026-12-17",
-  "scope": {
-   "regions": [
-    "BR",
-    "MX",
-    "GOLD"
-   ],
-   "questions": [
-    "sc:br-fiscal-2027",
-    "sc:mx-midterms-2027",
-    "sc:usmca-2027"
-   ]
-  },
+  "verified": false,
   "questions": [
    {
     "question_id": "sc:fr-budget-2027",
@@ -175,27 +159,16 @@
   ]
  },
  "report": {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "regions": {
    "BR": {
     "developments": [],
     "week_change": [],
     "upcoming": [
      {
-      "event_id": "ev:2026-12-17-br-2027-budget-ploa-vote-in-congress",
-      "date": "2026-12-17",
-      "days_to": 0,
-      "title": "2027 budget (PLOA) vote in Congress",
-      "importance": 3,
-      "status": "estimated",
-      "source_ids": [
-       "ev:2026-12-17-br-2027-budget-ploa-vote-in-congress"
-      ]
-     },
-     {
       "event_id": "ev:2026-12-21-br-focus-survey-bcb",
       "date": "2026-12-21",
-      "days_to": 4,
+      "days_to": 3,
       "title": "Focus survey (BCB)",
       "importance": 1,
       "status": "estimated",
@@ -206,7 +179,7 @@
      {
       "event_id": "ev:2026-12-28-br-focus-survey-bcb",
       "date": "2026-12-28",
-      "days_to": 11,
+      "days_to": 10,
       "title": "Focus survey (BCB)",
       "importance": 1,
       "status": "estimated",
@@ -217,7 +190,7 @@
      {
       "event_id": "ev:2027-01-04-br-focus-survey-bcb",
       "date": "2027-01-04",
-      "days_to": 18,
+      "days_to": 17,
       "title": "Focus survey (BCB)",
       "importance": 1,
       "status": "estimated",
@@ -228,7 +201,7 @@
      {
       "event_id": "ev:2027-01-05-br-presidential-inauguration-5-jan-not-1-jan",
       "date": "2027-01-05",
-      "days_to": 19,
+      "days_to": 18,
       "title": "Presidential inauguration (5 Jan, not 1 Jan)",
       "importance": 3,
       "status": "confirmed",
@@ -239,7 +212,7 @@
      {
       "event_id": "ev:2027-01-11-br-focus-survey-bcb",
       "date": "2027-01-11",
-      "days_to": 25,
+      "days_to": 24,
       "title": "Focus survey (BCB)",
       "importance": 1,
       "status": "estimated",
@@ -262,20 +235,9 @@
     "week_change": [],
     "upcoming": [
      {
-      "event_id": "ev:2026-12-17-mx-banxico-monetary-policy-decision",
-      "date": "2026-12-17",
-      "days_to": 0,
-      "title": "Banxico monetary policy decision",
-      "importance": 3,
-      "status": "confirmed",
-      "source_ids": [
-       "ev:2026-12-17-mx-banxico-monetary-policy-decision"
-      ]
-     },
-     {
       "event_id": "ev:2027-01-01-mx-banxico-survey-of-private-sector-economists",
       "date": "2027-01-01",
-      "days_to": 15,
+      "days_to": 14,
       "title": "Banxico survey of private-sector economists",
       "importance": 1,
       "status": "estimated",
@@ -286,7 +248,7 @@
      {
       "event_id": "ev:2027-01-15-mx-midterms-candidate-registration-and-precampaigns",
       "date": "2027-01-15",
-      "days_to": 29,
+      "days_to": 28,
       "title": "Midterms: candidate registration and precampaigns (January)",
       "importance": 2,
       "status": "estimated",
@@ -320,19 +282,7 @@
    "GOLD": {
     "developments": [],
     "week_change": [],
-    "upcoming": [
-     {
-      "event_id": "ev:2026-12-17-global-ecb-monetary-policy-decision",
-      "date": "2026-12-17",
-      "days_to": 0,
-      "title": "ECB monetary policy decision",
-      "importance": 3,
-      "status": "confirmed",
-      "source_ids": [
-       "ev:2026-12-17-global-ecb-monetary-policy-decision"
-      ]
-     }
-    ],
+    "upcoming": [],
     "judgement": {
      "date": "2026-12-17",
      "ok": false,
@@ -345,30 +295,6 @@
   }
  },
  "sources": {
-  "ev:2026-12-17-br-2027-budget-ploa-vote-in-congress": {
-   "label": "2027 budget (PLOA) vote in Congress",
-   "url": "https://www.congressonacional.leg.br/materias/pesquisa/-/materia/",
-   "kind": "event",
-   "country": "BR",
-   "date": "2026-12-17",
-   "source": null
-  },
-  "ev:2026-12-17-global-ecb-monetary-policy-decision": {
-   "label": "ECB monetary policy decision",
-   "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
-   "kind": "event",
-   "country": "GLOBAL",
-   "date": "2026-12-17",
-   "source": null
-  },
-  "ev:2026-12-17-mx-banxico-monetary-policy-decision": {
-   "label": "Banxico monetary policy decision",
-   "url": "https://www.banxico.org.mx/publicaciones-y-prensa/anuncios-de-las-decisiones-de-politica-monetaria/",
-   "kind": "event",
-   "country": "MX",
-   "date": "2026-12-17",
-   "source": null
-  },
   "ev:2026-12-21-br-focus-survey-bcb": {
    "label": "Focus survey (BCB)",
    "url": "https://www.bcb.gov.br/publicacoes/focus",
@@ -471,6 +397,6 @@
   "month_usd": 1.359,
   "cap_usd": 15.0,
   "month": "2026-12",
-  "expected_month_usd": 5.82
+  "expected_month_usd": 5.11
  }
 }
