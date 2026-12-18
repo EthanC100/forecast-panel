@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T01:43:23Z",
+ "generated_at": "2026-12-18T23:53:48Z",
  "tiles": [
   {
    "key": "usdbrl",
@@ -1320,8 +1320,8 @@
      "source": "CFTC Commitments of Traders",
      "source_id": "CFTC contract 102741: TFF gpe5-46if + legacy 6dca-aqww",
      "source_url": "https://publicreporting.cftc.gov/resource/gpe5-46if.json",
-     "as_of": "2026-12-14",
-     "fetched_at": "2026-12-18T01:31:46Z",
+     "as_of": "2026-12-16",
+     "fetched_at": "2026-12-18T23:53:45Z",
      "frequency": "weekly (Tuesday positions, released Friday)",
      "series": "br.cot.brl",
      "evidence": {
@@ -1329,28 +1329,28 @@
       "reason": "Crowd lab test (e): leveraged funds (the gauge as shown): fit effect not significant (fit diff +0.16 sd, p=0.0942; hold-out diff +0.05 sd, p=0.3659). Legacy non-commercial (robustness): fit effect not significant (fit diff +0.04 sd, p=0.2861; hold-out diff +0.09 sd, p=0.2975)"
      }
     },
-    "as_of": "2026-12-14",
+    "as_of": "2026-12-16",
     "rows": [
      {
       "label": "Leveraged funds, net",
-      "value": 6014,
-      "pct_3y": 68.2,
-      "n_3y": 157
+      "value": 8861,
+      "pct_3y": 76.6,
+      "n_3y": 158
      },
      {
       "label": "Asset managers, net",
-      "value": 25216,
-      "pct_3y": 33.1,
-      "n_3y": 157
+      "value": 25445,
+      "pct_3y": 34.8,
+      "n_3y": 158
      },
      {
       "label": "Non-commercial (legacy), net",
-      "value": 17843,
-      "pct_3y": 36.9,
-      "n_3y": 157
+      "value": 18230,
+      "pct_3y": 38.0,
+      "n_3y": 158
      }
     ],
-    "open_interest": 78718
+    "open_interest": 82993
    },
    "markets": [
     {
@@ -2178,8 +2178,8 @@
      "source": "CFTC Commitments of Traders",
      "source_id": "CFTC contract 095741: TFF gpe5-46if + legacy 6dca-aqww",
      "source_url": "https://publicreporting.cftc.gov/resource/gpe5-46if.json",
-     "as_of": "2026-12-14",
-     "fetched_at": "2026-12-18T01:31:47Z",
+     "as_of": "2026-12-16",
+     "fetched_at": "2026-12-18T23:53:45Z",
      "frequency": "weekly (Tuesday positions, released Friday)",
      "series": "mx.cot.mxn",
      "evidence": {
@@ -2187,28 +2187,28 @@
       "reason": "Crowd lab test (e): leveraged funds (the gauge as shown): fit effect not significant (fit diff +0.16 sd, p=0.0942; hold-out diff +0.05 sd, p=0.3659). Legacy non-commercial (robustness): fit effect not significant (fit diff +0.04 sd, p=0.2861; hold-out diff +0.09 sd, p=0.2975)"
      }
     },
-    "as_of": "2026-12-14",
+    "as_of": "2026-12-16",
     "rows": [
      {
       "label": "Leveraged funds, net",
-      "value": 52756,
-      "pct_3y": 67.5,
-      "n_3y": 157
+      "value": 13509,
+      "pct_3y": 31.6,
+      "n_3y": 158
      },
      {
       "label": "Asset managers, net",
-      "value": -33883,
-      "pct_3y": 4.5,
-      "n_3y": 157
+      "value": -35147,
+      "pct_3y": 4.4,
+      "n_3y": 158
      },
      {
       "label": "Non-commercial (legacy), net",
-      "value": 27197,
-      "pct_3y": 20.4,
-      "n_3y": 157
+      "value": -25039,
+      "pct_3y": 0.6,
+      "n_3y": 158
      }
     ],
-    "open_interest": 353686
+    "open_interest": 158479
    },
    "markets": [
     {
@@ -2854,8 +2854,8 @@
     "country": "GLOBAL",
     "error": null,
     "fallback_for": null,
-    "last_attempt": "2026-12-18T01:31:44Z",
-    "last_success": "2026-12-18T01:31:44Z",
+    "last_attempt": "2026-12-18T23:53:44Z",
+    "last_success": "2026-12-18T23:53:44Z",
     "n_series": 3,
     "name": "CFTC Commitments of Traders (BRL, MXN, ZAR)",
     "note": null,
@@ -3262,7 +3262,7 @@
     "state": "ok"
    }
   },
-  "updated_at": "2026-12-18T01:43:21Z"
+  "updated_at": "2026-12-18T23:53:46Z"
  },
  "series_index": [
   "br.cot.brl",
