@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T02:36:43Z",
+ "generated_at": "2026-12-18T01:43:23Z",
  "tiles": [
   {
    "key": "usdbrl",
@@ -10,21 +10,21 @@
    "series_candidates": [
     "br.usdbrl.ptax"
    ],
-   "level": 5.7691,
-   "as_of": "2026-12-16",
-   "chg_1w": 1.474,
-   "chg_1m": 0.64,
-   "chg_1w_from": "2026-12-09",
-   "chg_1m_from": "2026-11-16",
-   "z_1y": 2.46,
+   "level": 5.7256,
+   "as_of": "2026-12-17",
+   "chg_1w": -0.153,
+   "chg_1m": -1.029,
+   "chg_1w_from": "2026-12-10",
+   "chg_1m_from": "2026-11-17",
+   "z_1y": 2.25,
    "n_1y": 249,
    "unit": "BRL per USD",
    "meta": {
     "source": "BCB SGS",
     "source_id": "SGS 1",
     "source_url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados?formato=json",
-    "as_of": "2026-12-16",
-    "fetched_at": "2026-12-17T02:28:11Z",
+    "as_of": "2026-12-17",
+    "fetched_at": "2026-12-18T01:30:04Z",
     "frequency": "daily",
     "series": "br.usdbrl.ptax",
     "evidence": {
@@ -43,21 +43,21 @@
    "series_candidates": [
     "mx.usdmxn.fix"
    ],
-   "level": 19.966,
-   "as_of": "2026-12-16",
-   "chg_1w": 1.048,
-   "chg_1m": 7.619,
-   "chg_1w_from": "2026-12-09",
-   "chg_1m_from": "2026-11-13",
-   "z_1y": 3.06,
+   "level": 19.9257,
+   "as_of": "2026-12-17",
+   "chg_1w": 0.279,
+   "chg_1m": 7.895,
+   "chg_1w_from": "2026-12-10",
+   "chg_1m_from": "2026-11-17",
+   "z_1y": 2.94,
    "n_1y": 251,
    "unit": "MXN per USD",
    "meta": {
     "source": "Banxico SIE (public chart data)",
     "source_id": "SIE SF43718",
     "source_url": "https://www.banxico.org.mx/SieInternet/consultaSerieGrafica.do?s=SF43718,CF300,1",
-    "as_of": "2026-12-16",
-    "fetched_at": "2026-12-17T02:29:32Z",
+    "as_of": "2026-12-17",
+    "fetched_at": "2026-12-18T01:31:07Z",
     "frequency": "daily",
     "series": "mx.usdmxn.fix",
     "evidence": {
@@ -95,7 +95,7 @@
     "source_id": "FRED DEXUSEU",
     "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=DEXUSEU",
     "as_of": "2026-12-11",
-    "fetched_at": "2026-12-17T02:30:14Z",
+    "fetched_at": "2026-12-18T01:31:40Z",
     "frequency": "daily",
     "series": "eu.eurusd",
     "evidence": {
@@ -116,11 +116,11 @@
     "br.di.f27.proxy"
    ],
    "level": 13.6,
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "chg_1w": 1.0,
    "chg_1m": -1.0,
-   "chg_1w_from": "2026-12-08",
-   "chg_1m_from": "2026-11-13",
+   "chg_1w_from": "2026-12-09",
+   "chg_1m_from": "2026-11-16",
    "z_1y": -0.38,
    "n_1y": 247,
    "unit": "% p.a. (252)",
@@ -129,8 +129,8 @@
     "source": "Tesouro Direto (Tesouro Transparente)",
     "source_id": "PrecoTaxaTesouroDireto.csv: Tesouro Prefixado 2027-01-01, mid of Taxa Compra/Venda Manha",
     "source_url": "https://www.tesourotransparente.gov.br/ckan/dataset/df56aa42-484a-4a59-8184-7676580c81e3/resource/796d2059-14e9-44e3-80c9-2d9e30b405c1/download/PrecoTaxaTesouroDireto.csv",
-    "as_of": "2026-12-15",
-    "fetched_at": "2026-12-17T02:28:57Z",
+    "as_of": "2026-12-16",
+    "fetched_at": "2026-12-18T01:30:30Z",
     "frequency": "daily",
     "series": "br.di.f27.proxy",
     "evidence": {
@@ -155,13 +155,13 @@
     "br.di.f29",
     "br.di.f29.proxy"
    ],
-   "level": 13.8,
-   "as_of": "2026-12-15",
-   "chg_1w": -38.0,
-   "chg_1m": -111.0,
-   "chg_1w_from": "2026-12-08",
-   "chg_1m_from": "2026-11-13",
-   "z_1y": -0.04,
+   "level": 13.77,
+   "as_of": "2026-12-16",
+   "chg_1w": -26.0,
+   "chg_1m": -104.0,
+   "chg_1w_from": "2026-12-09",
+   "chg_1m_from": "2026-11-16",
+   "z_1y": -0.09,
    "n_1y": 247,
    "unit": "% p.a. (252)",
    "proxy": true,
@@ -169,8 +169,8 @@
     "source": "Tesouro Direto (Tesouro Transparente)",
     "source_id": "PrecoTaxaTesouroDireto.csv: Tesouro Prefixado 2029-01-01, mid of Taxa Compra/Venda Manha",
     "source_url": "https://www.tesourotransparente.gov.br/ckan/dataset/df56aa42-484a-4a59-8184-7676580c81e3/resource/796d2059-14e9-44e3-80c9-2d9e30b405c1/download/PrecoTaxaTesouroDireto.csv",
-    "as_of": "2026-12-15",
-    "fetched_at": "2026-12-17T02:28:57Z",
+    "as_of": "2026-12-16",
+    "fetched_at": "2026-12-18T01:30:30Z",
     "frequency": "daily",
     "series": "br.di.f29.proxy",
     "evidence": {
@@ -195,13 +195,13 @@
     "br.di.f31",
     "br.di.f31.proxy"
    ],
-   "level": 14.13,
-   "as_of": "2026-12-15",
-   "chg_1w": -43.0,
-   "chg_1m": -114.0,
-   "chg_1w_from": "2026-12-08",
-   "chg_1m_from": "2026-11-13",
-   "z_1y": 0.1,
+   "level": 14.09,
+   "as_of": "2026-12-16",
+   "chg_1w": -30.0,
+   "chg_1m": -109.0,
+   "chg_1w_from": "2026-12-09",
+   "chg_1m_from": "2026-11-16",
+   "z_1y": 0.04,
    "n_1y": 247,
    "unit": "% p.a. (252)",
    "proxy": true,
@@ -209,8 +209,8 @@
     "source": "Tesouro Direto (Tesouro Transparente)",
     "source_id": "PrecoTaxaTesouroDireto.csv: Tesouro Prefixado 2031-01-01, mid of Taxa Compra/Venda Manha",
     "source_url": "https://www.tesourotransparente.gov.br/ckan/dataset/df56aa42-484a-4a59-8184-7676580c81e3/resource/796d2059-14e9-44e3-80c9-2d9e30b405c1/download/PrecoTaxaTesouroDireto.csv",
-    "as_of": "2026-12-15",
-    "fetched_at": "2026-12-17T02:28:57Z",
+    "as_of": "2026-12-16",
+    "fetched_at": "2026-12-18T01:30:30Z",
     "frequency": "daily",
     "series": "br.di.f31.proxy",
     "evidence": {
@@ -234,21 +234,21 @@
    "series_candidates": [
     "br.td.pre_longest"
    ],
-   "level": 14.4,
-   "as_of": "2026-12-15",
-   "chg_1w": -34.0,
-   "chg_1m": -96.0,
-   "chg_1w_from": "2026-12-08",
-   "chg_1m_from": "2026-11-13",
-   "z_1y": 0.34,
+   "level": 14.38,
+   "as_of": "2026-12-16",
+   "chg_1w": -18.0,
+   "chg_1m": -89.0,
+   "chg_1w_from": "2026-12-09",
+   "chg_1m_from": "2026-11-16",
+   "z_1y": 0.3,
    "n_1y": 247,
    "unit": "% p.a.",
    "meta": {
     "source": "Tesouro Direto (Tesouro Transparente)",
     "source_id": "PrecoTaxaTesouroDireto.csv: Tesouro Prefixado / Tesouro Prefixado com Juros Semestrais, longest maturity, mid of Taxa Compra/Venda Manha",
     "source_url": "https://www.tesourotransparente.gov.br/ckan/dataset/df56aa42-484a-4a59-8184-7676580c81e3/resource/796d2059-14e9-44e3-80c9-2d9e30b405c1/download/PrecoTaxaTesouroDireto.csv",
-    "as_of": "2026-12-15",
-    "fetched_at": "2026-12-17T02:28:57Z",
+    "as_of": "2026-12-16",
+    "fetched_at": "2026-12-18T01:30:30Z",
     "frequency": "daily",
     "series": "br.td.pre_longest",
     "evidence": {
@@ -282,7 +282,7 @@
     "source_id": "IRS.M.FR minus IRS.M.DE (L40.CI.0000.EUR.N.Z)",
     "source_url": "https://data-api.ecb.europa.eu/service/data/IRS/M.FR+DE+IT+ES.L.L40.CI.0000.EUR.N.Z",
     "as_of": "2026-11-01",
-    "fetched_at": "2026-12-17T02:29:55Z",
+    "fetched_at": "2026-12-18T01:31:28Z",
     "frequency": "monthly",
     "series": "fr.spread.oat_bund.ecb_m",
     "evidence": {
@@ -306,21 +306,21 @@
    "series_candidates": [
     "us.ust10y"
    ],
-   "level": 4.84,
-   "as_of": "2026-12-15",
-   "chg_1w": -17.0,
-   "chg_1m": -31.0,
-   "chg_1w_from": "2026-12-08",
-   "chg_1m_from": "2026-11-13",
-   "z_1y": 0.8,
+   "level": 4.9,
+   "as_of": "2026-12-16",
+   "chg_1w": -2.0,
+   "chg_1m": -22.0,
+   "chg_1w_from": "2026-12-09",
+   "chg_1m_from": "2026-11-16",
+   "z_1y": 0.96,
    "n_1y": 250,
    "unit": "%",
    "meta": {
     "source": "FRED API",
     "source_id": "FRED DGS10",
     "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=DGS10",
-    "as_of": "2026-12-15",
-    "fetched_at": "2026-12-17T02:30:07Z",
+    "as_of": "2026-12-16",
+    "fetched_at": "2026-12-18T01:31:38Z",
     "frequency": "daily",
     "series": "us.ust10y",
     "evidence": {
@@ -354,7 +354,7 @@
     "source_id": "SIE SF44071",
     "source_url": "https://www.banxico.org.mx/SieInternet/consultaSerieGrafica.do?s=SF44071,CF300,1",
     "as_of": "2026-12-17",
-    "fetched_at": "2026-12-17T02:29:33Z",
+    "fetched_at": "2026-12-18T01:31:08Z",
     "frequency": "per auction",
     "series": "mx.mbono10y.auction",
     "evidence": {
@@ -372,73 +372,73 @@
  ],
  "next_catalysts": [
   {
-   "date": "2026-12-17",
+   "date": "2027-01-05",
    "country": "BR",
-   "type": "fiscal",
-   "title": "2027 budget (PLOA) vote in Congress",
+   "type": "politics",
+   "title": "Presidential inauguration (5 Jan, not 1 Jan)",
    "importance": 3,
-   "status": "estimated",
-   "source": "https://www.congressonacional.leg.br/materias/pesquisa/-/materia/",
-   "query": "Brazil budget Congress",
-   "note": "Joint session usually votes the budget in the week before the 22 Dec recess; date not yet scheduled.",
+   "status": "confirmed",
+   "source": "https://www12.senado.leg.br/radio/1/noticia/2026/01/05/posse-presidencial-em-2027-sera-em-5-de-janeiro-e-governadores-tomam-posse-no-dia-6",
+   "query": "Brazil president inauguration",
+   "note": "Constitutional Amendment 111/2021 moved the start of the presidential term to 5 January from the 2026 election on (governors 6 Jan; Congress 1 Feb). The outgoing term runs until then.",
    "origin": "manual",
-   "id": "2026-12-17-br-2027-budget-ploa-vote-in-congress",
+   "id": "2027-01-05-br-presidential-inauguration-5-jan-not-1-jan",
    "attention": {
-    "score": 2.929,
-    "share_30d": 0.000252991869033475,
-    "share_12m": 8.637497326447259e-05,
-    "as_of": "2026-12-08",
+    "score": 0.952,
+    "share_30d": 2.5913832803950748e-05,
+    "share_12m": 2.7216989160827986e-05,
+    "as_of": "2026-12-18",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
-    "query": "Brazil budget Congress"
+    "query": "Brazil president inauguration"
    },
    "under_attended": false
   },
   {
-   "date": "2026-12-17",
-   "country": "GLOBAL",
-   "type": "rates",
-   "title": "ECB monetary policy decision",
-   "importance": 3,
-   "status": "confirmed",
-   "source": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
-   "query": "\"European Central Bank\" \"interest rates\"",
-   "note": "Day 2 of the meeting, press conference follows.",
-   "origin": "ecb:scraped",
-   "id": "2026-12-17-global-ecb-monetary-policy-decision",
+   "date": "2027-01-15",
+   "country": "MX",
+   "type": "election",
+   "title": "Midterms: candidate registration and precampaigns (January)",
+   "importance": 2,
+   "status": "estimated",
+   "source": "https://www.ine.mx/",
+   "query": "Mexico \"midterm elections\"",
+   "note": "Month from the INE electoral calendar as expected; exact dates to confirm.",
+   "origin": "manual",
+   "id": "2027-01-15-mx-midterms-candidate-registration-and-precampaigns",
    "attention": {
-    "score": 0.788,
-    "share_30d": 0.00020021764399449031,
-    "share_12m": 0.00025419606397741683,
+    "score": 1.672,
+    "share_30d": 0.00019465604277242113,
+    "share_12m": 0.00011642531075667355,
     "as_of": "2026-12-16",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
-    "query": "\"European Central Bank\" \"interest rates\""
+    "query": "Mexico \"midterm elections\""
    },
    "under_attended": false
   },
   {
-   "date": "2026-12-17",
-   "country": "MX",
+   "date": "2027-01-27",
+   "country": "BR",
    "type": "rates",
-   "title": "Banxico monetary policy decision",
+   "title": "Copom decision (26-27 Jan)",
    "importance": 3,
    "status": "confirmed",
-   "source": "https://www.banxico.org.mx/publicaciones-y-prensa/anuncios-de-las-decisiones-de-politica-monetaria/",
-   "query": "Banxico \"interest rate\"",
-   "note": "",
+   "source": "https://www.bcb.gov.br/en/monetarypolicy/copomcalendar",
+   "query": "(Copom OR \"Selic rate\")",
+   "note": "2027 calendar published by the BCB on 23 Jun 2026 (as reported; the BCB page is not machine-readable from the build).",
    "origin": "manual",
-   "id": "2026-12-17-mx-banxico-monetary-policy-decision",
+   "id": "2027-01-27-br-copom-decision-26-27-jan",
    "attention": {
-    "score": 2.326,
-    "share_30d": 4.743901211851128e-05,
-    "share_12m": 2.0399353962130144e-05,
-    "as_of": "2026-12-03",
+    "score": 0.986,
+    "share_30d": 9.447164729731029e-05,
+    "share_12m": 9.580109136248634e-05,
+    "as_of": "2026-12-08",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
-    "query": "Banxico \"interest rate\""
+    "query": "(Copom OR \"Selic rate\")"
    },
    "under_attended": false,
    "base_rate": {
-    "text": "Banxico changed the rate at 15 of its last 24 scheduled decisions (15 cuts, 0 hikes) since 2023-11-09; last: target for the overnight interbank interest rate (Tasa de Interés Interbancaria a 1 día): hold 0.0bp to 6.5% on 2026-09-24 (em-macro)",
-    "changed": 15,
+    "text": "Copom changed the rate at 17 of its last 24 scheduled decisions (10 cuts, 7 hikes) since 2023-11-01; last: Selic target: cut -25.0bp to 13.75% on 2026-09-16 (em-macro)",
+    "changed": 17,
     "of": 24
    }
   }
@@ -459,7 +459,7 @@
       "source_id": "IRS.M.FR minus IRS.M.DE (L40.CI.0000.EUR.N.Z)",
       "source_url": "https://data-api.ecb.europa.eu/service/data/IRS/M.FR+DE+IT+ES.L.L40.CI.0000.EUR.N.Z",
       "as_of": "2026-11-01",
-      "fetched_at": "2026-12-17T02:29:55Z",
+      "fetched_at": "2026-12-18T01:31:28Z",
       "frequency": "monthly",
       "series": "fr.spread.oat_bund.ecb_m",
       "evidence": {
@@ -485,7 +485,7 @@
       "source_id": "IRS.M.FR.L.L40.CI.0000.EUR.N.Z",
       "source_url": "https://data-api.ecb.europa.eu/service/data/IRS/M.FR+DE+IT+ES.L.L40.CI.0000.EUR.N.Z",
       "as_of": "2026-11-01",
-      "fetched_at": "2026-12-17T02:29:55Z",
+      "fetched_at": "2026-12-18T01:31:28Z",
       "frequency": "monthly",
       "series": "fr.oat10y.ecb_m",
       "evidence": {
@@ -510,8 +510,8 @@
       "source": "Deutsche Bundesbank",
       "source_id": "BBSIS.D.I.ZAR.ZI.EUR.S1311.B.A604.R10XX.R.A.A._Z._Z.A",
       "source_url": "https://api.statistiken.bundesbank.de/rest/download/BBSIS/D.I.ZAR.ZI.EUR.S1311.B.A604.R10XX.R.A.A._Z._Z.A",
-      "as_of": "2026-12-16",
-      "fetched_at": "2026-12-17T02:29:57Z",
+      "as_of": "2026-12-17",
+      "fetched_at": "2026-12-18T01:31:29Z",
       "frequency": "daily",
       "series": "de.bund10y",
       "evidence": {
@@ -532,7 +532,7 @@
       "source_id": "FRED DEXUSEU",
       "source_url": "https://api.stlouisfed.org/fred/series/observations?series_id=DEXUSEU",
       "as_of": "2026-12-11",
-      "fetched_at": "2026-12-17T02:30:14Z",
+      "fetched_at": "2026-12-18T01:31:40Z",
       "frequency": "daily",
       "series": "eu.eurusd",
       "evidence": {
@@ -684,14 +684,14 @@
     {
      "venue": "Kalshi",
      "question": "Next French presidential election winner?: Marine Le Pen",
-     "prob": 0.45,
-     "volume": 908322.67,
+     "prob": 0.46,
+     "volume": 937421.11,
      "end_date": "2028-05-30",
      "url": "https://kalshi.com/markets/kxfrenchpres",
      "meta": {
       "source": "Kalshi trade API",
       "source_id": "KXFRENCHPRES-27-MLEP",
-      "as_of": "2026-12-17T02:30:43Z",
+      "as_of": "2026-12-18T01:32:10Z",
       "evidence": {
        "badge": "tested_no_lead",
        "reason": "As Polymarket: election-odds lead tests in em-macro §7 found no supported lead."
@@ -702,13 +702,13 @@
      "venue": "Kalshi",
      "question": "Next French presidential election winner?: David Lisnard",
      "prob": 0.35,
-     "volume": 889230.28,
+     "volume": 894346.51,
      "end_date": "2028-05-30",
      "url": "https://kalshi.com/markets/kxfrenchpres",
      "meta": {
       "source": "Kalshi trade API",
       "source_id": "KXFRENCHPRES-27-DLIS",
-      "as_of": "2026-12-17T02:30:43Z",
+      "as_of": "2026-12-18T01:32:10Z",
       "evidence": {
        "badge": "tested_no_lead",
        "reason": "As Polymarket: election-odds lead tests in em-macro §7 found no supported lead."
@@ -725,7 +725,7 @@
      "meta": {
       "source": "Kalshi trade API",
       "source_id": "KXFRENCHPRES-27-GDAR",
-      "as_of": "2026-12-17T02:30:43Z",
+      "as_of": "2026-12-18T01:32:10Z",
       "evidence": {
        "badge": "tested_no_lead",
        "reason": "As Polymarket: election-odds lead tests in em-macro §7 found no supported lead."
@@ -742,7 +742,7 @@
      "meta": {
       "source": "Kalshi trade API",
       "source_id": "KXFRENCHPRES-27-MPAN",
-      "as_of": "2026-12-17T02:30:43Z",
+      "as_of": "2026-12-18T01:32:10Z",
       "evidence": {
        "badge": "tested_no_lead",
        "reason": "As Polymarket: election-odds lead tests in em-macro §7 found no supported lead."
@@ -759,7 +759,7 @@
      "meta": {
       "source": "Kalshi trade API",
       "source_id": "KXFRENCHPRES-27-FRUF",
-      "as_of": "2026-12-17T02:30:43Z",
+      "as_of": "2026-12-18T01:32:10Z",
       "evidence": {
        "badge": "tested_no_lead",
        "reason": "As Polymarket: election-odds lead tests in em-macro §7 found no supported lead."
@@ -776,7 +776,7 @@
      "meta": {
       "source": "Kalshi trade API",
       "source_id": "KXFRENCHPRES-27-FBAY",
-      "as_of": "2026-12-17T02:30:43Z",
+      "as_of": "2026-12-18T01:32:10Z",
       "evidence": {
        "badge": "tested_no_lead",
        "reason": "As Polymarket: election-odds lead tests in em-macro §7 found no supported lead."
@@ -924,8 +924,8 @@
       "source": "BCB SGS",
       "source_id": "SGS 1",
       "source_url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados?formato=json",
-      "as_of": "2026-12-16",
-      "fetched_at": "2026-12-17T02:28:11Z",
+      "as_of": "2026-12-17",
+      "fetched_at": "2026-12-18T01:30:04Z",
       "frequency": "daily",
       "series": "br.usdbrl.ptax",
       "evidence": {
@@ -945,8 +945,8 @@
       "source": "Tesouro Direto (Tesouro Transparente)",
       "source_id": "PrecoTaxaTesouroDireto.csv: Tesouro Prefixado 2027-01-01, mid of Taxa Compra/Venda Manha",
       "source_url": "https://www.tesourotransparente.gov.br/ckan/dataset/df56aa42-484a-4a59-8184-7676580c81e3/resource/796d2059-14e9-44e3-80c9-2d9e30b405c1/download/PrecoTaxaTesouroDireto.csv",
-      "as_of": "2026-12-15",
-      "fetched_at": "2026-12-17T02:28:57Z",
+      "as_of": "2026-12-16",
+      "fetched_at": "2026-12-18T01:30:30Z",
       "frequency": "daily",
       "series": "br.di.f27.proxy",
       "evidence": {
@@ -971,8 +971,8 @@
       "source": "Tesouro Direto (Tesouro Transparente)",
       "source_id": "PrecoTaxaTesouroDireto.csv: Tesouro Prefixado 2029-01-01, mid of Taxa Compra/Venda Manha",
       "source_url": "https://www.tesourotransparente.gov.br/ckan/dataset/df56aa42-484a-4a59-8184-7676580c81e3/resource/796d2059-14e9-44e3-80c9-2d9e30b405c1/download/PrecoTaxaTesouroDireto.csv",
-      "as_of": "2026-12-15",
-      "fetched_at": "2026-12-17T02:28:57Z",
+      "as_of": "2026-12-16",
+      "fetched_at": "2026-12-18T01:30:30Z",
       "frequency": "daily",
       "series": "br.di.f29.proxy",
       "evidence": {
@@ -997,8 +997,8 @@
       "source": "Tesouro Direto (Tesouro Transparente)",
       "source_id": "PrecoTaxaTesouroDireto.csv: Tesouro Prefixado 2031-01-01, mid of Taxa Compra/Venda Manha",
       "source_url": "https://www.tesourotransparente.gov.br/ckan/dataset/df56aa42-484a-4a59-8184-7676580c81e3/resource/796d2059-14e9-44e3-80c9-2d9e30b405c1/download/PrecoTaxaTesouroDireto.csv",
-      "as_of": "2026-12-15",
-      "fetched_at": "2026-12-17T02:28:57Z",
+      "as_of": "2026-12-16",
+      "fetched_at": "2026-12-18T01:30:30Z",
       "frequency": "daily",
       "series": "br.di.f31.proxy",
       "evidence": {
@@ -1023,8 +1023,8 @@
       "source": "Tesouro Direto (Tesouro Transparente)",
       "source_id": "PrecoTaxaTesouroDireto.csv: Tesouro Prefixado / Tesouro Prefixado com Juros Semestrais, longest maturity, mid of Taxa Compra/Venda Manha",
       "source_url": "https://www.tesourotransparente.gov.br/ckan/dataset/df56aa42-484a-4a59-8184-7676580c81e3/resource/796d2059-14e9-44e3-80c9-2d9e30b405c1/download/PrecoTaxaTesouroDireto.csv",
-      "as_of": "2026-12-15",
-      "fetched_at": "2026-12-17T02:28:57Z",
+      "as_of": "2026-12-16",
+      "fetched_at": "2026-12-18T01:30:30Z",
       "frequency": "daily",
       "series": "br.td.pre_longest",
       "evidence": {
@@ -1044,8 +1044,8 @@
       "source": "Tesouro Direto (Tesouro Transparente)",
       "source_id": "PrecoTaxaTesouroDireto.csv: Tesouro IPCA+ / Tesouro IPCA+ com Juros Semestrais, longest maturity, mid of Taxa Compra/Venda Manha",
       "source_url": "https://www.tesourotransparente.gov.br/ckan/dataset/df56aa42-484a-4a59-8184-7676580c81e3/resource/796d2059-14e9-44e3-80c9-2d9e30b405c1/download/PrecoTaxaTesouroDireto.csv",
-      "as_of": "2026-12-15",
-      "fetched_at": "2026-12-17T02:28:57Z",
+      "as_of": "2026-12-16",
+      "fetched_at": "2026-12-18T01:30:30Z",
       "frequency": "daily",
       "series": "br.td.ipca_longest",
       "evidence": {
@@ -1065,8 +1065,8 @@
       "source": "BCB SGS",
       "source_id": "SGS 432",
       "source_url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados?formato=json",
-      "as_of": "2026-12-17",
-      "fetched_at": "2026-12-17T02:28:11Z",
+      "as_of": "2026-12-18",
+      "fetched_at": "2026-12-18T01:30:04Z",
       "frequency": "daily",
       "series": "br.selic.target",
       "evidence": {
@@ -1140,7 +1140,7 @@
       "source_id": "ExpectativasMercadoAnuais/IPCA/baseCalculo=0",
       "source_url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais",
       "as_of": "2026-12-11",
-      "fetched_at": "2026-12-17T02:28:13Z",
+      "fetched_at": "2026-12-18T01:30:06Z",
       "frequency": "daily (business days)",
       "series": "br.focus.ipca",
       "evidence": {
@@ -1178,7 +1178,7 @@
       "source_id": "ExpectativasMercadoAnuais/Selic/baseCalculo=0",
       "source_url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais",
       "as_of": "2026-12-11",
-      "fetched_at": "2026-12-17T02:28:14Z",
+      "fetched_at": "2026-12-18T01:30:07Z",
       "frequency": "daily (business days)",
       "series": "br.focus.selic",
       "evidence": {
@@ -1207,7 +1207,7 @@
       "source_id": "ExpectativasMercadoAnuais/Câmbio/baseCalculo=0",
       "source_url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais",
       "as_of": "2026-12-11",
-      "fetched_at": "2026-12-17T02:28:15Z",
+      "fetched_at": "2026-12-18T01:30:08Z",
       "frequency": "daily (business days)",
       "series": "br.focus.brl",
       "evidence": {
@@ -1245,7 +1245,7 @@
       "source_id": "ExpectativasMercadoAnuais/PIB Total/baseCalculo=0",
       "source_url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais",
       "as_of": "2026-12-11",
-      "fetched_at": "2026-12-17T02:28:16Z",
+      "fetched_at": "2026-12-18T01:30:08Z",
       "frequency": "daily (business days)",
       "series": "br.focus.gdp",
       "evidence": {
@@ -1283,7 +1283,7 @@
       "source_id": "ExpectativasMercadoAnuais/Resultado primário/baseCalculo=0",
       "source_url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais",
       "as_of": "2026-12-11",
-      "fetched_at": "2026-12-17T02:28:16Z",
+      "fetched_at": "2026-12-18T01:30:09Z",
       "frequency": "daily (business days)",
       "series": "br.focus.primary",
       "evidence": {
@@ -1321,7 +1321,7 @@
      "source_id": "CFTC contract 102741: TFF gpe5-46if + legacy 6dca-aqww",
      "source_url": "https://publicreporting.cftc.gov/resource/gpe5-46if.json",
      "as_of": "2026-12-14",
-     "fetched_at": "2026-12-17T02:30:20Z",
+     "fetched_at": "2026-12-18T01:31:46Z",
      "frequency": "weekly (Tuesday positions, released Friday)",
      "series": "br.cot.brl",
      "evidence": {
@@ -1465,7 +1465,7 @@
      "meta": {
       "source": "Kalshi trade API",
       "source_id": "KXBRRATECUT-27JAN01-T7",
-      "as_of": "2026-12-17T02:30:43Z",
+      "as_of": "2026-12-18T01:32:10Z",
       "evidence": {
        "badge": "tested_no_lead",
        "reason": "As Polymarket: election-odds lead tests in em-macro §7 found no supported lead."
@@ -1482,7 +1482,7 @@
      "meta": {
       "source": "Kalshi trade API",
       "source_id": "KXBRRATECUT-27JAN01-E5",
-      "as_of": "2026-12-17T02:30:43Z",
+      "as_of": "2026-12-18T01:32:10Z",
       "evidence": {
        "badge": "tested_no_lead",
        "reason": "As Polymarket: election-odds lead tests in em-macro §7 found no supported lead."
@@ -1499,7 +1499,7 @@
      "meta": {
       "source": "Kalshi trade API",
       "source_id": "KXBRRATECUT-27JAN01-E6",
-      "as_of": "2026-12-17T02:30:43Z",
+      "as_of": "2026-12-18T01:32:10Z",
       "evidence": {
        "badge": "tested_no_lead",
        "reason": "As Polymarket: election-odds lead tests in em-macro §7 found no supported lead."
@@ -1516,7 +1516,7 @@
      "meta": {
       "source": "Kalshi trade API",
       "source_id": "KXFLAVIOBRAZIL-26NOV02-DEC01",
-      "as_of": "2026-12-17T02:30:43Z",
+      "as_of": "2026-12-18T01:32:10Z",
       "evidence": {
        "badge": "tested_no_lead",
        "reason": "As Polymarket: election-odds lead tests in em-macro §7 found no supported lead."
@@ -1533,7 +1533,7 @@
      "meta": {
       "source": "Kalshi trade API",
       "source_id": "KXDEMORAESOUT-26SEP-27JAN01",
-      "as_of": "2026-12-17T02:30:43Z",
+      "as_of": "2026-12-18T01:32:10Z",
       "evidence": {
        "badge": "tested_no_lead",
        "reason": "As Polymarket: election-odds lead tests in em-macro §7 found no supported lead."
@@ -1550,7 +1550,7 @@
      "meta": {
       "source": "Kalshi trade API",
       "source_id": "KXBRINFHIGH-27JAN01-T5.00",
-      "as_of": "2026-12-17T02:30:43Z",
+      "as_of": "2026-12-18T01:32:10Z",
       "evidence": {
        "badge": "tested_no_lead",
        "reason": "As Polymarket: election-odds lead tests in em-macro §7 found no supported lead."
@@ -1559,28 +1559,6 @@
     }
    ],
    "events": [
-    {
-     "date": "2026-12-17",
-     "country": "BR",
-     "type": "fiscal",
-     "title": "2027 budget (PLOA) vote in Congress",
-     "importance": 3,
-     "status": "estimated",
-     "source": "https://www.congressonacional.leg.br/materias/pesquisa/-/materia/",
-     "query": "Brazil budget Congress",
-     "note": "Joint session usually votes the budget in the week before the 22 Dec recess; date not yet scheduled.",
-     "origin": "manual",
-     "id": "2026-12-17-br-2027-budget-ploa-vote-in-congress",
-     "attention": {
-      "score": 2.929,
-      "share_30d": 0.000252991869033475,
-      "share_12m": 8.637497326447259e-05,
-      "as_of": "2026-12-08",
-      "source": "GDELT DOC 2.0 (timelinevolraw)",
-      "query": "Brazil budget Congress"
-     },
-     "under_attended": false
-    },
     {
      "date": "2026-12-21",
      "country": "BR",
@@ -1594,10 +1572,10 @@
      "origin": "rule:focus",
      "id": "2026-12-21-br-focus-survey-bcb",
      "attention": {
-      "score": 4.917,
-      "share_30d": 1.6684803666207525e-05,
-      "share_12m": 3.3931312146942893e-06,
-      "as_of": "2026-12-16",
+      "score": 4.858,
+      "share_30d": 1.6658892516825483e-05,
+      "share_12m": 3.429486569863044e-06,
+      "as_of": "2026-12-18",
       "source": "GDELT DOC 2.0 (timelinevolraw)",
       "query": "\"Focus survey\" Brazil"
      },
@@ -1616,10 +1594,10 @@
      "origin": "rule:focus",
      "id": "2026-12-28-br-focus-survey-bcb",
      "attention": {
-      "score": 4.917,
-      "share_30d": 1.6684803666207525e-05,
-      "share_12m": 3.3931312146942893e-06,
-      "as_of": "2026-12-16",
+      "score": 4.858,
+      "share_30d": 1.6658892516825483e-05,
+      "share_12m": 3.429486569863044e-06,
+      "as_of": "2026-12-18",
       "source": "GDELT DOC 2.0 (timelinevolraw)",
       "query": "\"Focus survey\" Brazil"
      },
@@ -1638,10 +1616,10 @@
      "origin": "rule:focus",
      "id": "2027-01-04-br-focus-survey-bcb",
      "attention": {
-      "score": 4.917,
-      "share_30d": 1.6684803666207525e-05,
-      "share_12m": 3.3931312146942893e-06,
-      "as_of": "2026-12-16",
+      "score": 4.858,
+      "share_30d": 1.6658892516825483e-05,
+      "share_12m": 3.429486569863044e-06,
+      "as_of": "2026-12-18",
       "source": "GDELT DOC 2.0 (timelinevolraw)",
       "query": "\"Focus survey\" Brazil"
      },
@@ -1660,10 +1638,10 @@
      "origin": "manual",
      "id": "2027-01-05-br-presidential-inauguration-5-jan-not-1-jan",
      "attention": {
-      "score": 0.96,
-      "share_30d": 2.595413903632282e-05,
-      "share_12m": 2.7048790676002704e-05,
-      "as_of": "2026-12-16",
+      "score": 0.952,
+      "share_30d": 2.5913832803950748e-05,
+      "share_12m": 2.7216989160827986e-05,
+      "as_of": "2026-12-18",
       "source": "GDELT DOC 2.0 (timelinevolraw)",
       "query": "Brazil president inauguration"
      },
@@ -1682,10 +1660,10 @@
      "origin": "rule:focus",
      "id": "2027-01-11-br-focus-survey-bcb",
      "attention": {
-      "score": 4.917,
-      "share_30d": 1.6684803666207525e-05,
-      "share_12m": 3.3931312146942893e-06,
-      "as_of": "2026-12-16",
+      "score": 4.858,
+      "share_30d": 1.6658892516825483e-05,
+      "share_12m": 3.429486569863044e-06,
+      "as_of": "2026-12-18",
       "source": "GDELT DOC 2.0 (timelinevolraw)",
       "query": "\"Focus survey\" Brazil"
      },
@@ -1704,10 +1682,10 @@
      "origin": "rule:focus",
      "id": "2027-01-18-br-focus-survey-bcb",
      "attention": {
-      "score": 4.917,
-      "share_30d": 1.6684803666207525e-05,
-      "share_12m": 3.3931312146942893e-06,
-      "as_of": "2026-12-16",
+      "score": 4.858,
+      "share_30d": 1.6658892516825483e-05,
+      "share_12m": 3.429486569863044e-06,
+      "as_of": "2026-12-18",
       "source": "GDELT DOC 2.0 (timelinevolraw)",
       "query": "\"Focus survey\" Brazil"
      },
@@ -1726,10 +1704,10 @@
      "origin": "rule:focus",
      "id": "2027-01-25-br-focus-survey-bcb",
      "attention": {
-      "score": 4.917,
-      "share_30d": 1.6684803666207525e-05,
-      "share_12m": 3.3931312146942893e-06,
-      "as_of": "2026-12-16",
+      "score": 4.858,
+      "share_30d": 1.6658892516825483e-05,
+      "share_12m": 3.429486569863044e-06,
+      "as_of": "2026-12-18",
       "source": "GDELT DOC 2.0 (timelinevolraw)",
       "query": "\"Focus survey\" Brazil"
      },
@@ -1775,10 +1753,10 @@
      "origin": "rule:focus",
      "id": "2027-02-01-br-focus-survey-bcb",
      "attention": {
-      "score": 4.917,
-      "share_30d": 1.6684803666207525e-05,
-      "share_12m": 3.3931312146942893e-06,
-      "as_of": "2026-12-16",
+      "score": 4.858,
+      "share_30d": 1.6658892516825483e-05,
+      "share_12m": 3.429486569863044e-06,
+      "as_of": "2026-12-18",
       "source": "GDELT DOC 2.0 (timelinevolraw)",
       "query": "\"Focus survey\" Brazil"
      },
@@ -1797,10 +1775,10 @@
      "origin": "rule:focus",
      "id": "2027-02-08-br-focus-survey-bcb",
      "attention": {
-      "score": 4.917,
-      "share_30d": 1.6684803666207525e-05,
-      "share_12m": 3.3931312146942893e-06,
-      "as_of": "2026-12-16",
+      "score": 4.858,
+      "share_30d": 1.6658892516825483e-05,
+      "share_12m": 3.429486569863044e-06,
+      "as_of": "2026-12-18",
       "source": "GDELT DOC 2.0 (timelinevolraw)",
       "query": "\"Focus survey\" Brazil"
      },
@@ -1819,10 +1797,32 @@
      "origin": "rule:focus",
      "id": "2027-02-15-br-focus-survey-bcb",
      "attention": {
-      "score": 4.917,
-      "share_30d": 1.6684803666207525e-05,
-      "share_12m": 3.3931312146942893e-06,
-      "as_of": "2026-12-16",
+      "score": 4.858,
+      "share_30d": 1.6658892516825483e-05,
+      "share_12m": 3.429486569863044e-06,
+      "as_of": "2026-12-18",
+      "source": "GDELT DOC 2.0 (timelinevolraw)",
+      "query": "\"Focus survey\" Brazil"
+     },
+     "under_attended": false
+    },
+    {
+     "date": "2027-02-22",
+     "country": "BR",
+     "type": "survey",
+     "title": "Focus survey (BCB)",
+     "importance": 1,
+     "status": "estimated",
+     "source": "https://www.bcb.gov.br/publicacoes/focus",
+     "query": "\"Focus survey\" Brazil",
+     "note": "Published Mondays ~08:25 BRT; moves to the next business day on holidays.",
+     "origin": "rule:focus",
+     "id": "2027-02-22-br-focus-survey-bcb",
+     "attention": {
+      "score": 4.858,
+      "share_30d": 1.6658892516825483e-05,
+      "share_12m": 3.429486569863044e-06,
+      "as_of": "2026-12-18",
       "source": "GDELT DOC 2.0 (timelinevolraw)",
       "query": "\"Focus survey\" Brazil"
      },
@@ -1844,8 +1844,8 @@
       "source": "Banxico SIE (public chart data)",
       "source_id": "SIE SF43718",
       "source_url": "https://www.banxico.org.mx/SieInternet/consultaSerieGrafica.do?s=SF43718,CF300,1",
-      "as_of": "2026-12-16",
-      "fetched_at": "2026-12-17T02:29:32Z",
+      "as_of": "2026-12-17",
+      "fetched_at": "2026-12-18T01:31:07Z",
       "frequency": "daily",
       "series": "mx.usdmxn.fix",
       "evidence": {
@@ -1870,8 +1870,8 @@
       "source": "Banxico SIE (public chart data)",
       "source_id": "SIE SF61745",
       "source_url": "https://www.banxico.org.mx/SieInternet/consultaSerieGrafica.do?s=SF61745,CF300,1",
-      "as_of": "2026-12-17",
-      "fetched_at": "2026-12-17T02:29:32Z",
+      "as_of": "2026-12-18",
+      "fetched_at": "2026-12-18T01:31:07Z",
       "frequency": "daily",
       "series": "mx.policy.target",
       "evidence": {
@@ -1896,8 +1896,8 @@
       "source": "Banxico SIE (public chart data)",
       "source_id": "SIE SF43783",
       "source_url": "https://www.banxico.org.mx/SieInternet/consultaSerieGrafica.do?s=SF43783,CF300,1",
-      "as_of": "2026-12-17",
-      "fetched_at": "2026-12-17T02:29:33Z",
+      "as_of": "2026-12-18",
+      "fetched_at": "2026-12-18T01:31:08Z",
       "frequency": "daily",
       "series": "mx.tiie28",
       "evidence": {
@@ -1923,7 +1923,7 @@
       "source_id": "SIE SF44071",
       "source_url": "https://www.banxico.org.mx/SieInternet/consultaSerieGrafica.do?s=SF44071,CF300,1",
       "as_of": "2026-12-17",
-      "fetched_at": "2026-12-17T02:29:33Z",
+      "fetched_at": "2026-12-18T01:31:08Z",
       "frequency": "per auction",
       "series": "mx.mbono10y.auction",
       "evidence": {
@@ -2007,7 +2007,7 @@
       "source_id": "SIE SR14139, SR14144, SR14142, SR14143, SR14146, SR14151, SR14149, SR14150 (median, sd, min, max for years t and t+1)",
       "source_url": "https://www.banxico.org.mx/SieInternet/consultaSerieGrafica.do?s=SR14139,SR14144,SR14142,SR14143,SR14146,SR14151,SR14149,SR14150,CF300,1",
       "as_of": "2026-12-01",
-      "fetched_at": "2026-12-17T02:29:36Z",
+      "fetched_at": "2026-12-18T01:31:11Z",
       "frequency": "monthly",
       "series": "mx.survey.inflation",
       "evidence": {
@@ -2050,7 +2050,7 @@
       "source_id": "SIE SR14448, SR14453, SR14451, SR14452, SR14455, SR14460, SR14458, SR14459 (median, sd, min, max for years t and t+1)",
       "source_url": "https://www.banxico.org.mx/SieInternet/consultaSerieGrafica.do?s=SR14448,SR14453,SR14451,SR14452,SR14455,SR14460,SR14458,SR14459,CF300,1",
       "as_of": "2026-12-01",
-      "fetched_at": "2026-12-17T02:29:38Z",
+      "fetched_at": "2026-12-18T01:31:13Z",
       "frequency": "monthly",
       "series": "mx.survey.gdp",
       "evidence": {
@@ -2093,7 +2093,7 @@
       "source_id": "SIE SR14770, SR14775, SR14773, SR14774, SR14777, SR14782, SR14780, SR14781 (median, sd, min, max for years t and t+1)",
       "source_url": "https://www.banxico.org.mx/SieInternet/consultaSerieGrafica.do?s=SR14770,SR14775,SR14773,SR14774,SR14777,SR14782,SR14780,SR14781,CF300,1",
       "as_of": "2026-12-01",
-      "fetched_at": "2026-12-17T02:29:40Z",
+      "fetched_at": "2026-12-18T01:31:16Z",
       "frequency": "monthly",
       "series": "mx.survey.usdmxn",
       "evidence": {
@@ -2136,7 +2136,7 @@
       "source_id": "SIE SR14938, SR14943, SR14941, SR14942, SR14945, SR14950, SR14948, SR14949 (median, sd, min, max for years t and t+1)",
       "source_url": "https://www.banxico.org.mx/SieInternet/consultaSerieGrafica.do?s=SR14938,SR14943,SR14941,SR14942,SR14945,SR14950,SR14948,SR14949,CF300,1",
       "as_of": "2026-12-01",
-      "fetched_at": "2026-12-17T02:29:42Z",
+      "fetched_at": "2026-12-18T01:31:18Z",
       "frequency": "monthly",
       "series": "mx.survey.balance",
       "evidence": {
@@ -2179,7 +2179,7 @@
      "source_id": "CFTC contract 095741: TFF gpe5-46if + legacy 6dca-aqww",
      "source_url": "https://publicreporting.cftc.gov/resource/gpe5-46if.json",
      "as_of": "2026-12-14",
-     "fetched_at": "2026-12-17T02:30:20Z",
+     "fetched_at": "2026-12-18T01:31:47Z",
      "frequency": "weekly (Tuesday positions, released Friday)",
      "series": "mx.cot.mxn",
      "evidence": {
@@ -2323,7 +2323,24 @@
      "meta": {
       "source": "Kalshi trade API",
       "source_id": "KXUSMCAOUTCOMES-27-16Y",
-      "as_of": "2026-12-17T02:30:43Z",
+      "as_of": "2026-12-18T01:32:10Z",
+      "evidence": {
+       "badge": "tested_no_lead",
+       "reason": "As Polymarket: election-odds lead tests in em-macro §7 found no supported lead."
+      }
+     }
+    },
+    {
+     "venue": "Kalshi",
+     "question": "Chipotle Mexican Grill credit card spend growth in December 2026: Above 96",
+     "prob": 0.92,
+     "volume": 5714.6,
+     "end_date": "2027-01-31",
+     "url": "https://kalshi.com/markets/kxcmgcc",
+     "meta": {
+      "source": "Kalshi trade API",
+      "source_id": "KXCMGCC-05JAN27B-T96",
+      "as_of": "2026-12-18T01:32:10Z",
       "evidence": {
        "badge": "tested_no_lead",
        "reason": "As Polymarket: election-odds lead tests in em-macro §7 found no supported lead."
@@ -2340,24 +2357,7 @@
      "meta": {
       "source": "Kalshi trade API",
       "source_id": "KXMORENASEATS-27JUN06-AL230",
-      "as_of": "2026-12-17T02:30:43Z",
-      "evidence": {
-       "badge": "tested_no_lead",
-       "reason": "As Polymarket: election-odds lead tests in em-macro §7 found no supported lead."
-      }
-     }
-    },
-    {
-     "venue": "Kalshi",
-     "question": "Chipotle Mexican Grill credit card spend growth in December 2026: Above 96",
-     "prob": 0.86,
-     "volume": 2801.52,
-     "end_date": "2027-01-31",
-     "url": "https://kalshi.com/markets/kxcmgcc",
-     "meta": {
-      "source": "Kalshi trade API",
-      "source_id": "KXCMGCC-05JAN27B-T96",
-      "as_of": "2026-12-17T02:30:43Z",
+      "as_of": "2026-12-18T01:32:10Z",
       "evidence": {
        "badge": "tested_no_lead",
        "reason": "As Polymarket: election-odds lead tests in em-macro §7 found no supported lead."
@@ -2374,7 +2374,7 @@
      "meta": {
       "source": "Kalshi trade API",
       "source_id": "KXUSMCAOUTCOMES-27-USW",
-      "as_of": "2026-12-17T02:30:43Z",
+      "as_of": "2026-12-18T01:32:10Z",
       "evidence": {
        "badge": "tested_no_lead",
        "reason": "As Polymarket: election-odds lead tests in em-macro §7 found no supported lead."
@@ -2391,7 +2391,7 @@
      "meta": {
       "source": "Kalshi trade API",
       "source_id": "KXUSMCAOUTCOMES-27-USMEX",
-      "as_of": "2026-12-17T02:30:43Z",
+      "as_of": "2026-12-18T01:32:10Z",
       "evidence": {
        "badge": "tested_no_lead",
        "reason": "As Polymarket: election-odds lead tests in em-macro §7 found no supported lead."
@@ -2408,7 +2408,7 @@
      "meta": {
       "source": "Kalshi trade API",
       "source_id": "KXUSMCAOUTCOMES-27-AMEND",
-      "as_of": "2026-12-17T02:30:43Z",
+      "as_of": "2026-12-18T01:32:10Z",
       "evidence": {
        "badge": "tested_no_lead",
        "reason": "As Polymarket: election-odds lead tests in em-macro §7 found no supported lead."
@@ -2417,33 +2417,6 @@
     }
    ],
    "events": [
-    {
-     "date": "2026-12-17",
-     "country": "MX",
-     "type": "rates",
-     "title": "Banxico monetary policy decision",
-     "importance": 3,
-     "status": "confirmed",
-     "source": "https://www.banxico.org.mx/publicaciones-y-prensa/anuncios-de-las-decisiones-de-politica-monetaria/",
-     "query": "Banxico \"interest rate\"",
-     "note": "",
-     "origin": "manual",
-     "id": "2026-12-17-mx-banxico-monetary-policy-decision",
-     "attention": {
-      "score": 2.326,
-      "share_30d": 4.743901211851128e-05,
-      "share_12m": 2.0399353962130144e-05,
-      "as_of": "2026-12-03",
-      "source": "GDELT DOC 2.0 (timelinevolraw)",
-      "query": "Banxico \"interest rate\""
-     },
-     "under_attended": false,
-     "base_rate": {
-      "text": "Banxico changed the rate at 15 of its last 24 scheduled decisions (15 cuts, 0 hikes) since 2023-11-09; last: target for the overnight interbank interest rate (Tasa de Interés Interbancaria a 1 día): hold 0.0bp to 6.5% on 2026-09-24 (em-macro)",
-      "changed": 15,
-      "of": 24
-     }
-    },
     {
      "date": "2027-01-01",
      "country": "MX",
@@ -2457,10 +2430,10 @@
      "origin": "rule:banxico_survey",
      "id": "2027-01-01-mx-banxico-survey-of-private-sector-economists",
      "attention": {
-      "score": 0.37,
-      "share_30d": 1.8538670740230585e-06,
-      "share_12m": 5.005470160683774e-06,
-      "as_of": "2026-12-16",
+      "score": 0.381,
+      "share_30d": 1.8509880574250535e-06,
+      "share_12m": 4.864519957252545e-06,
+      "as_of": "2026-12-18",
       "source": "GDELT DOC 2.0 (timelinevolraw)",
       "query": "Banxico survey analysts"
      },
@@ -2516,10 +2489,10 @@
      "origin": "rule:banxico_survey",
      "id": "2027-02-01-mx-banxico-survey-of-private-sector-economists",
      "attention": {
-      "score": 0.37,
-      "share_30d": 1.8538670740230585e-06,
-      "share_12m": 5.005470160683774e-06,
-      "as_of": "2026-12-16",
+      "score": 0.381,
+      "share_30d": 1.8509880574250535e-06,
+      "share_12m": 4.864519957252545e-06,
+      "as_of": "2026-12-18",
       "source": "GDELT DOC 2.0 (timelinevolraw)",
       "query": "Banxico survey analysts"
      },
@@ -2565,10 +2538,10 @@
      "origin": "rule:banxico_survey",
      "id": "2027-03-01-mx-banxico-survey-of-private-sector-economists",
      "attention": {
-      "score": 0.37,
-      "share_30d": 1.8538670740230585e-06,
-      "share_12m": 5.005470160683774e-06,
-      "as_of": "2026-12-16",
+      "score": 0.381,
+      "share_30d": 1.8509880574250535e-06,
+      "share_12m": 4.864519957252545e-06,
+      "as_of": "2026-12-18",
       "source": "GDELT DOC 2.0 (timelinevolraw)",
       "query": "Banxico survey analysts"
      },
@@ -2614,10 +2587,10 @@
      "origin": "rule:banxico_survey",
      "id": "2027-04-01-mx-banxico-survey-of-private-sector-economists",
      "attention": {
-      "score": 0.37,
-      "share_30d": 1.8538670740230585e-06,
-      "share_12m": 5.005470160683774e-06,
-      "as_of": "2026-12-16",
+      "score": 0.381,
+      "share_30d": 1.8509880574250535e-06,
+      "share_12m": 4.864519957252545e-06,
+      "as_of": "2026-12-18",
       "source": "GDELT DOC 2.0 (timelinevolraw)",
       "query": "Banxico survey analysts"
      },
@@ -2658,10 +2631,10 @@
      "origin": "rule:banxico_survey",
      "id": "2027-05-03-mx-banxico-survey-of-private-sector-economists",
      "attention": {
-      "score": 0.37,
-      "share_30d": 1.8538670740230585e-06,
-      "share_12m": 5.005470160683774e-06,
-      "as_of": "2026-12-16",
+      "score": 0.381,
+      "share_30d": 1.8509880574250535e-06,
+      "share_12m": 4.864519957252545e-06,
+      "as_of": "2026-12-18",
       "source": "GDELT DOC 2.0 (timelinevolraw)",
       "query": "Banxico survey analysts"
      },
@@ -2693,6 +2666,28 @@
       "changed": 15,
       "of": 24
      }
+    },
+    {
+     "date": "2027-06-01",
+     "country": "MX",
+     "type": "survey",
+     "title": "Banxico survey of private-sector economists",
+     "importance": 1,
+     "status": "estimated",
+     "source": "https://www.banxico.org.mx/publicaciones-y-prensa/encuestas-sobre-las-expectativas-de-los-especialistas-en-economia-del-sector-privado/",
+     "query": "Banxico survey analysts",
+     "note": "Usually the first business day of the month at 12:00 CDMX; holidays not adjusted.",
+     "origin": "rule:banxico_survey",
+     "id": "2027-06-01-mx-banxico-survey-of-private-sector-economists",
+     "attention": {
+      "score": 0.381,
+      "share_30d": 1.8509880574250535e-06,
+      "share_12m": 4.864519957252545e-06,
+      "as_of": "2026-12-18",
+      "source": "GDELT DOC 2.0 (timelinevolraw)",
+      "query": "Banxico survey analysts"
+     },
+     "under_attended": false
     }
    ]
   }
@@ -2703,7 +2698,7 @@
     "country": "FR",
     "error": "RuntimeError: https://www.aft.gouv.fr/en/frances-credit-ratings: 403 Client Error: Forbidden for url: https://www.aft.gouv.fr/en/frances-credit-ratings | https://www.aft.gouv.fr/fr/notations-souveraines: 403 Client Error: Forbidden for url: https://www.aft.gouv.fr/fr/notations-souveraines (the site shows the hand-maintained table in data/terminal/inputs/france_ratings.yaml)",
     "fallback_for": null,
-    "last_attempt": "2026-12-17T02:29:57Z",
+    "last_attempt": "2026-12-18T01:31:29Z",
     "last_success": "2026-11-07T01:58:12Z",
     "n_series": 1,
     "name": "AFT France credit ratings table",
@@ -2718,9 +2713,9 @@
    },
    "b3_di": {
     "country": "BR",
-    "error": "RuntimeError: B3 unreachable (TxRef1.asp: 404 Client Error: Not Found for url: https://www2.bmf.com.br/pages/portal/bmfbovespa/boletim1/TxRef1.asp?Data=10%2F12%2F2026&Data1=20261210&slcTaxa=PRE)",
+    "error": "RuntimeError: B3 unreachable (TxRef1.asp: 404 Client Error: Not Found for url: https://www2.bmf.com.br/pages/portal/bmfbovespa/boletim1/TxRef1.asp?Data=11%2F12%2F2026&Data1=20261211&slcTaxa=PRE)",
     "fallback_for": null,
-    "last_attempt": "2026-12-17T02:28:57Z",
+    "last_attempt": "2026-12-18T01:30:30Z",
     "name": "B3 DI x pré reference rates",
     "note": null,
     "release": "daily after B3 close",
@@ -2732,7 +2727,7 @@
     "country": "MX",
     "error": "HTTPError: 413 Client Error: Request Entity Too Large for url: https://www.banxico.org.mx/SieAPIRest/service/v1/series/SR14659,SR14664,SR14662,SR14663,SR14666,SR14671,SR14669,SR14670,SR14673,SR14678,SR14676,SR14677,SR14680,SR14685,SR14683,SR14684,SR14687,SR14692,SR14690,SR14691,SR14694,SR14699,SR14697,SR14698,SR14701,SR14706,SR14704,SR14705,SR14708,SR14713,SR14711,SR14712/datos",
     "fallback_for": null,
-    "last_attempt": "2026-12-17T02:29:03Z",
+    "last_attempt": "2026-12-18T01:30:38Z",
     "last_success": "2026-10-30T04:17:37Z",
     "n_series": 9,
     "name": "Banxico SIE API",
@@ -2757,8 +2752,8 @@
     "country": "MX",
     "error": null,
     "fallback_for": "banxico_api",
-    "last_attempt": "2026-12-17T02:29:31Z",
-    "last_success": "2026-12-17T02:29:31Z",
+    "last_attempt": "2026-12-18T01:31:06Z",
+    "last_success": "2026-12-18T01:31:06Z",
     "n_series": 9,
     "name": "Banxico SIE public chart data (fallback)",
     "note": null,
@@ -2782,8 +2777,8 @@
     "country": "BR",
     "error": null,
     "fallback_for": null,
-    "last_attempt": "2026-12-17T02:28:13Z",
-    "last_success": "2026-12-17T02:28:13Z",
+    "last_attempt": "2026-12-18T01:30:06Z",
+    "last_success": "2026-12-18T01:30:06Z",
     "n_series": 8,
     "name": "BCB Focus survey (Olinda)",
     "note": null,
@@ -2806,8 +2801,8 @@
     "country": "BR",
     "error": null,
     "fallback_for": null,
-    "last_attempt": "2026-12-17T02:28:10Z",
-    "last_success": "2026-12-17T02:28:10Z",
+    "last_attempt": "2026-12-18T01:30:03Z",
+    "last_success": "2026-12-18T01:30:03Z",
     "n_series": 4,
     "name": "BCB SGS (Selic, PTAX, IPCA)",
     "note": null,
@@ -2826,8 +2821,8 @@
     "country": "DE",
     "error": null,
     "fallback_for": null,
-    "last_attempt": "2026-12-17T02:29:55Z",
-    "last_success": "2026-12-17T02:29:55Z",
+    "last_attempt": "2026-12-18T01:31:28Z",
+    "last_success": "2026-12-18T01:31:28Z",
     "n_series": 1,
     "name": "Bundesbank daily Bund 10y",
     "note": null,
@@ -2841,11 +2836,11 @@
    },
    "calendar": {
     "country": "GLOBAL",
-    "error": "GDELT attention not refreshed today (GDELT kept returning its rate-limit notice); showing the last values.",
+    "error": "GDELT attention refresh stopped at its 9-minute budget; remaining queries keep their last values.",
     "fallback_for": null,
-    "last_attempt": "2026-12-17T02:36:41Z",
-    "last_success": "2026-12-16T10:05:52Z",
-    "n_series": 110,
+    "last_attempt": "2026-12-18T01:43:21Z",
+    "last_success": "2026-12-18T01:43:21Z",
+    "n_series": 107,
     "name": "Catalyst calendar (events.yaml, Fed, ECB, em-macro, GDELT)",
     "release": "daily",
     "secret": null,
@@ -2853,14 +2848,14 @@
      "calendar.json",
      "attention.json"
     ],
-    "state": "error"
+    "state": "partial"
    },
    "cftc": {
     "country": "GLOBAL",
     "error": null,
     "fallback_for": null,
-    "last_attempt": "2026-12-17T02:30:19Z",
-    "last_success": "2026-12-17T02:30:19Z",
+    "last_attempt": "2026-12-18T01:31:44Z",
+    "last_success": "2026-12-18T01:31:44Z",
     "n_series": 3,
     "name": "CFTC Commitments of Traders (BRL, MXN, ZAR)",
     "note": null,
@@ -2878,8 +2873,8 @@
     "country": "FR",
     "error": null,
     "fallback_for": null,
-    "last_attempt": "2026-12-17T02:29:52Z",
-    "last_success": "2026-12-17T02:29:52Z",
+    "last_attempt": "2026-12-18T01:31:27Z",
+    "last_success": "2026-12-18T01:31:27Z",
     "n_series": 5,
     "name": "ECB monthly long-term rates (FR, DE, IT, ES)",
     "note": null,
@@ -2899,8 +2894,8 @@
     "country": "US",
     "error": null,
     "fallback_for": null,
-    "last_attempt": "2026-12-17T02:30:17Z",
-    "last_success": "2026-12-17T02:30:17Z",
+    "last_attempt": "2026-12-18T01:31:43Z",
+    "last_success": "2026-12-18T01:31:43Z",
     "n_series": 1,
     "name": "Federal Reserve FOMC meeting calendar",
     "note": null,
@@ -2916,8 +2911,8 @@
     "country": "FR",
     "error": null,
     "fallback_for": null,
-    "last_attempt": "2026-12-17T02:29:58Z",
-    "last_success": "2026-12-17T02:29:58Z",
+    "last_attempt": "2026-12-18T01:31:31Z",
+    "last_success": "2026-12-18T01:31:31Z",
     "n_series": 10,
     "name": "IMF, OECD and European Commission forecasts for France",
     "note": null,
@@ -2942,8 +2937,8 @@
     "country": "US",
     "error": null,
     "fallback_for": null,
-    "last_attempt": "2026-12-17T02:30:05Z",
-    "last_success": "2026-12-17T02:30:05Z",
+    "last_attempt": "2026-12-18T01:31:37Z",
+    "last_success": "2026-12-18T01:31:37Z",
     "n_series": 13,
     "name": "FRED API (US rates, real yield, dollar, EUR/USD, VIX, Brent, iron ore, soy, Fed/ECB rates)",
     "note": null,
@@ -2971,7 +2966,7 @@
     "country": "US",
     "error": null,
     "fallback_for": "fred_api",
-    "last_attempt": "2026-12-17T02:30:16Z",
+    "last_attempt": "2026-12-18T01:31:42Z",
     "last_success": "2026-10-29T15:57:52Z",
     "n_series": 4,
     "name": "FRED public graph CSV (fallback)",
@@ -2991,7 +2986,7 @@
     "country": "GLOBAL",
     "error": null,
     "fallback_for": "gold_stooq",
-    "last_attempt": "2026-12-17T02:30:16Z",
+    "last_attempt": "2026-12-18T01:31:42Z",
     "name": "LBMA gold and silver benchmark prices (fallback)",
     "note": "not needed: gold_stooq was covered by its own primary this run",
     "release": "daily, after the London price auctions",
@@ -3003,7 +2998,7 @@
     "country": "GLOBAL",
     "error": null,
     "fallback_for": "gold_yahoo",
-    "last_attempt": "2026-12-17T02:30:16Z",
+    "last_attempt": "2026-12-18T01:31:42Z",
     "name": "Stooq daily CSV (gold and silver spot, fallback)",
     "note": "not needed: gold_yahoo succeeded this run",
     "release": "daily",
@@ -3015,8 +3010,8 @@
     "country": "GLOBAL",
     "error": null,
     "fallback_for": null,
-    "last_attempt": "2026-12-17T02:30:16Z",
-    "last_success": "2026-12-17T02:30:16Z",
+    "last_attempt": "2026-12-18T01:31:42Z",
+    "last_success": "2026-12-18T01:31:42Z",
     "n_series": 2,
     "name": "Yahoo Finance chart data (gold and silver COMEX front-month futures, GC=F and SI=F)",
     "note": null,
@@ -3033,8 +3028,8 @@
     "country": "GLOBAL",
     "error": null,
     "fallback_for": null,
-    "last_attempt": "2026-12-17T02:30:17Z",
-    "last_success": "2026-12-17T02:30:17Z",
+    "last_attempt": "2026-12-18T01:31:43Z",
+    "last_success": "2026-12-18T01:31:43Z",
     "n_series": 1,
     "name": "Geopolitical Risk index (Caldara and Iacoviello, daily)",
     "note": null,
@@ -3085,8 +3080,8 @@
     "country": "GLOBAL",
     "error": null,
     "fallback_for": null,
-    "last_attempt": "2026-12-17T02:30:18Z",
-    "last_success": "2026-12-17T02:30:18Z",
+    "last_attempt": "2026-12-18T01:31:44Z",
+    "last_success": "2026-12-18T01:31:44Z",
     "n_series": 1,
     "name": "IMF IRFCL official gold holdings (central-bank buying)",
     "note": null,
@@ -3102,8 +3097,8 @@
     "country": "GLOBAL",
     "error": null,
     "fallback_for": null,
-    "last_attempt": "2026-12-17T02:30:43Z",
-    "last_success": "2026-12-17T02:30:43Z",
+    "last_attempt": "2026-12-18T01:32:10Z",
+    "last_success": "2026-12-18T01:32:10Z",
     "n_series": 40,
     "name": "Kalshi (titles matching FR/BR/MX)",
     "note": null,
@@ -3132,8 +3127,8 @@
      "ks.KXFRENCHPRES-27-OFAU",
      "ks.KXFRENCHPRES-27-GATT",
      "ks.KXFRENCHPRES-27-CLAG",
-     "ks.KXFRENCHPRES-27-YBRA",
      "ks.KXFRENCHPRES-27-RGLU",
+     "ks.KXFRENCHPRES-27-YBRA",
      "ks.KXFRENCHPRES-27-EPHI",
      "ks.KXFRENCHPRES-27-LWAU",
      "ks.KXFRENCHPRES-27-JCAS",
@@ -3158,7 +3153,7 @@
     "country": "GLOBAL",
     "error": "HTTPError: 410 Client Error: Gone for url: https://clob.polymarket.com/prices-history?market=55404192439775628931124671719520886657525387168536821457706619003199189099864&interval=max&fidelity=1440",
     "fallback_for": null,
-    "last_attempt": "2026-12-17T02:30:21Z",
+    "last_attempt": "2026-12-18T01:31:48Z",
     "last_success": "2026-12-10T10:28:59Z",
     "n_series": 45,
     "name": "Polymarket (tags france, brazil, mexico)",
@@ -3219,8 +3214,8 @@
     "country": "BR",
     "error": null,
     "fallback_for": null,
-    "last_attempt": "2026-12-17T02:28:19Z",
-    "last_success": "2026-12-17T02:28:19Z",
+    "last_attempt": "2026-12-18T01:30:12Z",
+    "last_success": "2026-12-18T01:30:12Z",
     "n_series": 5,
     "name": "Tesouro Direto daily CSV",
     "note": null,
@@ -3240,7 +3235,7 @@
     "country": "FR",
     "error": "secret WEBSTAT_CLIENT_ID is not set",
     "fallback_for": null,
-    "last_attempt": "2026-12-17T02:29:52Z",
+    "last_attempt": "2026-12-18T01:31:27Z",
     "name": "Banque de France Webstat (OAT, Bund)",
     "note": "skipped; add the secret under Settings > Secrets and variables > Actions",
     "release": "daily, next morning",
@@ -3252,8 +3247,8 @@
     "country": "GLOBAL",
     "error": null,
     "fallback_for": null,
-    "last_attempt": "2026-12-17T02:30:16Z",
-    "last_success": "2026-12-17T02:30:16Z",
+    "last_attempt": "2026-12-18T01:31:42Z",
+    "last_success": "2026-12-18T01:31:42Z",
     "n_series": 2,
     "name": "World Bank Pink Sheet (gold and silver, monthly since 1960)",
     "note": null,
@@ -3267,7 +3262,7 @@
     "state": "ok"
    }
   },
-  "updated_at": "2026-12-17T02:36:41Z"
+  "updated_at": "2026-12-18T01:43:21Z"
  },
  "series_index": [
   "br.cot.brl",

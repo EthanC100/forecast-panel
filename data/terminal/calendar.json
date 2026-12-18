@@ -1,78 +1,7 @@
 {
- "generated_at": "2026-12-17T02:36:41Z",
- "horizon": "2027-12-18",
+ "generated_at": "2026-12-18T01:43:21Z",
+ "horizon": "2027-12-19",
  "events": [
-  {
-   "date": "2026-12-17",
-   "country": "BR",
-   "type": "fiscal",
-   "title": "2027 budget (PLOA) vote in Congress",
-   "importance": 3,
-   "status": "estimated",
-   "source": "https://www.congressonacional.leg.br/materias/pesquisa/-/materia/",
-   "query": "Brazil budget Congress",
-   "note": "Joint session usually votes the budget in the week before the 22 Dec recess; date not yet scheduled.",
-   "origin": "manual",
-   "id": "2026-12-17-br-2027-budget-ploa-vote-in-congress",
-   "attention": {
-    "score": 2.929,
-    "share_30d": 0.000252991869033475,
-    "share_12m": 8.637497326447259e-05,
-    "as_of": "2026-12-08",
-    "source": "GDELT DOC 2.0 (timelinevolraw)",
-    "query": "Brazil budget Congress"
-   },
-   "under_attended": false
-  },
-  {
-   "date": "2026-12-17",
-   "country": "GLOBAL",
-   "type": "rates",
-   "title": "ECB monetary policy decision",
-   "importance": 3,
-   "status": "confirmed",
-   "source": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
-   "query": "\"European Central Bank\" \"interest rates\"",
-   "note": "Day 2 of the meeting, press conference follows.",
-   "origin": "ecb:scraped",
-   "id": "2026-12-17-global-ecb-monetary-policy-decision",
-   "attention": {
-    "score": 0.788,
-    "share_30d": 0.00020021764399449031,
-    "share_12m": 0.00025419606397741683,
-    "as_of": "2026-12-16",
-    "source": "GDELT DOC 2.0 (timelinevolraw)",
-    "query": "\"European Central Bank\" \"interest rates\""
-   },
-   "under_attended": false
-  },
-  {
-   "date": "2026-12-17",
-   "country": "MX",
-   "type": "rates",
-   "title": "Banxico monetary policy decision",
-   "importance": 3,
-   "status": "confirmed",
-   "source": "https://www.banxico.org.mx/publicaciones-y-prensa/anuncios-de-las-decisiones-de-politica-monetaria/",
-   "query": "Banxico \"interest rate\"",
-   "note": "",
-   "origin": "manual",
-   "id": "2026-12-17-mx-banxico-monetary-policy-decision",
-   "attention": {
-    "score": 2.326,
-    "share_30d": 4.743901211851128e-05,
-    "share_12m": 2.0399353962130144e-05,
-    "as_of": "2026-12-03",
-    "source": "GDELT DOC 2.0 (timelinevolraw)",
-    "query": "Banxico \"interest rate\""
-   },
-   "under_attended": false,
-   "base_rate": {
-    "text": "Banxico changed the rate at 15 of its last 24 scheduled decisions (15 cuts, 0 hikes) since 2023-11-09; last: target for the overnight interbank interest rate (Tasa de Interés Interbancaria a 1 día): hold 0.0bp to 6.5% on 2026-09-24 (em-macro)",
-    "changed": 15,
-    "of": 24
-   }
-  },
   {
    "date": "2026-12-21",
    "country": "BR",
@@ -86,10 +15,10 @@
    "origin": "rule:focus",
    "id": "2026-12-21-br-focus-survey-bcb",
    "attention": {
-    "score": 4.917,
-    "share_30d": 1.6684803666207525e-05,
-    "share_12m": 3.3931312146942893e-06,
-    "as_of": "2026-12-16",
+    "score": 4.858,
+    "share_30d": 1.6658892516825483e-05,
+    "share_12m": 3.429486569863044e-06,
+    "as_of": "2026-12-18",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -108,10 +37,10 @@
    "origin": "rule:focus",
    "id": "2026-12-28-br-focus-survey-bcb",
    "attention": {
-    "score": 4.917,
-    "share_30d": 1.6684803666207525e-05,
-    "share_12m": 3.3931312146942893e-06,
-    "as_of": "2026-12-16",
+    "score": 4.858,
+    "share_30d": 1.6658892516825483e-05,
+    "share_12m": 3.429486569863044e-06,
+    "as_of": "2026-12-18",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -130,10 +59,10 @@
    "origin": "rule:banxico_survey",
    "id": "2027-01-01-mx-banxico-survey-of-private-sector-economists",
    "attention": {
-    "score": 0.37,
-    "share_30d": 1.8538670740230585e-06,
-    "share_12m": 5.005470160683774e-06,
-    "as_of": "2026-12-16",
+    "score": 0.381,
+    "share_30d": 1.8509880574250535e-06,
+    "share_12m": 4.864519957252545e-06,
+    "as_of": "2026-12-18",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "Banxico survey analysts"
    },
@@ -152,10 +81,10 @@
    "origin": "rule:focus",
    "id": "2027-01-04-br-focus-survey-bcb",
    "attention": {
-    "score": 4.917,
-    "share_30d": 1.6684803666207525e-05,
-    "share_12m": 3.3931312146942893e-06,
-    "as_of": "2026-12-16",
+    "score": 4.858,
+    "share_30d": 1.6658892516825483e-05,
+    "share_12m": 3.429486569863044e-06,
+    "as_of": "2026-12-18",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -174,10 +103,10 @@
    "origin": "manual",
    "id": "2027-01-05-br-presidential-inauguration-5-jan-not-1-jan",
    "attention": {
-    "score": 0.96,
-    "share_30d": 2.595413903632282e-05,
-    "share_12m": 2.7048790676002704e-05,
-    "as_of": "2026-12-16",
+    "score": 0.952,
+    "share_30d": 2.5913832803950748e-05,
+    "share_12m": 2.7216989160827986e-05,
+    "as_of": "2026-12-18",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "Brazil president inauguration"
    },
@@ -196,10 +125,10 @@
    "origin": "rule:focus",
    "id": "2027-01-11-br-focus-survey-bcb",
    "attention": {
-    "score": 4.917,
-    "share_30d": 1.6684803666207525e-05,
-    "share_12m": 3.3931312146942893e-06,
-    "as_of": "2026-12-16",
+    "score": 4.858,
+    "share_30d": 1.6658892516825483e-05,
+    "share_12m": 3.429486569863044e-06,
+    "as_of": "2026-12-18",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -240,10 +169,10 @@
    "origin": "rule:focus",
    "id": "2027-01-18-br-focus-survey-bcb",
    "attention": {
-    "score": 4.917,
-    "share_30d": 1.6684803666207525e-05,
-    "share_12m": 3.3931312146942893e-06,
-    "as_of": "2026-12-16",
+    "score": 4.858,
+    "share_30d": 1.6658892516825483e-05,
+    "share_12m": 3.429486569863044e-06,
+    "as_of": "2026-12-18",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -262,10 +191,10 @@
    "origin": "rule:focus",
    "id": "2027-01-25-br-focus-survey-bcb",
    "attention": {
-    "score": 4.917,
-    "share_30d": 1.6684803666207525e-05,
-    "share_12m": 3.3931312146942893e-06,
-    "as_of": "2026-12-16",
+    "score": 4.858,
+    "share_30d": 1.6658892516825483e-05,
+    "share_12m": 3.429486569863044e-06,
+    "as_of": "2026-12-18",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -311,10 +240,10 @@
    "origin": "fed:scraped",
    "id": "2027-01-27-global-fomc-decision",
    "attention": {
-    "score": 0.537,
-    "share_30d": 6.725100316079714e-05,
-    "share_12m": 0.00012524604443103426,
-    "as_of": "2026-12-08",
+    "score": 0.973,
+    "share_30d": 0.00011476125956035332,
+    "share_12m": 0.00011791596376380167,
+    "as_of": "2026-12-18",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Federal Reserve\" FOMC"
    },
@@ -333,10 +262,10 @@
    "origin": "rule:focus",
    "id": "2027-02-01-br-focus-survey-bcb",
    "attention": {
-    "score": 4.917,
-    "share_30d": 1.6684803666207525e-05,
-    "share_12m": 3.3931312146942893e-06,
-    "as_of": "2026-12-16",
+    "score": 4.858,
+    "share_30d": 1.6658892516825483e-05,
+    "share_12m": 3.429486569863044e-06,
+    "as_of": "2026-12-18",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -370,10 +299,10 @@
    "origin": "rule:banxico_survey",
    "id": "2027-02-01-mx-banxico-survey-of-private-sector-economists",
    "attention": {
-    "score": 0.37,
-    "share_30d": 1.8538670740230585e-06,
-    "share_12m": 5.005470160683774e-06,
-    "as_of": "2026-12-16",
+    "score": 0.381,
+    "share_30d": 1.8509880574250535e-06,
+    "share_12m": 4.864519957252545e-06,
+    "as_of": "2026-12-18",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "Banxico survey analysts"
    },
@@ -441,10 +370,10 @@
    "origin": "rule:focus",
    "id": "2027-02-08-br-focus-survey-bcb",
    "attention": {
-    "score": 4.917,
-    "share_30d": 1.6684803666207525e-05,
-    "share_12m": 3.3931312146942893e-06,
-    "as_of": "2026-12-16",
+    "score": 4.858,
+    "share_30d": 1.6658892516825483e-05,
+    "share_12m": 3.429486569863044e-06,
+    "as_of": "2026-12-18",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -463,10 +392,10 @@
    "origin": "rule:focus",
    "id": "2027-02-15-br-focus-survey-bcb",
    "attention": {
-    "score": 4.917,
-    "share_30d": 1.6684803666207525e-05,
-    "share_12m": 3.3931312146942893e-06,
-    "as_of": "2026-12-16",
+    "score": 4.858,
+    "share_30d": 1.6658892516825483e-05,
+    "share_12m": 3.429486569863044e-06,
+    "as_of": "2026-12-18",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -485,10 +414,10 @@
    "origin": "rule:focus",
    "id": "2027-02-22-br-focus-survey-bcb",
    "attention": {
-    "score": 4.917,
-    "share_30d": 1.6684803666207525e-05,
-    "share_12m": 3.3931312146942893e-06,
-    "as_of": "2026-12-16",
+    "score": 4.858,
+    "share_30d": 1.6658892516825483e-05,
+    "share_12m": 3.429486569863044e-06,
+    "as_of": "2026-12-18",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -507,10 +436,10 @@
    "origin": "rule:focus",
    "id": "2027-03-01-br-focus-survey-bcb",
    "attention": {
-    "score": 4.917,
-    "share_30d": 1.6684803666207525e-05,
-    "share_12m": 3.3931312146942893e-06,
-    "as_of": "2026-12-16",
+    "score": 4.858,
+    "share_30d": 1.6658892516825483e-05,
+    "share_12m": 3.429486569863044e-06,
+    "as_of": "2026-12-18",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -529,10 +458,10 @@
    "origin": "rule:banxico_survey",
    "id": "2027-03-01-mx-banxico-survey-of-private-sector-economists",
    "attention": {
-    "score": 0.37,
-    "share_30d": 1.8538670740230585e-06,
-    "share_12m": 5.005470160683774e-06,
-    "as_of": "2026-12-16",
+    "score": 0.381,
+    "share_30d": 1.8509880574250535e-06,
+    "share_12m": 4.864519957252545e-06,
+    "as_of": "2026-12-18",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "Banxico survey analysts"
    },
@@ -551,10 +480,10 @@
    "origin": "rule:focus",
    "id": "2027-03-08-br-focus-survey-bcb",
    "attention": {
-    "score": 4.917,
-    "share_30d": 1.6684803666207525e-05,
-    "share_12m": 3.3931312146942893e-06,
-    "as_of": "2026-12-16",
+    "score": 4.858,
+    "share_30d": 1.6658892516825483e-05,
+    "share_12m": 3.429486569863044e-06,
+    "as_of": "2026-12-18",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -573,10 +502,10 @@
    "origin": "rule:focus",
    "id": "2027-03-15-br-focus-survey-bcb",
    "attention": {
-    "score": 4.917,
-    "share_30d": 1.6684803666207525e-05,
-    "share_12m": 3.3931312146942893e-06,
-    "as_of": "2026-12-16",
+    "score": 4.858,
+    "share_30d": 1.6658892516825483e-05,
+    "share_12m": 3.429486569863044e-06,
+    "as_of": "2026-12-18",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -622,10 +551,10 @@
    "origin": "fed:scraped",
    "id": "2027-03-17-global-fomc-decision",
    "attention": {
-    "score": 0.537,
-    "share_30d": 6.725100316079714e-05,
-    "share_12m": 0.00012524604443103426,
-    "as_of": "2026-12-08",
+    "score": 0.973,
+    "share_30d": 0.00011476125956035332,
+    "share_12m": 0.00011791596376380167,
+    "as_of": "2026-12-18",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Federal Reserve\" FOMC"
    },
@@ -688,10 +617,10 @@
    "origin": "rule:focus",
    "id": "2027-03-22-br-focus-survey-bcb",
    "attention": {
-    "score": 4.917,
-    "share_30d": 1.6684803666207525e-05,
-    "share_12m": 3.3931312146942893e-06,
-    "as_of": "2026-12-16",
+    "score": 4.858,
+    "share_30d": 1.6658892516825483e-05,
+    "share_12m": 3.429486569863044e-06,
+    "as_of": "2026-12-18",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -737,10 +666,10 @@
    "origin": "rule:focus",
    "id": "2027-03-29-br-focus-survey-bcb",
    "attention": {
-    "score": 4.917,
-    "share_30d": 1.6684803666207525e-05,
-    "share_12m": 3.3931312146942893e-06,
-    "as_of": "2026-12-16",
+    "score": 4.858,
+    "share_30d": 1.6658892516825483e-05,
+    "share_12m": 3.429486569863044e-06,
+    "as_of": "2026-12-18",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -759,10 +688,10 @@
    "origin": "rule:banxico_survey",
    "id": "2027-04-01-mx-banxico-survey-of-private-sector-economists",
    "attention": {
-    "score": 0.37,
-    "share_30d": 1.8538670740230585e-06,
-    "share_12m": 5.005470160683774e-06,
-    "as_of": "2026-12-16",
+    "score": 0.381,
+    "share_30d": 1.8509880574250535e-06,
+    "share_12m": 4.864519957252545e-06,
+    "as_of": "2026-12-18",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "Banxico survey analysts"
    },
@@ -803,10 +732,10 @@
    "origin": "rule:focus",
    "id": "2027-04-05-br-focus-survey-bcb",
    "attention": {
-    "score": 4.917,
-    "share_30d": 1.6684803666207525e-05,
-    "share_12m": 3.3931312146942893e-06,
-    "as_of": "2026-12-16",
+    "score": 4.858,
+    "share_30d": 1.6658892516825483e-05,
+    "share_12m": 3.429486569863044e-06,
+    "as_of": "2026-12-18",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -840,10 +769,10 @@
    "origin": "rule:focus",
    "id": "2027-04-12-br-focus-survey-bcb",
    "attention": {
-    "score": 4.917,
-    "share_30d": 1.6684803666207525e-05,
-    "share_12m": 3.3931312146942893e-06,
-    "as_of": "2026-12-16",
+    "score": 4.858,
+    "share_30d": 1.6658892516825483e-05,
+    "share_12m": 3.429486569863044e-06,
+    "as_of": "2026-12-18",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -877,10 +806,10 @@
    "origin": "rule:focus",
    "id": "2027-04-19-br-focus-survey-bcb",
    "attention": {
-    "score": 4.917,
-    "share_30d": 1.6684803666207525e-05,
-    "share_12m": 3.3931312146942893e-06,
-    "as_of": "2026-12-16",
+    "score": 4.858,
+    "share_30d": 1.6658892516825483e-05,
+    "share_12m": 3.429486569863044e-06,
+    "as_of": "2026-12-18",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -914,10 +843,10 @@
    "origin": "rule:focus",
    "id": "2027-04-26-br-focus-survey-bcb",
    "attention": {
-    "score": 4.917,
-    "share_30d": 1.6684803666207525e-05,
-    "share_12m": 3.3931312146942893e-06,
-    "as_of": "2026-12-16",
+    "score": 4.858,
+    "share_30d": 1.6658892516825483e-05,
+    "share_12m": 3.429486569863044e-06,
+    "as_of": "2026-12-18",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -963,10 +892,10 @@
    "origin": "fed:scraped",
    "id": "2027-04-28-global-fomc-decision",
    "attention": {
-    "score": 0.537,
-    "share_30d": 6.725100316079714e-05,
-    "share_12m": 0.00012524604443103426,
-    "as_of": "2026-12-08",
+    "score": 0.973,
+    "share_30d": 0.00011476125956035332,
+    "share_12m": 0.00011791596376380167,
+    "as_of": "2026-12-18",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Federal Reserve\" FOMC"
    },
@@ -1007,10 +936,10 @@
    "origin": "rule:focus",
    "id": "2027-05-03-br-focus-survey-bcb",
    "attention": {
-    "score": 4.917,
-    "share_30d": 1.6684803666207525e-05,
-    "share_12m": 3.3931312146942893e-06,
-    "as_of": "2026-12-16",
+    "score": 4.858,
+    "share_30d": 1.6658892516825483e-05,
+    "share_12m": 3.429486569863044e-06,
+    "as_of": "2026-12-18",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -1029,10 +958,10 @@
    "origin": "rule:banxico_survey",
    "id": "2027-05-03-mx-banxico-survey-of-private-sector-economists",
    "attention": {
-    "score": 0.37,
-    "share_30d": 1.8538670740230585e-06,
-    "share_12m": 5.005470160683774e-06,
-    "as_of": "2026-12-16",
+    "score": 0.381,
+    "share_30d": 1.8509880574250535e-06,
+    "share_12m": 4.864519957252545e-06,
+    "as_of": "2026-12-18",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "Banxico survey analysts"
    },
@@ -1078,10 +1007,10 @@
    "origin": "rule:focus",
    "id": "2027-05-10-br-focus-survey-bcb",
    "attention": {
-    "score": 4.917,
-    "share_30d": 1.6684803666207525e-05,
-    "share_12m": 3.3931312146942893e-06,
-    "as_of": "2026-12-16",
+    "score": 4.858,
+    "share_30d": 1.6658892516825483e-05,
+    "share_12m": 3.429486569863044e-06,
+    "as_of": "2026-12-18",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -1100,10 +1029,10 @@
    "origin": "rule:focus",
    "id": "2027-05-17-br-focus-survey-bcb",
    "attention": {
-    "score": 4.917,
-    "share_30d": 1.6684803666207525e-05,
-    "share_12m": 3.3931312146942893e-06,
-    "as_of": "2026-12-16",
+    "score": 4.858,
+    "share_30d": 1.6658892516825483e-05,
+    "share_12m": 3.429486569863044e-06,
+    "as_of": "2026-12-18",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -1144,10 +1073,10 @@
    "origin": "rule:focus",
    "id": "2027-05-24-br-focus-survey-bcb",
    "attention": {
-    "score": 4.917,
-    "share_30d": 1.6684803666207525e-05,
-    "share_12m": 3.3931312146942893e-06,
-    "as_of": "2026-12-16",
+    "score": 4.858,
+    "share_30d": 1.6658892516825483e-05,
+    "share_12m": 3.429486569863044e-06,
+    "as_of": "2026-12-18",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -1166,10 +1095,10 @@
    "origin": "rule:focus",
    "id": "2027-05-31-br-focus-survey-bcb",
    "attention": {
-    "score": 4.917,
-    "share_30d": 1.6684803666207525e-05,
-    "share_12m": 3.3931312146942893e-06,
-    "as_of": "2026-12-16",
+    "score": 4.858,
+    "share_30d": 1.6658892516825483e-05,
+    "share_12m": 3.429486569863044e-06,
+    "as_of": "2026-12-18",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -1188,10 +1117,10 @@
    "origin": "rule:banxico_survey",
    "id": "2027-06-01-mx-banxico-survey-of-private-sector-economists",
    "attention": {
-    "score": 0.37,
-    "share_30d": 1.8538670740230585e-06,
-    "share_12m": 5.005470160683774e-06,
-    "as_of": "2026-12-16",
+    "score": 0.381,
+    "share_30d": 1.8509880574250535e-06,
+    "share_12m": 4.864519957252545e-06,
+    "as_of": "2026-12-18",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "Banxico survey analysts"
    },
@@ -1232,10 +1161,10 @@
    "origin": "rule:focus",
    "id": "2027-06-07-br-focus-survey-bcb",
    "attention": {
-    "score": 4.917,
-    "share_30d": 1.6684803666207525e-05,
-    "share_12m": 3.3931312146942893e-06,
-    "as_of": "2026-12-16",
+    "score": 4.858,
+    "share_30d": 1.6658892516825483e-05,
+    "share_12m": 3.429486569863044e-06,
+    "as_of": "2026-12-18",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -1254,10 +1183,10 @@
    "origin": "fed:scraped",
    "id": "2027-06-09-global-fomc-decision",
    "attention": {
-    "score": 0.537,
-    "share_30d": 6.725100316079714e-05,
-    "share_12m": 0.00012524604443103426,
-    "as_of": "2026-12-08",
+    "score": 0.973,
+    "share_30d": 0.00011476125956035332,
+    "share_12m": 0.00011791596376380167,
+    "as_of": "2026-12-18",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Federal Reserve\" FOMC"
    },
@@ -1298,10 +1227,10 @@
    "origin": "rule:focus",
    "id": "2027-06-14-br-focus-survey-bcb",
    "attention": {
-    "score": 4.917,
-    "share_30d": 1.6684803666207525e-05,
-    "share_12m": 3.3931312146942893e-06,
-    "as_of": "2026-12-16",
+    "score": 4.858,
+    "share_30d": 1.6658892516825483e-05,
+    "share_12m": 3.429486569863044e-06,
+    "as_of": "2026-12-18",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -1347,10 +1276,10 @@
    "origin": "rule:focus",
    "id": "2027-06-21-br-focus-survey-bcb",
    "attention": {
-    "score": 4.917,
-    "share_30d": 1.6684803666207525e-05,
-    "share_12m": 3.3931312146942893e-06,
-    "as_of": "2026-12-16",
+    "score": 4.858,
+    "share_30d": 1.6658892516825483e-05,
+    "share_12m": 3.429486569863044e-06,
+    "as_of": "2026-12-18",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -1396,10 +1325,10 @@
    "origin": "rule:focus",
    "id": "2027-06-28-br-focus-survey-bcb",
    "attention": {
-    "score": 4.917,
-    "share_30d": 1.6684803666207525e-05,
-    "share_12m": 3.3931312146942893e-06,
-    "as_of": "2026-12-16",
+    "score": 4.858,
+    "share_30d": 1.6658892516825483e-05,
+    "share_12m": 3.429486569863044e-06,
+    "as_of": "2026-12-18",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -1433,10 +1362,10 @@
    "origin": "rule:banxico_survey",
    "id": "2027-07-01-mx-banxico-survey-of-private-sector-economists",
    "attention": {
-    "score": 0.37,
-    "share_30d": 1.8538670740230585e-06,
-    "share_12m": 5.005470160683774e-06,
-    "as_of": "2026-12-16",
+    "score": 0.381,
+    "share_30d": 1.8509880574250535e-06,
+    "share_12m": 4.864519957252545e-06,
+    "as_of": "2026-12-18",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "Banxico survey analysts"
    },
@@ -1455,10 +1384,10 @@
    "origin": "rule:focus",
    "id": "2027-07-05-br-focus-survey-bcb",
    "attention": {
-    "score": 4.917,
-    "share_30d": 1.6684803666207525e-05,
-    "share_12m": 3.3931312146942893e-06,
-    "as_of": "2026-12-16",
+    "score": 4.858,
+    "share_30d": 1.6658892516825483e-05,
+    "share_12m": 3.429486569863044e-06,
+    "as_of": "2026-12-18",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -1477,10 +1406,10 @@
    "origin": "rule:focus",
    "id": "2027-07-12-br-focus-survey-bcb",
    "attention": {
-    "score": 4.917,
-    "share_30d": 1.6684803666207525e-05,
-    "share_12m": 3.3931312146942893e-06,
-    "as_of": "2026-12-16",
+    "score": 4.858,
+    "share_30d": 1.6658892516825483e-05,
+    "share_12m": 3.429486569863044e-06,
+    "as_of": "2026-12-18",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -1499,10 +1428,10 @@
    "origin": "rule:focus",
    "id": "2027-07-19-br-focus-survey-bcb",
    "attention": {
-    "score": 4.917,
-    "share_30d": 1.6684803666207525e-05,
-    "share_12m": 3.3931312146942893e-06,
-    "as_of": "2026-12-16",
+    "score": 4.858,
+    "share_30d": 1.6658892516825483e-05,
+    "share_12m": 3.429486569863044e-06,
+    "as_of": "2026-12-18",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -1565,10 +1494,10 @@
    "origin": "rule:focus",
    "id": "2027-07-26-br-focus-survey-bcb",
    "attention": {
-    "score": 4.917,
-    "share_30d": 1.6684803666207525e-05,
-    "share_12m": 3.3931312146942893e-06,
-    "as_of": "2026-12-16",
+    "score": 4.858,
+    "share_30d": 1.6658892516825483e-05,
+    "share_12m": 3.429486569863044e-06,
+    "as_of": "2026-12-18",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -1587,10 +1516,10 @@
    "origin": "fed:scraped",
    "id": "2027-07-28-global-fomc-decision",
    "attention": {
-    "score": 0.537,
-    "share_30d": 6.725100316079714e-05,
-    "share_12m": 0.00012524604443103426,
-    "as_of": "2026-12-08",
+    "score": 0.973,
+    "share_30d": 0.00011476125956035332,
+    "share_12m": 0.00011791596376380167,
+    "as_of": "2026-12-18",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Federal Reserve\" FOMC"
    },
@@ -1609,10 +1538,10 @@
    "origin": "rule:focus",
    "id": "2027-08-02-br-focus-survey-bcb",
    "attention": {
-    "score": 4.917,
-    "share_30d": 1.6684803666207525e-05,
-    "share_12m": 3.3931312146942893e-06,
-    "as_of": "2026-12-16",
+    "score": 4.858,
+    "share_30d": 1.6658892516825483e-05,
+    "share_12m": 3.429486569863044e-06,
+    "as_of": "2026-12-18",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -1631,10 +1560,10 @@
    "origin": "rule:banxico_survey",
    "id": "2027-08-02-mx-banxico-survey-of-private-sector-economists",
    "attention": {
-    "score": 0.37,
-    "share_30d": 1.8538670740230585e-06,
-    "share_12m": 5.005470160683774e-06,
-    "as_of": "2026-12-16",
+    "score": 0.381,
+    "share_30d": 1.8509880574250535e-06,
+    "share_12m": 4.864519957252545e-06,
+    "as_of": "2026-12-18",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "Banxico survey analysts"
    },
@@ -1707,10 +1636,10 @@
    "origin": "rule:focus",
    "id": "2027-08-09-br-focus-survey-bcb",
    "attention": {
-    "score": 4.917,
-    "share_30d": 1.6684803666207525e-05,
-    "share_12m": 3.3931312146942893e-06,
-    "as_of": "2026-12-16",
+    "score": 4.858,
+    "share_30d": 1.6658892516825483e-05,
+    "share_12m": 3.429486569863044e-06,
+    "as_of": "2026-12-18",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -1729,10 +1658,10 @@
    "origin": "rule:focus",
    "id": "2027-08-16-br-focus-survey-bcb",
    "attention": {
-    "score": 4.917,
-    "share_30d": 1.6684803666207525e-05,
-    "share_12m": 3.3931312146942893e-06,
-    "as_of": "2026-12-16",
+    "score": 4.858,
+    "share_30d": 1.6658892516825483e-05,
+    "share_12m": 3.429486569863044e-06,
+    "as_of": "2026-12-18",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -1751,10 +1680,10 @@
    "origin": "rule:focus",
    "id": "2027-08-23-br-focus-survey-bcb",
    "attention": {
-    "score": 4.917,
-    "share_30d": 1.6684803666207525e-05,
-    "share_12m": 3.3931312146942893e-06,
-    "as_of": "2026-12-16",
+    "score": 4.858,
+    "share_30d": 1.6658892516825483e-05,
+    "share_12m": 3.429486569863044e-06,
+    "as_of": "2026-12-18",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -1773,10 +1702,10 @@
    "origin": "rule:focus",
    "id": "2027-08-30-br-focus-survey-bcb",
    "attention": {
-    "score": 4.917,
-    "share_30d": 1.6684803666207525e-05,
-    "share_12m": 3.3931312146942893e-06,
-    "as_of": "2026-12-16",
+    "score": 4.858,
+    "share_30d": 1.6658892516825483e-05,
+    "share_12m": 3.429486569863044e-06,
+    "as_of": "2026-12-18",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -1795,10 +1724,10 @@
    "origin": "rule:banxico_survey",
    "id": "2027-09-01-mx-banxico-survey-of-private-sector-economists",
    "attention": {
-    "score": 0.37,
-    "share_30d": 1.8538670740230585e-06,
-    "share_12m": 5.005470160683774e-06,
-    "as_of": "2026-12-16",
+    "score": 0.381,
+    "share_30d": 1.8509880574250535e-06,
+    "share_12m": 4.864519957252545e-06,
+    "as_of": "2026-12-18",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "Banxico survey analysts"
    },
@@ -1817,10 +1746,10 @@
    "origin": "rule:focus",
    "id": "2027-09-06-br-focus-survey-bcb",
    "attention": {
-    "score": 4.917,
-    "share_30d": 1.6684803666207525e-05,
-    "share_12m": 3.3931312146942893e-06,
-    "as_of": "2026-12-16",
+    "score": 4.858,
+    "share_30d": 1.6658892516825483e-05,
+    "share_12m": 3.429486569863044e-06,
+    "as_of": "2026-12-18",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -1861,10 +1790,10 @@
    "origin": "rule:focus",
    "id": "2027-09-13-br-focus-survey-bcb",
    "attention": {
-    "score": 4.917,
-    "share_30d": 1.6684803666207525e-05,
-    "share_12m": 3.3931312146942893e-06,
-    "as_of": "2026-12-16",
+    "score": 4.858,
+    "share_30d": 1.6658892516825483e-05,
+    "share_12m": 3.429486569863044e-06,
+    "as_of": "2026-12-18",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -1883,10 +1812,10 @@
    "origin": "fed:scraped",
    "id": "2027-09-15-global-fomc-decision",
    "attention": {
-    "score": 0.537,
-    "share_30d": 6.725100316079714e-05,
-    "share_12m": 0.00012524604443103426,
-    "as_of": "2026-12-08",
+    "score": 0.973,
+    "share_30d": 0.00011476125956035332,
+    "share_12m": 0.00011791596376380167,
+    "as_of": "2026-12-18",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Federal Reserve\" FOMC"
    },
@@ -1905,10 +1834,10 @@
    "origin": "rule:focus",
    "id": "2027-09-20-br-focus-survey-bcb",
    "attention": {
-    "score": 4.917,
-    "share_30d": 1.6684803666207525e-05,
-    "share_12m": 3.3931312146942893e-06,
-    "as_of": "2026-12-16",
+    "score": 4.858,
+    "share_30d": 1.6658892516825483e-05,
+    "share_12m": 3.429486569863044e-06,
+    "as_of": "2026-12-18",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -2003,10 +1932,10 @@
    "origin": "rule:focus",
    "id": "2027-09-27-br-focus-survey-bcb",
    "attention": {
-    "score": 4.917,
-    "share_30d": 1.6684803666207525e-05,
-    "share_12m": 3.3931312146942893e-06,
-    "as_of": "2026-12-16",
+    "score": 4.858,
+    "share_30d": 1.6658892516825483e-05,
+    "share_12m": 3.429486569863044e-06,
+    "as_of": "2026-12-18",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -2025,10 +1954,10 @@
    "origin": "rule:banxico_survey",
    "id": "2027-10-01-mx-banxico-survey-of-private-sector-economists",
    "attention": {
-    "score": 0.37,
-    "share_30d": 1.8538670740230585e-06,
-    "share_12m": 5.005470160683774e-06,
-    "as_of": "2026-12-16",
+    "score": 0.381,
+    "share_30d": 1.8509880574250535e-06,
+    "share_12m": 4.864519957252545e-06,
+    "as_of": "2026-12-18",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "Banxico survey analysts"
    },
@@ -2047,10 +1976,10 @@
    "origin": "rule:focus",
    "id": "2027-10-04-br-focus-survey-bcb",
    "attention": {
-    "score": 4.917,
-    "share_30d": 1.6684803666207525e-05,
-    "share_12m": 3.3931312146942893e-06,
-    "as_of": "2026-12-16",
+    "score": 4.858,
+    "share_30d": 1.6658892516825483e-05,
+    "share_12m": 3.429486569863044e-06,
+    "as_of": "2026-12-18",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -2069,10 +1998,10 @@
    "origin": "rule:focus",
    "id": "2027-10-11-br-focus-survey-bcb",
    "attention": {
-    "score": 4.917,
-    "share_30d": 1.6684803666207525e-05,
-    "share_12m": 3.3931312146942893e-06,
-    "as_of": "2026-12-16",
+    "score": 4.858,
+    "share_30d": 1.6658892516825483e-05,
+    "share_12m": 3.429486569863044e-06,
+    "as_of": "2026-12-18",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -2091,10 +2020,10 @@
    "origin": "rule:focus",
    "id": "2027-10-18-br-focus-survey-bcb",
    "attention": {
-    "score": 4.917,
-    "share_30d": 1.6684803666207525e-05,
-    "share_12m": 3.3931312146942893e-06,
-    "as_of": "2026-12-16",
+    "score": 4.858,
+    "share_30d": 1.6658892516825483e-05,
+    "share_12m": 3.429486569863044e-06,
+    "as_of": "2026-12-18",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -2113,10 +2042,10 @@
    "origin": "rule:focus",
    "id": "2027-10-25-br-focus-survey-bcb",
    "attention": {
-    "score": 4.917,
-    "share_30d": 1.6684803666207525e-05,
-    "share_12m": 3.3931312146942893e-06,
-    "as_of": "2026-12-16",
+    "score": 4.858,
+    "share_30d": 1.6658892516825483e-05,
+    "share_12m": 3.429486569863044e-06,
+    "as_of": "2026-12-18",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -2162,10 +2091,10 @@
    "origin": "fed:scraped",
    "id": "2027-10-27-global-fomc-decision",
    "attention": {
-    "score": 0.537,
-    "share_30d": 6.725100316079714e-05,
-    "share_12m": 0.00012524604443103426,
-    "as_of": "2026-12-08",
+    "score": 0.973,
+    "share_30d": 0.00011476125956035332,
+    "share_12m": 0.00011791596376380167,
+    "as_of": "2026-12-18",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Federal Reserve\" FOMC"
    },
@@ -2206,10 +2135,10 @@
    "origin": "rule:focus",
    "id": "2027-11-01-br-focus-survey-bcb",
    "attention": {
-    "score": 4.917,
-    "share_30d": 1.6684803666207525e-05,
-    "share_12m": 3.3931312146942893e-06,
-    "as_of": "2026-12-16",
+    "score": 4.858,
+    "share_30d": 1.6658892516825483e-05,
+    "share_12m": 3.429486569863044e-06,
+    "as_of": "2026-12-18",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -2228,10 +2157,10 @@
    "origin": "rule:banxico_survey",
    "id": "2027-11-01-mx-banxico-survey-of-private-sector-economists",
    "attention": {
-    "score": 0.37,
-    "share_30d": 1.8538670740230585e-06,
-    "share_12m": 5.005470160683774e-06,
-    "as_of": "2026-12-16",
+    "score": 0.381,
+    "share_30d": 1.8509880574250535e-06,
+    "share_12m": 4.864519957252545e-06,
+    "as_of": "2026-12-18",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "Banxico survey analysts"
    },
@@ -2250,10 +2179,10 @@
    "origin": "rule:focus",
    "id": "2027-11-08-br-focus-survey-bcb",
    "attention": {
-    "score": 4.917,
-    "share_30d": 1.6684803666207525e-05,
-    "share_12m": 3.3931312146942893e-06,
-    "as_of": "2026-12-16",
+    "score": 4.858,
+    "share_30d": 1.6658892516825483e-05,
+    "share_12m": 3.429486569863044e-06,
+    "as_of": "2026-12-18",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -2272,10 +2201,10 @@
    "origin": "rule:focus",
    "id": "2027-11-15-br-focus-survey-bcb",
    "attention": {
-    "score": 4.917,
-    "share_30d": 1.6684803666207525e-05,
-    "share_12m": 3.3931312146942893e-06,
-    "as_of": "2026-12-16",
+    "score": 4.858,
+    "share_30d": 1.6658892516825483e-05,
+    "share_12m": 3.429486569863044e-06,
+    "as_of": "2026-12-18",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -2294,10 +2223,10 @@
    "origin": "fed:scraped",
    "id": "2027-11-17-global-fomc-decision",
    "attention": {
-    "score": 0.537,
-    "share_30d": 6.725100316079714e-05,
-    "share_12m": 0.00012524604443103426,
-    "as_of": "2026-12-08",
+    "score": 0.973,
+    "share_30d": 0.00011476125956035332,
+    "share_12m": 0.00011791596376380167,
+    "as_of": "2026-12-18",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Federal Reserve\" FOMC"
    },
@@ -2338,10 +2267,10 @@
    "origin": "rule:focus",
    "id": "2027-11-22-br-focus-survey-bcb",
    "attention": {
-    "score": 4.917,
-    "share_30d": 1.6684803666207525e-05,
-    "share_12m": 3.3931312146942893e-06,
-    "as_of": "2026-12-16",
+    "score": 4.858,
+    "share_30d": 1.6658892516825483e-05,
+    "share_12m": 3.429486569863044e-06,
+    "as_of": "2026-12-18",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -2360,10 +2289,10 @@
    "origin": "rule:focus",
    "id": "2027-11-29-br-focus-survey-bcb",
    "attention": {
-    "score": 4.917,
-    "share_30d": 1.6684803666207525e-05,
-    "share_12m": 3.3931312146942893e-06,
-    "as_of": "2026-12-16",
+    "score": 4.858,
+    "share_30d": 1.6658892516825483e-05,
+    "share_12m": 3.429486569863044e-06,
+    "as_of": "2026-12-18",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -2382,10 +2311,10 @@
    "origin": "rule:banxico_survey",
    "id": "2027-12-01-mx-banxico-survey-of-private-sector-economists",
    "attention": {
-    "score": 0.37,
-    "share_30d": 1.8538670740230585e-06,
-    "share_12m": 5.005470160683774e-06,
-    "as_of": "2026-12-16",
+    "score": 0.381,
+    "share_30d": 1.8509880574250535e-06,
+    "share_12m": 4.864519957252545e-06,
+    "as_of": "2026-12-18",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "Banxico survey analysts"
    },
@@ -2404,10 +2333,10 @@
    "origin": "rule:focus",
    "id": "2027-12-06-br-focus-survey-bcb",
    "attention": {
-    "score": 4.917,
-    "share_30d": 1.6684803666207525e-05,
-    "share_12m": 3.3931312146942893e-06,
-    "as_of": "2026-12-16",
+    "score": 4.858,
+    "share_30d": 1.6658892516825483e-05,
+    "share_12m": 3.429486569863044e-06,
+    "as_of": "2026-12-18",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -2426,10 +2355,10 @@
    "origin": "rule:focus",
    "id": "2027-12-13-br-focus-survey-bcb",
    "attention": {
-    "score": 4.917,
-    "share_30d": 1.6684803666207525e-05,
-    "share_12m": 3.3931312146942893e-06,
-    "as_of": "2026-12-16",
+    "score": 4.858,
+    "share_30d": 1.6658892516825483e-05,
+    "share_12m": 3.429486569863044e-06,
+    "as_of": "2026-12-18",
     "source": "GDELT DOC 2.0 (timelinevolraw)",
     "query": "\"Focus survey\" Brazil"
    },
@@ -8831,7 +8760,7 @@
  "notes": [
   "France: no censure motion is scheduled as of 2026-10-29. Motions are voted 48 hours after they are filed; add one here when it is tabled.",
   "France: Moody's and Fitch review dates are taken from the AFT ratings table when it is reachable; otherwise see data/terminal/inputs/france_ratings.yaml.",
-  "GDELT attention not refreshed today (GDELT kept returning its rate-limit notice); showing the last values."
+  "GDELT attention refresh stopped at its 9-minute budget; remaining queries keep their last values."
  ],
  "attention_definition": "score = share of GDELT-monitored articles matching the event's keywords over the last 30 days / the same share over the last 12 months (1.0 = normal coverage); under-attended = importance 3, score < 0.5, 30+ days away",
  "sources": {
