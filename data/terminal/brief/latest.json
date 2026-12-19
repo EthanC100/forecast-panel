@@ -1,15 +1,15 @@
 {
- "date": "2026-12-18",
- "generated_at": "2026-12-18T02:50:08Z",
+ "date": "2026-12-19",
+ "generated_at": "2026-12-19T02:46:49Z",
  "snapshot": {
-  "items": 189,
+  "items": 197,
   "counts": {
    "assessment": 4,
    "consensus": 26,
    "data": 26,
    "event": 31,
    "evidence_badge": 7,
-   "headline": 20,
+   "headline": 28,
    "market": 49,
    "model": 1,
    "policy": 8,
@@ -76,25 +76,25 @@
    },
    {
     "source": "GDELT MX",
-    "ok": false,
-    "n": 0,
-    "error": "GDELT kept returning its rate-limit notice"
+    "ok": true,
+    "n": 8,
+    "error": null
    },
    {
     "source": "GDELT US",
     "ok": false,
     "n": 0,
-    "error": "skipped: GDELT time budget used up"
+    "error": "GDELT kept returning its rate-limit notice"
    }
   ],
   "notes": [],
-  "prev_date": "2026-12-17"
+  "prev_date": "2026-12-18"
  },
  "status": "failed",
  "mode": "full",
  "verified": false,
  "problems": [
-  "Extraction failed: API error: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci8RxAfoopmJSVTdaXx5G, path: /v1/messages, type: invali"
+  "Extraction failed: API error: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiAKWUPFQGfPj6gfnDwUg, path: /v1/messages, type: invali"
  ],
  "top": [],
  "facts": [],
@@ -159,7 +159,7 @@
   ]
  },
  "report": {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "regions": {
    "BR": {
     "developments": [],
@@ -168,7 +168,7 @@
      {
       "event_id": "ev:2026-12-21-br-focus-survey-bcb",
       "date": "2026-12-21",
-      "days_to": 3,
+      "days_to": 2,
       "title": "Focus survey (BCB)",
       "importance": 1,
       "status": "estimated",
@@ -179,7 +179,7 @@
      {
       "event_id": "ev:2026-12-28-br-focus-survey-bcb",
       "date": "2026-12-28",
-      "days_to": 10,
+      "days_to": 9,
       "title": "Focus survey (BCB)",
       "importance": 1,
       "status": "estimated",
@@ -190,7 +190,7 @@
      {
       "event_id": "ev:2027-01-04-br-focus-survey-bcb",
       "date": "2027-01-04",
-      "days_to": 17,
+      "days_to": 16,
       "title": "Focus survey (BCB)",
       "importance": 1,
       "status": "estimated",
@@ -201,7 +201,7 @@
      {
       "event_id": "ev:2027-01-05-br-presidential-inauguration-5-jan-not-1-jan",
       "date": "2027-01-05",
-      "days_to": 18,
+      "days_to": 17,
       "title": "Presidential inauguration (5 Jan, not 1 Jan)",
       "importance": 3,
       "status": "confirmed",
@@ -212,12 +212,23 @@
      {
       "event_id": "ev:2027-01-11-br-focus-survey-bcb",
       "date": "2027-01-11",
-      "days_to": 24,
+      "days_to": 23,
       "title": "Focus survey (BCB)",
       "importance": 1,
       "status": "estimated",
       "source_ids": [
        "ev:2027-01-11-br-focus-survey-bcb"
+      ]
+     },
+     {
+      "event_id": "ev:2027-01-18-br-focus-survey-bcb",
+      "date": "2027-01-18",
+      "days_to": 30,
+      "title": "Focus survey (BCB)",
+      "importance": 1,
+      "status": "estimated",
+      "source_ids": [
+       "ev:2027-01-18-br-focus-survey-bcb"
       ]
      }
     ],
@@ -237,7 +248,7 @@
      {
       "event_id": "ev:2027-01-01-mx-banxico-survey-of-private-sector-economists",
       "date": "2027-01-01",
-      "days_to": 14,
+      "days_to": 13,
       "title": "Banxico survey of private-sector economists",
       "importance": 1,
       "status": "estimated",
@@ -248,7 +259,7 @@
      {
       "event_id": "ev:2027-01-15-mx-midterms-candidate-registration-and-precampaigns",
       "date": "2027-01-15",
-      "days_to": 28,
+      "days_to": 27,
       "title": "Midterms: candidate registration and precampaigns (January)",
       "importance": 2,
       "status": "estimated",
@@ -351,6 +362,14 @@
    "date": "2027-01-15",
    "source": null
   },
+  "ev:2027-01-18-br-focus-survey-bcb": {
+   "label": "Focus survey (BCB)",
+   "url": "https://www.bcb.gov.br/publicacoes/focus",
+   "kind": "event",
+   "country": "BR",
+   "date": "2027-01-18",
+   "source": null
+  },
   "sc:br-fiscal-2027": {
    "label": "Brazil 2027: fiscal-framework credibility",
    "url": "https://ethanc100.github.io/forecast-panel/#scenarios/br-fiscal-2027",
@@ -397,6 +416,6 @@
   "month_usd": 1.359,
   "cap_usd": 15.0,
   "month": "2026-12",
-  "expected_month_usd": 5.11
+  "expected_month_usd": 5.18
  }
 }
