@@ -1,0 +1,429 @@
+{
+ "date": "2026-12-21",
+ "generated_at": "2026-12-21T02:43:10Z",
+ "snapshot": {
+  "items": 194,
+  "counts": {
+   "assessment": 4,
+   "consensus": 26,
+   "data": 26,
+   "event": 31,
+   "evidence_badge": 7,
+   "headline": 25,
+   "market": 49,
+   "model": 1,
+   "policy": 8,
+   "positioning": 2,
+   "primer": 4,
+   "research": 3,
+   "scenario": 5,
+   "survey_dispersion": 3
+  },
+  "headline_sources": [
+   {
+    "source": "Banco Central do Brasil (press notes)",
+    "ok": true,
+    "n": 5,
+    "error": null
+   },
+   {
+    "source": "Banco de México (press releases)",
+    "ok": false,
+    "n": 0,
+    "error": "HTTPError: 404 Client Error: Not Found for url: https://anterior.banxico.org.mx/publicaciones-y-prensa/comunicados-de-prensa-banxico/comunicados-de-prensa-banxico.html"
+   },
+   {
+    "source": "Tesouro Nacional (news)",
+    "ok": true,
+    "n": 0,
+    "error": "no recent items"
+   },
+   {
+    "source": "SHCP (press releases)",
+    "ok": true,
+    "n": 5,
+    "error": null
+   },
+   {
+    "source": "Agence France Trésor (news)",
+    "ok": false,
+    "n": 0,
+    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.aft.gouv.fr/en/actualites"
+   },
+   {
+    "source": "Assemblée nationale (sitting reports)",
+    "ok": true,
+    "n": 5,
+    "error": null
+   },
+   {
+    "source": "USTR (press releases)",
+    "ok": true,
+    "n": 5,
+    "error": null
+   },
+   {
+    "source": "GDELT FR",
+    "ok": true,
+    "n": 3,
+    "error": null
+   },
+   {
+    "source": "GDELT BR",
+    "ok": true,
+    "n": 2,
+    "error": null
+   },
+   {
+    "source": "GDELT MX",
+    "ok": false,
+    "n": 0,
+    "error": "GDELT kept returning its rate-limit notice"
+   },
+   {
+    "source": "GDELT US",
+    "ok": true,
+    "n": 2,
+    "error": null
+   }
+  ],
+  "notes": [],
+  "prev_date": "2026-12-20"
+ },
+ "status": "failed",
+ "mode": "full",
+ "verified": false,
+ "problems": [
+  "Extraction failed: API error: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiE6r6Lzu6HRUUsVrXyE2, path: /v1/messages, type: invali",
+  "Judgement sc:fr-budget-2027: API error: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiE6r8yW5FH5FGBv6DD9g, path: /v1/messages, type: invali",
+  "Judgement sc:fr-pres-2027: API error: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiE6r9nctGpfT8ysd7tFQ, path: /v1/messages, type: invali",
+  "Judgement sc:br-fiscal-2027: API error: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiE6rAcyXAKQVTNUFh84A, path: /v1/messages, type: invali",
+  "Judgement sc:mx-midterms-2027: API error: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiE6rBNN6PY4Eb8sYCicn, path: /v1/messages, type: invali",
+  "Judgement sc:usmca-2027: API error: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiE6rC9kHk7NFDh1TpiAh, path: /v1/messages, type: invali",
+  "Region BR: API error: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiE6rCt9nuPctvnMruy9D, path: /v1/messages, type: invali",
+  "Region MX: API error: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiE6rDcodqxN25nLzbHeK, path: /v1/messages, type: invali",
+  "Region FR: API error: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiE6rEQBgUkUvg8dp2ekm, path: /v1/messages, type: invali",
+  "Region GOLD: API error: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiE6rF76RbCKdwPdqugf8, path: /v1/messages, type: invali"
+ ],
+ "top": [],
+ "facts": [],
+ "moved_to_judgement": [],
+ "judgement": {
+  "ran": true,
+  "why": "weekly judgement",
+  "date": "2026-12-21",
+  "scope": null,
+  "questions": [
+   {
+    "question_id": "sc:fr-budget-2027",
+    "scenario_id": "fr-budget-2027",
+    "title": "France 2027 budget and the Article 47 deadline",
+    "ok": false,
+    "problems": [
+     "API error: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiE6r8yW5FH5FGBv6DD9g, path: /v1/messages, type: invali"
+    ],
+    "date": "2026-12-21"
+   },
+   {
+    "question_id": "sc:fr-pres-2027",
+    "scenario_id": "fr-pres-2027",
+    "title": "France 2027 presidential election",
+    "ok": false,
+    "problems": [
+     "API error: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiE6r9nctGpfT8ysd7tFQ, path: /v1/messages, type: invali"
+    ],
+    "date": "2026-12-21"
+   },
+   {
+    "question_id": "sc:br-fiscal-2027",
+    "scenario_id": "br-fiscal-2027",
+    "title": "Brazil 2027: fiscal-framework credibility",
+    "ok": false,
+    "problems": [
+     "API error: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiE6rAcyXAKQVTNUFh84A, path: /v1/messages, type: invali"
+    ],
+    "date": "2026-12-21"
+   },
+   {
+    "question_id": "sc:mx-midterms-2027",
+    "scenario_id": "mx-midterms-2027",
+    "title": "Mexico midterms, 6 Jun 2027",
+    "ok": false,
+    "problems": [
+     "API error: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiE6rBNN6PY4Eb8sYCicn, path: /v1/messages, type: invali"
+    ],
+    "date": "2026-12-21"
+   },
+   {
+    "question_id": "sc:usmca-2027",
+    "scenario_id": "usmca-2027",
+    "title": "USMCA annual review, 1 Jul 2027",
+    "ok": false,
+    "problems": [
+     "API error: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiE6rC9kHk7NFDh1TpiAh, path: /v1/messages, type: invali"
+    ],
+    "date": "2026-12-21"
+   }
+  ]
+ },
+ "report": {
+  "date": "2026-12-21",
+  "regions": {
+   "BR": {
+    "developments": [],
+    "week_change": [],
+    "upcoming": [
+     {
+      "event_id": "ev:2026-12-21-br-focus-survey-bcb",
+      "date": "2026-12-21",
+      "days_to": 0,
+      "title": "Focus survey (BCB)",
+      "importance": 1,
+      "status": "estimated",
+      "source_ids": [
+       "ev:2026-12-21-br-focus-survey-bcb"
+      ]
+     },
+     {
+      "event_id": "ev:2026-12-28-br-focus-survey-bcb",
+      "date": "2026-12-28",
+      "days_to": 7,
+      "title": "Focus survey (BCB)",
+      "importance": 1,
+      "status": "estimated",
+      "source_ids": [
+       "ev:2026-12-28-br-focus-survey-bcb"
+      ]
+     },
+     {
+      "event_id": "ev:2027-01-04-br-focus-survey-bcb",
+      "date": "2027-01-04",
+      "days_to": 14,
+      "title": "Focus survey (BCB)",
+      "importance": 1,
+      "status": "estimated",
+      "source_ids": [
+       "ev:2027-01-04-br-focus-survey-bcb"
+      ]
+     },
+     {
+      "event_id": "ev:2027-01-05-br-presidential-inauguration-5-jan-not-1-jan",
+      "date": "2027-01-05",
+      "days_to": 15,
+      "title": "Presidential inauguration (5 Jan, not 1 Jan)",
+      "importance": 3,
+      "status": "confirmed",
+      "source_ids": [
+       "ev:2027-01-05-br-presidential-inauguration-5-jan-not-1-jan"
+      ]
+     },
+     {
+      "event_id": "ev:2027-01-11-br-focus-survey-bcb",
+      "date": "2027-01-11",
+      "days_to": 21,
+      "title": "Focus survey (BCB)",
+      "importance": 1,
+      "status": "estimated",
+      "source_ids": [
+       "ev:2027-01-11-br-focus-survey-bcb"
+      ]
+     },
+     {
+      "event_id": "ev:2027-01-18-br-focus-survey-bcb",
+      "date": "2027-01-18",
+      "days_to": 28,
+      "title": "Focus survey (BCB)",
+      "importance": 1,
+      "status": "estimated",
+      "source_ids": [
+       "ev:2027-01-18-br-focus-survey-bcb"
+      ]
+     }
+    ],
+    "judgement": {
+     "date": "2026-12-21",
+     "ok": false,
+     "verified": false,
+     "problems": [
+      "API error: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiE6rCt9nuPctvnMruy9D, path: /v1/messages, type: invali"
+     ]
+    }
+   },
+   "MX": {
+    "developments": [],
+    "week_change": [],
+    "upcoming": [
+     {
+      "event_id": "ev:2027-01-01-mx-banxico-survey-of-private-sector-economists",
+      "date": "2027-01-01",
+      "days_to": 11,
+      "title": "Banxico survey of private-sector economists",
+      "importance": 1,
+      "status": "estimated",
+      "source_ids": [
+       "ev:2027-01-01-mx-banxico-survey-of-private-sector-economists"
+      ]
+     },
+     {
+      "event_id": "ev:2027-01-15-mx-midterms-candidate-registration-and-precampaigns",
+      "date": "2027-01-15",
+      "days_to": 25,
+      "title": "Midterms: candidate registration and precampaigns (January)",
+      "importance": 2,
+      "status": "estimated",
+      "source_ids": [
+       "ev:2027-01-15-mx-midterms-candidate-registration-and-precampaigns"
+      ]
+     }
+    ],
+    "judgement": {
+     "date": "2026-12-21",
+     "ok": false,
+     "verified": false,
+     "problems": [
+      "API error: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiE6rDcodqxN25nLzbHeK, path: /v1/messages, type: invali"
+     ]
+    }
+   },
+   "FR": {
+    "developments": [],
+    "week_change": [],
+    "upcoming": [],
+    "judgement": {
+     "date": "2026-12-21",
+     "ok": false,
+     "verified": false,
+     "problems": [
+      "API error: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiE6rEQBgUkUvg8dp2ekm, path: /v1/messages, type: invali"
+     ]
+    }
+   },
+   "GOLD": {
+    "developments": [],
+    "week_change": [],
+    "upcoming": [],
+    "judgement": {
+     "date": "2026-12-21",
+     "ok": false,
+     "verified": false,
+     "problems": [
+      "API error: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiE6rF76RbCKdwPdqugf8, path: /v1/messages, type: invali"
+     ]
+    }
+   }
+  }
+ },
+ "sources": {
+  "ev:2026-12-21-br-focus-survey-bcb": {
+   "label": "Focus survey (BCB)",
+   "url": "https://www.bcb.gov.br/publicacoes/focus",
+   "kind": "event",
+   "country": "BR",
+   "date": "2026-12-21",
+   "source": null
+  },
+  "ev:2026-12-28-br-focus-survey-bcb": {
+   "label": "Focus survey (BCB)",
+   "url": "https://www.bcb.gov.br/publicacoes/focus",
+   "kind": "event",
+   "country": "BR",
+   "date": "2026-12-28",
+   "source": null
+  },
+  "ev:2027-01-01-mx-banxico-survey-of-private-sector-economists": {
+   "label": "Banxico survey of private-sector economists",
+   "url": "https://www.banxico.org.mx/publicaciones-y-prensa/encuestas-sobre-las-expectativas-de-los-especialistas-en-economia-del-sector-privado/",
+   "kind": "event",
+   "country": "MX",
+   "date": "2027-01-01",
+   "source": null
+  },
+  "ev:2027-01-04-br-focus-survey-bcb": {
+   "label": "Focus survey (BCB)",
+   "url": "https://www.bcb.gov.br/publicacoes/focus",
+   "kind": "event",
+   "country": "BR",
+   "date": "2027-01-04",
+   "source": null
+  },
+  "ev:2027-01-05-br-presidential-inauguration-5-jan-not-1-jan": {
+   "label": "Presidential inauguration (5 Jan, not 1 Jan)",
+   "url": "https://www12.senado.leg.br/radio/1/noticia/2026/01/05/posse-presidencial-em-2027-sera-em-5-de-janeiro-e-governadores-tomam-posse-no-dia-6",
+   "kind": "event",
+   "country": "BR",
+   "date": "2027-01-05",
+   "source": null
+  },
+  "ev:2027-01-11-br-focus-survey-bcb": {
+   "label": "Focus survey (BCB)",
+   "url": "https://www.bcb.gov.br/publicacoes/focus",
+   "kind": "event",
+   "country": "BR",
+   "date": "2027-01-11",
+   "source": null
+  },
+  "ev:2027-01-15-mx-midterms-candidate-registration-and-precampaigns": {
+   "label": "Midterms: candidate registration and precampaigns (January)",
+   "url": "https://www.ine.mx/",
+   "kind": "event",
+   "country": "MX",
+   "date": "2027-01-15",
+   "source": null
+  },
+  "ev:2027-01-18-br-focus-survey-bcb": {
+   "label": "Focus survey (BCB)",
+   "url": "https://www.bcb.gov.br/publicacoes/focus",
+   "kind": "event",
+   "country": "BR",
+   "date": "2027-01-18",
+   "source": null
+  },
+  "sc:br-fiscal-2027": {
+   "label": "Brazil 2027: fiscal-framework credibility",
+   "url": "https://ethanc100.github.io/forecast-panel/#scenarios/br-fiscal-2027",
+   "kind": "scenario",
+   "country": "BR",
+   "date": null,
+   "source": null
+  },
+  "sc:fr-budget-2027": {
+   "label": "France 2027 budget and the Article 47 deadline",
+   "url": "https://ethanc100.github.io/forecast-panel/#scenarios/fr-budget-2027",
+   "kind": "scenario",
+   "country": "FR",
+   "date": null,
+   "source": null
+  },
+  "sc:fr-pres-2027": {
+   "label": "France 2027 presidential election",
+   "url": "https://ethanc100.github.io/forecast-panel/#scenarios/fr-pres-2027",
+   "kind": "scenario",
+   "country": "FR",
+   "date": null,
+   "source": null
+  },
+  "sc:mx-midterms-2027": {
+   "label": "Mexico midterms, 6 Jun 2027",
+   "url": "https://ethanc100.github.io/forecast-panel/#scenarios/mx-midterms-2027",
+   "kind": "scenario",
+   "country": "MX",
+   "date": null,
+   "source": null
+  },
+  "sc:usmca-2027": {
+   "label": "USMCA annual review, 1 Jul 2027",
+   "url": "https://ethanc100.github.io/forecast-panel/#scenarios/usmca-2027",
+   "kind": "scenario",
+   "country": "MX",
+   "date": null,
+   "source": null
+  }
+ },
+ "cost": {
+  "today_usd": 0,
+  "month_usd": 1.359,
+  "cap_usd": 15.0,
+  "month": "2026-12",
+  "expected_month_usd": 5.12
+ }
+}
