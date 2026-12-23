@@ -1,15 +1,15 @@
 {
- "date": "2026-12-22",
- "generated_at": "2026-12-22T04:15:52Z",
+ "date": "2026-12-23",
+ "generated_at": "2026-12-23T03:43:56Z",
  "snapshot": {
-  "items": 205,
+  "items": 202,
   "counts": {
    "assessment": 4,
    "consensus": 26,
    "data": 26,
    "event": 32,
    "evidence_badge": 7,
-   "headline": 35,
+   "headline": 32,
    "market": 49,
    "model": 1,
    "policy": 8,
@@ -76,9 +76,9 @@
    },
    {
     "source": "GDELT MX",
-    "ok": true,
-    "n": 6,
-    "error": null
+    "ok": false,
+    "n": 0,
+    "error": "GDELT kept returning its rate-limit notice"
    },
    {
     "source": "GDELT US",
@@ -88,13 +88,13 @@
    }
   ],
   "notes": [],
-  "prev_date": "2026-12-21"
+  "prev_date": "2026-12-22"
  },
  "status": "failed",
  "mode": "full",
  "verified": false,
  "problems": [
-  "Extraction failed: API error: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiG7j1kbnxKDZVkKG16ga, path: /v1/messages, type: invali"
+  "Extraction failed: API error: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiHy6fua8PpKcwr33Tw9T, path: /v1/messages, type: invali"
  ],
  "top": [],
  "facts": [],
@@ -159,7 +159,7 @@
   ]
  },
  "report": {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "regions": {
    "BR": {
     "developments": [],
@@ -168,7 +168,7 @@
      {
       "event_id": "ev:2026-12-28-br-focus-survey-bcb",
       "date": "2026-12-28",
-      "days_to": 6,
+      "days_to": 5,
       "title": "Focus survey (BCB)",
       "importance": 1,
       "status": "estimated",
@@ -179,7 +179,7 @@
      {
       "event_id": "ev:2027-01-04-br-focus-survey-bcb",
       "date": "2027-01-04",
-      "days_to": 13,
+      "days_to": 12,
       "title": "Focus survey (BCB)",
       "importance": 1,
       "status": "estimated",
@@ -190,7 +190,7 @@
      {
       "event_id": "ev:2027-01-05-br-presidential-inauguration-5-jan-not-1-jan",
       "date": "2027-01-05",
-      "days_to": 14,
+      "days_to": 13,
       "title": "Presidential inauguration (5 Jan, not 1 Jan)",
       "importance": 3,
       "status": "confirmed",
@@ -201,7 +201,7 @@
      {
       "event_id": "ev:2027-01-11-br-focus-survey-bcb",
       "date": "2027-01-11",
-      "days_to": 20,
+      "days_to": 19,
       "title": "Focus survey (BCB)",
       "importance": 1,
       "status": "estimated",
@@ -212,7 +212,7 @@
      {
       "event_id": "ev:2027-01-18-br-focus-survey-bcb",
       "date": "2027-01-18",
-      "days_to": 27,
+      "days_to": 26,
       "title": "Focus survey (BCB)",
       "importance": 1,
       "status": "estimated",
@@ -237,7 +237,7 @@
      {
       "event_id": "ev:2027-01-01-mx-banxico-survey-of-private-sector-economists",
       "date": "2027-01-01",
-      "days_to": 10,
+      "days_to": 9,
       "title": "Banxico survey of private-sector economists",
       "importance": 1,
       "status": "estimated",
@@ -248,7 +248,7 @@
      {
       "event_id": "ev:2027-01-15-mx-midterms-candidate-registration-and-precampaigns",
       "date": "2027-01-15",
-      "days_to": 24,
+      "days_to": 23,
       "title": "Midterms: candidate registration and precampaigns (January)",
       "importance": 2,
       "status": "estimated",
@@ -397,6 +397,6 @@
   "month_usd": 1.359,
   "cap_usd": 15.0,
   "month": "2026-12",
-  "expected_month_usd": 5.24
+  "expected_month_usd": 5.21
  }
 }
