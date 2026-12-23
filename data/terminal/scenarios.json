@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T03:35:12Z",
+ "generated_at": "2026-12-23T02:37:07Z",
  "asymmetry_rules": {
   "gap_pp": 15,
   "reward_risk": 2.0,
@@ -237,7 +237,7 @@
       "prob": 0.0,
       "question": "Moody's or S&P downgrades France by November 30, 2026?",
       "volume": 13268.651659000001,
-      "as_of": "2026-12-22T03:35:11Z",
+      "as_of": "2026-12-23T02:37:07Z",
       "url": null,
       "note": "Moody's or S&P by 30 Nov 2026; Moody's already reviewed on 23 Oct, so this is mostly S&P",
       "related": false,
@@ -673,7 +673,7 @@
       "prob": 0.94,
       "question": "Will France enact its 2027 budget in 2026?: Yes",
       "volume": 10324.78,
-      "as_of": "2026-12-22T03:23:53Z",
+      "as_of": "2026-12-23T02:26:51Z",
       "url": "https://kalshi.com/markets/kxfrancebudget",
       "note": "\"Will France enact its 2027 budget in 2026?\"",
       "related": false,
@@ -788,7 +788,7 @@
     "source": "https://www.interieur.gouv.fr/Elections",
     "importance": 3
    },
-   "days_to_event": 124,
+   "days_to_event": 123,
    "base_rate": {
     "kind": "election_polls",
     "reference_class": "Final pre-vote polls in presidential run-offs: France 2012-2022, and all run-offs in em-macro's 13 countries. These are final polls; six months out the error is larger.",
@@ -1142,7 +1142,7 @@
     "yes_is_good": false,
     "market_yes": 0.407,
     "market_source": "prediction market",
-    "days": 124,
+    "days": 123,
     "rules": {
      "gap_pp": 15,
      "reward_risk": 2.0,
@@ -1161,7 +1161,7 @@
       "why": "needs the gap first"
      },
      "timing": {
-      "value": 124,
+      "value": 123,
       "ok": true
      }
     },
@@ -1194,7 +1194,7 @@
     "source": "https://www12.senado.leg.br/radio/1/noticia/2026/01/05/posse-presidencial-em-2027-sera-em-5-de-janeiro-e-governadores-tomam-posse-no-dia-6",
     "importance": 3
    },
-   "days_to_event": 14,
+   "days_to_event": 13,
    "base_rate": {
     "kind": "none",
     "reference_class": null,
@@ -1443,8 +1443,8 @@
     "name": "DI Jan-29 (proxy until B3 is reachable)",
     "kind": "yield",
     "series": "br.di.f29.proxy",
-    "current": 13.66,
-    "as_of": "2026-12-18",
+    "current": 13.65,
+    "as_of": "2026-12-21",
     "unit": "% p.a. (252)",
     "good_branch": "credible",
     "bad_branch": "target_cut",
@@ -1466,14 +1466,14 @@
      "upgrade": "none available from GitHub Actions (B3 blocks it); switches back automatically if B3 answers"
     },
     "default_basis": "today's level plus the expected move of the good and bad branches",
-    "good_level": 13.36,
-    "bad_level": 14.78
+    "good_level": 13.35,
+    "bad_level": 14.77
    },
    "asymmetry": {
     "yes_is_good": true,
     "market_yes": null,
     "market_source": null,
-    "days": 14,
+    "days": 13,
     "rules": {
      "gap_pp": 15,
      "reward_risk": 2.0,
@@ -1492,8 +1492,8 @@
       "why": "needs the gap first"
      },
      "timing": {
-      "value": 14,
-      "ok": true
+      "value": 13,
+      "ok": false
      }
     },
     "flag": false
@@ -1544,7 +1544,7 @@
     "source": "https://www.ine.mx/",
     "importance": 3
    },
-   "days_to_event": 166,
+   "days_to_event": 165,
    "base_rate": {
     "kind": "election_polls",
     "reference_class": "Mexico's midterm legislative elections in em-macro (2009, 2015, 2021): final-poll leader vs result. In 2021 the governing coalition kept its majority but lost two-thirds.",
@@ -1770,7 +1770,7 @@
       "prob": 0.941,
       "question": "Mexican Chamber of Deputies election winner?: Morena",
       "volume": 2436.95,
-      "as_of": "2026-12-22T03:23:53Z",
+      "as_of": "2026-12-23T02:26:51Z",
       "url": "https://kalshi.com/markets/kxmexicodeputies",
       "note": "same: the party with most seats",
       "related": true,
@@ -1791,8 +1791,8 @@
     "name": "USD/MXN",
     "kind": "fx",
     "series": "mx.usdmxn.fix",
-    "current": 19.9452,
-    "as_of": "2026-12-21",
+    "current": 19.964,
+    "as_of": "2026-12-22",
     "unit": "MXN per USD",
     "good_branch": "majority",
     "bad_branch": "supermajority",
@@ -1814,14 +1814,14 @@
      "upgrade": "add the BANXICO_TOKEN secret under Settings > Secrets and variables > Actions; the next data run uses it and every feature switches over by itself"
     },
     "default_basis": "today's level plus the expected move of the good and bad branches",
-    "good_level": 19.8913,
-    "bad_level": 21.3832
+    "good_level": 19.9101,
+    "bad_level": 21.4034
    },
    "asymmetry": {
     "yes_is_good": false,
     "market_yes": null,
     "market_source": null,
-    "days": 166,
+    "days": 165,
     "rules": {
      "gap_pp": 15,
      "reward_risk": 2.0,
@@ -1840,7 +1840,7 @@
       "why": "needs the gap first"
      },
      "timing": {
-      "value": 166,
+      "value": 165,
       "ok": true
      }
     },
@@ -1870,7 +1870,7 @@
     "source": "https://ustr.gov/sites/default/files/files/agreements/FTA/USMCA/Text/34-Final-Provisions.pdf",
     "importance": 3
    },
-   "days_to_event": 191,
+   "days_to_event": 190,
    "base_rate": {
     "kind": "none",
     "reference_class": null,
@@ -1995,7 +1995,7 @@
       "prob": 0.05,
       "question": "Which USMCA outcomes will occur in 2026?: Trilateral revised deal",
       "volume": 707.8,
-      "as_of": "2026-12-22T03:23:53Z",
+      "as_of": "2026-12-23T02:26:51Z",
       "url": "https://kalshi.com/markets/kxusmcaoutcomes",
       "note": "trilateral revised deal in 2026",
       "related": true,
@@ -2016,8 +2016,8 @@
     "name": "USD/MXN",
     "kind": "fx",
     "series": "mx.usdmxn.fix",
-    "current": 19.9452,
-    "as_of": "2026-12-21",
+    "current": 19.964,
+    "as_of": "2026-12-22",
     "unit": "MXN per USD",
     "good_branch": "extended",
     "bad_branch": "withdrawal",
@@ -2039,14 +2039,14 @@
      "upgrade": "add the BANXICO_TOKEN secret under Settings > Secrets and variables > Actions; the next data run uses it and every feature switches over by itself"
     },
     "default_basis": "today's level plus the expected move of the good and bad branches",
-    "good_level": 19.5463,
-    "bad_level": 22.6857
+    "good_level": 19.5647,
+    "bad_level": 22.7071
    },
    "asymmetry": {
     "yes_is_good": true,
     "market_yes": null,
     "market_source": null,
-    "days": 191,
+    "days": 190,
     "rules": {
      "gap_pp": 15,
      "reward_risk": 2.0,
@@ -2065,7 +2065,7 @@
       "why": "needs the gap first"
      },
      "timing": {
-      "value": 191,
+      "value": 190,
       "ok": false
      }
     },

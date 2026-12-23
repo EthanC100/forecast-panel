@@ -196,10 +196,16 @@
      540252.0,
      1.6658892516825483e-05,
      3.429486569863044e-06
+    ],
+    [
+     "2026-12-23",
+     8.0,
+     493479.0,
+     1.6211429463057193e-05,
+     3.500666516973863e-06
     ]
    ],
-   "last_success": "2026-12-18T01:33:56Z",
-   "error": "RuntimeError: GDELT kept returning its rate-limit notice"
+   "last_success": "2026-12-23T02:28:20Z"
   },
   "Banxico survey analysts": {
    "country": "MX",
@@ -307,9 +313,16 @@
      503307.0,
      1.986858915135295e-06,
      4.865486584470404e-06
+    ],
+    [
+     "2026-12-23",
+     1.0,
+     493479.0,
+     2.026428682882149e-06,
+     4.891002154920929e-06
     ]
    ],
-   "last_success": "2026-12-22T03:28:32Z"
+   "last_success": "2026-12-23T02:29:25Z"
   },
   "(Copom OR \"Selic rate\")": {
    "country": "BR",
@@ -412,7 +425,8 @@
      9.459296253056674e-05
     ]
    ],
-   "last_success": "2026-12-22T03:33:19Z"
+   "last_success": "2026-12-22T03:33:19Z",
+   "error": "RuntimeError: GDELT kept returning its rate-limit notice"
   },
   "Banxico \"interest rate\"": {
    "country": "MX",
@@ -635,7 +649,8 @@
      0.00011882160384714272
     ]
    ],
-   "last_success": "2026-12-22T03:35:08Z"
+   "last_success": "2026-12-22T03:35:08Z",
+   "error": "RuntimeError: GDELT kept returning its rate-limit notice"
   },
   "France budget \"National Assembly\"": {
    "country": "FR",
@@ -809,9 +824,16 @@
      503307.0,
      3.3776601557300016e-05,
      2.7389972701409532e-05
+    ],
+    [
+     "2026-12-23",
+     17.0,
+     493479.0,
+     3.444928760899653e-05,
+     2.7483956271560755e-05
     ]
    ],
-   "last_success": "2026-12-22T03:29:37Z"
+   "last_success": "2026-12-23T02:30:41Z"
   },
   "Mexico \"midterm elections\"": {
    "country": "MX",
@@ -822,12 +844,18 @@
      539413.0,
      0.00019465604277242113,
      0.00011642531075667355
+    ],
+    [
+     "2026-12-23",
+     79.0,
+     493479.0,
+     0.00016008786594768978,
+     0.00011492613692958874
     ]
    ],
-   "last_success": "2026-12-16T10:05:52Z",
-   "error": "RuntimeError: GDELT kept returning its rate-limit notice"
+   "last_success": "2026-12-23T02:31:05Z"
   }
  },
- "updated_at": "2026-12-22T03:35:08Z",
+ "updated_at": "2026-12-23T02:37:03Z",
  "definition": "score = share of GDELT-monitored articles matching the event's keywords over the last 30 days / the same share over the last 12 months (1.0 = normal coverage); under-attended = importance 3, score < 0.5, 30+ days away"
 }
