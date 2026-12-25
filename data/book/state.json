@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-24T02:50:08Z",
- "as_of": "2026-12-24",
+ "generated_at": "2026-12-25T02:58:24Z",
+ "as_of": "2026-12-25",
  "repo": "EthanC100/forecast-panel",
  "starting_capital_usd": 100000.0,
  "start_date": "2026-10-29",
@@ -22,8 +22,8 @@
    "country": "BR",
    "series": "br.usdbrl.ptax",
    "proxy": false,
-   "value": 5.6568,
-   "date": "2026-12-23",
+   "value": 5.6779,
+   "date": "2026-12-24",
    "close_utc": "16:30",
    "low_frequency": false,
    "note": null,
@@ -45,8 +45,8 @@
    "country": "MX",
    "series": "mx.usdmxn.fix",
    "proxy": false,
-   "value": 19.9072,
-   "date": "2026-12-23",
+   "value": 19.851,
+   "date": "2026-12-24",
    "close_utc": "18:30",
    "low_frequency": false,
    "note": null,
@@ -276,8 +276,8 @@
    "country": "GLOBAL",
    "series": "gl.gold",
    "proxy": false,
-   "value": 3638.0,
-   "date": "2026-12-23",
+   "value": 3646.7,
+   "date": "2026-12-24",
    "close_utc": "21:00",
    "low_frequency": false,
    "note": "Spot gold in US dollars per ounce. Falls back to the World Bank's monthly average (low frequency) when no daily price is available.",
@@ -299,8 +299,8 @@
    "country": "GLOBAL",
    "series": "gl.silver",
    "proxy": false,
-   "value": 42.225,
-   "date": "2026-12-23",
+   "value": 42.753,
+   "date": "2026-12-24",
    "close_utc": "21:00",
    "low_frequency": false,
    "note": "Spot silver in US dollars per ounce. Falls back to the World Bank's monthly average when no daily price is available.",
@@ -485,6 +485,10 @@
    [
     "2026-12-24",
     100000.0
+   ],
+   [
+    "2026-12-25",
+    100000.0
    ]
   ],
   "worst_drawdown": {
@@ -515,15 +519,15 @@
    "description": "long USD",
    "since_start": {
     "from": "2026-10-29",
-    "to": "2026-12-23",
-    "pnl_usd": 3493.97,
-    "return_pct": 3.49
+    "to": "2026-12-24",
+    "pnl_usd": 3820.34,
+    "return_pct": 3.82
    },
    "last_12m": {
-    "from": "2025-12-24",
-    "to": "2026-12-23",
-    "pnl_usd": -8610.56,
-    "return_pct": -8.61
+    "from": "2025-12-26",
+    "to": "2026-12-24",
+    "pnl_usd": -8321.49,
+    "return_pct": -8.32
    }
   },
   {
@@ -534,15 +538,15 @@
    "description": "long USD",
    "since_start": {
     "from": "2026-10-29",
-    "to": "2026-12-23",
-    "pnl_usd": 5129.49,
-    "return_pct": 5.13
+    "to": "2026-12-24",
+    "pnl_usd": 4856.05,
+    "return_pct": 4.86
    },
    "last_12m": {
-    "from": "2025-12-24",
-    "to": "2026-12-23",
-    "pnl_usd": 7010.46,
-    "return_pct": 7.01
+    "from": "2025-12-26",
+    "to": "2026-12-24",
+    "pnl_usd": 6872.12,
+    "return_pct": 6.87
    }
   },
   {
@@ -558,10 +562,10 @@
     "return_pct": -4.43
    },
    "last_12m": {
-    "from": "2025-12-24",
+    "from": "2025-12-26",
     "to": "2026-12-18",
-    "pnl_usd": -10733.37,
-    "return_pct": -10.73
+    "pnl_usd": -10616.25,
+    "return_pct": -10.62
    }
   },
   {
@@ -667,10 +671,10 @@
     "return_pct": 0.75
    },
    "last_12m": {
-    "from": "2025-12-24",
+    "from": "2026-01-22",
     "to": "2026-12-17",
-    "pnl_usd": 308.04,
-    "return_pct": 0.31
+    "pnl_usd": 363.04,
+    "return_pct": 0.36
    }
   },
   {
@@ -686,10 +690,10 @@
     "return_pct": -0.32
    },
    "last_12m": {
-    "from": "2025-12-24",
+    "from": "2025-12-26",
     "to": "2026-12-22",
-    "pnl_usd": -6960.0,
-    "return_pct": -6.96
+    "pnl_usd": -7040.0,
+    "return_pct": -7.04
    }
   },
   {
@@ -700,15 +704,15 @@
    "description": "long gold",
    "since_start": {
     "from": "2026-10-29",
-    "to": "2026-12-23",
-    "pnl_usd": -7311.77,
-    "return_pct": -7.31
+    "to": "2026-12-24",
+    "pnl_usd": -7100.43,
+    "return_pct": -7.1
    },
    "last_12m": {
-    "from": "2025-12-24",
-    "to": "2026-12-23",
-    "pnl_usd": -23073.88,
-    "return_pct": -23.07
+    "from": "2025-12-26",
+    "to": "2026-12-24",
+    "pnl_usd": -23759.31,
+    "return_pct": -23.76
    }
   },
   {
@@ -719,15 +723,15 @@
    "description": "long silver",
    "since_start": {
     "from": "2026-10-29",
-    "to": "2026-12-23",
-    "pnl_usd": -14616.92,
-    "return_pct": -14.62
+    "to": "2026-12-24",
+    "pnl_usd": -13553.3,
+    "return_pct": -13.55
    },
    "last_12m": {
-    "from": "2025-12-24",
-    "to": "2026-12-23",
-    "pnl_usd": -44422.18,
-    "return_pct": -44.42
+    "from": "2025-12-26",
+    "to": "2026-12-24",
+    "pnl_usd": -47962.52,
+    "return_pct": -47.96
    }
   }
  ],
