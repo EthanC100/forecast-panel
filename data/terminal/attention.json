@@ -212,7 +212,8 @@
      3.528421068857838e-06
     ]
    ],
-   "last_success": "2026-12-25T02:49:31Z"
+   "last_success": "2026-12-25T02:49:31Z",
+   "error": "RuntimeError: GDELT kept returning its rate-limit notice"
   },
   "Banxico survey analysts": {
    "country": "MX",
@@ -334,9 +335,16 @@
      443558.0,
      2.2544965934556474e-06,
      4.879731265441691e-06
+    ],
+    [
+     "2026-12-26",
+     1.0,
+     408877.0,
+     2.4457232859759783e-06,
+     4.8986556079306976e-06
     ]
    ],
-   "last_success": "2026-12-25T02:50:46Z"
+   "last_success": "2026-12-26T02:28:36Z"
   },
   "(Copom OR \"Selic rate\")": {
    "country": "BR",
@@ -444,9 +452,16 @@
      443558.0,
      0.00012174281604660495,
      9.486698065276641e-05
+    ],
+    [
+     "2026-12-26",
+     53.0,
+     408877.0,
+     0.00012962333415672683,
+     9.498367617223572e-05
     ]
    ],
-   "last_success": "2026-12-25T02:56:03Z"
+   "last_success": "2026-12-26T02:34:13Z"
   },
   "Banxico \"interest rate\"": {
    "country": "MX",
@@ -878,6 +893,6 @@
    "error": "RuntimeError: GDELT kept returning its rate-limit notice"
   }
  },
- "updated_at": "2026-12-25T02:58:23Z",
+ "updated_at": "2026-12-26T02:36:45Z",
  "definition": "score = share of GDELT-monitored articles matching the event's keywords over the last 30 days / the same share over the last 12 months (1.0 = normal coverage); under-attended = importance 3, score < 0.5, 30+ days away"
 }

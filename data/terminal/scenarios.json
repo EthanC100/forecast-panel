@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T00:34:54Z",
+ "generated_at": "2026-12-26T02:36:49Z",
  "asymmetry_rules": {
   "gap_pp": 15,
   "reward_risk": 2.0,
@@ -237,7 +237,7 @@
       "prob": 0.0,
       "question": "Moody's or S&P downgrades France by November 30, 2026?",
       "volume": 13268.651659000001,
-      "as_of": "2026-12-26T00:34:54Z",
+      "as_of": "2026-12-26T02:36:49Z",
       "url": null,
       "note": "Moody's or S&P by 30 Nov 2026; Moody's already reviewed on 23 Oct, so this is mostly S&P",
       "related": false,
@@ -670,10 +670,10 @@
      {
       "venue": "Kalshi",
       "id": "KXFRANCEBUDGET-27JAN01",
-      "prob": 0.95,
+      "prob": 0.96,
       "question": "Will France enact its 2027 budget in 2026?: Yes",
-      "volume": 10475.21,
-      "as_of": "2026-12-25T02:47:45Z",
+      "volume": 10485.21,
+      "as_of": "2026-12-26T02:24:32Z",
       "url": "https://kalshi.com/markets/kxfrancebudget",
       "note": "\"Will France enact its 2027 budget in 2026?\"",
       "related": false,
@@ -1443,8 +1443,8 @@
     "name": "DI Jan-29 (proxy until B3 is reachable)",
     "kind": "yield",
     "series": "br.di.f29.proxy",
-    "current": 13.61,
-    "as_of": "2026-12-22",
+    "current": 13.53,
+    "as_of": "2026-12-23",
     "unit": "% p.a. (252)",
     "good_branch": "credible",
     "bad_branch": "target_cut",
@@ -1466,8 +1466,8 @@
      "upgrade": "none available from GitHub Actions (B3 blocks it); switches back automatically if B3 answers"
     },
     "default_basis": "today's level plus the expected move of the good and bad branches",
-    "good_level": 13.31,
-    "bad_level": 14.73
+    "good_level": 13.23,
+    "bad_level": 14.65
    },
    "asymmetry": {
     "yes_is_good": true,
@@ -1770,7 +1770,7 @@
       "prob": 0.938,
       "question": "Mexican Chamber of Deputies election winner?: Morena",
       "volume": 2437.95,
-      "as_of": "2026-12-25T02:47:45Z",
+      "as_of": "2026-12-26T02:24:32Z",
       "url": "https://kalshi.com/markets/kxmexicodeputies",
       "note": "same: the party with most seats",
       "related": true,
@@ -1995,7 +1995,7 @@
       "prob": 0.05,
       "question": "Which USMCA outcomes will occur in 2026?: Trilateral revised deal",
       "volume": 707.8,
-      "as_of": "2026-12-25T02:47:45Z",
+      "as_of": "2026-12-26T02:24:32Z",
       "url": "https://kalshi.com/markets/kxusmcaoutcomes",
       "note": "trilateral revised deal in 2026",
       "related": true,
