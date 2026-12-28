@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-26T02:36:55Z",
- "as_of": "2026-12-26",
+ "generated_at": "2026-12-28T22:44:24Z",
+ "as_of": "2026-12-28",
  "prices": {
   "gold": {
    "value": 3646.7,
@@ -114,28 +114,17 @@
  ],
  "model": {
   "available": true,
-  "log_date": "2026-12-14",
+  "log_date": "2026-12-28",
   "version": "v2-rolling",
-  "data_as_of": "2026-12-11",
-  "pred_gold_5d_pct": 0.44,
-  "pred_silver_5d_pct": -1.01,
+  "data_as_of": "2026-12-24",
+  "pred_gold_5d_pct": 0.69,
+  "pred_silver_5d_pct": 2.31,
   "source_url": "https://github.com/EthanC100/gold-events/blob/main/data/forward_log.csv",
   "scorecard_url": "https://github.com/EthanC100/gold-events/blob/main/reports/forward_scorecard.md",
-  "n_scored": 6,
-  "direction_hits": 4,
-  "note": "Expected move over the next 5 trading days from the frozen gold-events model (v2-rolling): its regression on last week's changes in real yields, the dollar, VIX and the Geopolitical Risk index. The model predicts log returns; shown here as percentage changes. Out of sample it has been scored on 6 weeks so far.",
+  "n_scored": 8,
+  "direction_hits": 5,
+  "note": "Expected move over the next 5 trading days from the frozen gold-events model (v2-rolling): its regression on last week's changes in real yields, the dollar, VIX and the Geopolitical Risk index. The model predicts log returns; shown here as percentage changes. Out of sample it has been scored on 8 weeks so far.",
   "recent": [
-   {
-    "log_date": "2026-10-28",
-    "version": "v2-rolling",
-    "data_as_of": "2026-10-27",
-    "pred_gold_5d_pct": 0.27,
-    "pred_silver_5d_pct": -0.71,
-    "realised_gold_5d_pct": 0.53,
-    "realised_silver_5d_pct": -2.5,
-    "gpr_level": 165.3,
-    "note": "prediction uses last week's control changes as the coming week's input"
-   },
    {
     "log_date": "2026-11-02",
     "version": "v2-rolling",
@@ -197,8 +186,8 @@
     "data_as_of": "2026-12-04",
     "pred_gold_5d_pct": -1.2,
     "pred_silver_5d_pct": -0.57,
-    "realised_gold_5d_pct": null,
-    "realised_silver_5d_pct": null,
+    "realised_gold_5d_pct": -2.52,
+    "realised_silver_5d_pct": -6.51,
     "gpr_level": 136.6,
     "note": "prediction uses last week's control changes as the coming week's input"
    },
@@ -208,9 +197,20 @@
     "data_as_of": "2026-12-11",
     "pred_gold_5d_pct": 0.44,
     "pred_silver_5d_pct": -1.01,
+    "realised_gold_5d_pct": -1.46,
+    "realised_silver_5d_pct": 0.47,
+    "gpr_level": 167.1,
+    "note": "prediction uses last week's control changes as the coming week's input"
+   },
+   {
+    "log_date": "2026-12-28",
+    "version": "v2-rolling",
+    "data_as_of": "2026-12-24",
+    "pred_gold_5d_pct": 0.69,
+    "pred_silver_5d_pct": 2.31,
     "realised_gold_5d_pct": null,
     "realised_silver_5d_pct": null,
-    "gpr_level": 167.1,
+    "gpr_level": 214.9,
     "note": "prediction uses last week's control changes as the coming week's input"
    }
   ]

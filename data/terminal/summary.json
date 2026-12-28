@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T02:36:48Z",
+ "generated_at": "2026-12-28T22:44:17Z",
  "tiles": [
   {
    "key": "usdbrl",
@@ -1094,7 +1094,7 @@
        "note": "Focus measures the consolidated public sector, a broader perimeter than the target",
        "value": -0.5,
        "source": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais",
-       "as_of": "2026-12-18",
+       "as_of": "2026-12-24",
        "source_label": "BCB Focus (Olinda)",
        "verified": true
       },
@@ -1123,7 +1123,7 @@
        "auto": "br.focus.primary",
        "value": -0.2,
        "source": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais",
-       "as_of": "2026-12-18",
+       "as_of": "2026-12-24",
        "source_label": "BCB Focus (Olinda)",
        "verified": true
       }
@@ -1139,8 +1139,8 @@
       "source": "BCB Focus (Olinda)",
       "source_id": "ExpectativasMercadoAnuais/IPCA/baseCalculo=0",
       "source_url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais",
-      "as_of": "2026-12-18",
-      "fetched_at": "2026-12-26T02:21:45Z",
+      "as_of": "2026-12-24",
+      "fetched_at": "2026-12-28T22:44:09Z",
       "frequency": "daily (business days)",
       "series": "br.focus.ipca",
       "evidence": {
@@ -1152,21 +1152,21 @@
      "rows": [
       {
        "ref": "2026",
-       "median": 5.2028,
-       "sd": 0.1135,
-       "respondents": 149,
-       "min": 4.8372,
+       "median": 5.2133,
+       "sd": 0.1071,
+       "respondents": 151,
+       "min": 4.8744,
        "max": 5.49,
-       "sd_pct_10y": 5.3
+       "sd_pct_10y": 3.9
       },
       {
        "ref": "2027",
-       "median": 5.3765,
-       "sd": 0.517,
-       "respondents": 149,
+       "median": 5.3818,
+       "sd": 0.5148,
+       "respondents": 151,
        "min": 3.5046,
        "max": 6.4797,
-       "sd_pct_10y": 87.6
+       "sd_pct_10y": 87.0
       }
      ]
     },
@@ -1177,8 +1177,8 @@
       "source": "BCB Focus (Olinda)",
       "source_id": "ExpectativasMercadoAnuais/Selic/baseCalculo=0",
       "source_url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais",
-      "as_of": "2026-12-18",
-      "fetched_at": "2026-12-26T02:21:46Z",
+      "as_of": "2026-12-24",
+      "fetched_at": "2026-12-28T22:44:10Z",
       "frequency": "daily (business days)",
       "series": "br.focus.selic",
       "evidence": {
@@ -1191,11 +1191,11 @@
       {
        "ref": "2027",
        "median": 12.75,
-       "sd": 0.6304,
+       "sd": 0.6229,
        "respondents": 149,
        "min": 11.0,
        "max": 15.0,
-       "sd_pct_10y": 23.8
+       "sd_pct_10y": 22.9
       }
      ]
     },
@@ -1206,8 +1206,8 @@
       "source": "BCB Focus (Olinda)",
       "source_id": "ExpectativasMercadoAnuais/Câmbio/baseCalculo=0",
       "source_url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais",
-      "as_of": "2026-12-18",
-      "fetched_at": "2026-12-26T02:21:46Z",
+      "as_of": "2026-12-24",
+      "fetched_at": "2026-12-28T22:44:11Z",
       "frequency": "daily (business days)",
       "series": "br.focus.brl",
       "evidence": {
@@ -1219,21 +1219,21 @@
      "rows": [
       {
        "ref": "2026",
-       "median": 5.68,
-       "sd": 0.1318,
-       "respondents": 121,
+       "median": 5.675,
+       "sd": 0.1208,
+       "respondents": 120,
        "min": 5.2,
-       "max": 6.0,
-       "sd_pct_10y": 31.1
+       "max": 5.93,
+       "sd_pct_10y": 21.6
       },
       {
        "ref": "2027",
        "median": 5.55,
-       "sd": 0.2245,
-       "respondents": 122,
+       "sd": 0.2226,
+       "respondents": 121,
        "min": 4.8,
        "max": 6.42,
-       "sd_pct_10y": 50.0
+       "sd_pct_10y": 49.0
       }
      ]
     },
@@ -1244,8 +1244,8 @@
       "source": "BCB Focus (Olinda)",
       "source_id": "ExpectativasMercadoAnuais/PIB Total/baseCalculo=0",
       "source_url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais",
-      "as_of": "2026-12-18",
-      "fetched_at": "2026-12-26T02:21:47Z",
+      "as_of": "2026-12-24",
+      "fetched_at": "2026-12-28T22:44:11Z",
       "frequency": "daily (business days)",
       "series": "br.focus.gdp",
       "evidence": {
@@ -1257,21 +1257,21 @@
      "rows": [
       {
        "ref": "2026",
-       "median": 1.6949,
-       "sd": 0.105,
-       "respondents": 125,
+       "median": 1.6725,
+       "sd": 0.1003,
+       "respondents": 124,
        "min": 1.449,
        "max": 1.9706,
-       "sd_pct_10y": 2.0
+       "sd_pct_10y": 1.7
       },
       {
        "ref": "2027",
        "median": 0.6,
-       "sd": 0.4872,
-       "respondents": 124,
+       "sd": 0.4823,
+       "respondents": 123,
        "min": -0.4089,
        "max": 2.1514,
-       "sd_pct_10y": 52.6
+       "sd_pct_10y": 51.8
       }
      ]
     },
@@ -1282,8 +1282,8 @@
       "source": "BCB Focus (Olinda)",
       "source_id": "ExpectativasMercadoAnuais/Resultado primário/baseCalculo=0",
       "source_url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais",
-      "as_of": "2026-12-18",
-      "fetched_at": "2026-12-26T02:21:47Z",
+      "as_of": "2026-12-24",
+      "fetched_at": "2026-12-28T22:44:12Z",
       "frequency": "daily (business days)",
       "series": "br.focus.primary",
       "evidence": {
@@ -1296,20 +1296,20 @@
       {
        "ref": "2026",
        "median": -0.5,
-       "sd": 0.129,
-       "respondents": 63,
+       "sd": 0.1691,
+       "respondents": 61,
        "min": -0.7,
-       "max": 0.13,
-       "sd_pct_10y": 1.7
+       "max": 0.58,
+       "sd_pct_10y": 15.7
       },
       {
        "ref": "2027",
        "median": -0.2,
-       "sd": 0.297,
-       "respondents": 62,
+       "sd": 0.3177,
+       "respondents": 60,
        "min": -1.0,
-       "max": 0.5,
-       "sd_pct_10y": 32.1
+       "max": 0.72,
+       "sd_pct_10y": 38.5
       }
      ]
     }
@@ -2777,8 +2777,8 @@
     "country": "BR",
     "error": null,
     "fallback_for": null,
-    "last_attempt": "2026-12-26T02:21:44Z",
-    "last_success": "2026-12-26T02:21:44Z",
+    "last_attempt": "2026-12-28T22:44:08Z",
+    "last_success": "2026-12-28T22:44:08Z",
     "n_series": 8,
     "name": "BCB Focus survey (Olinda)",
     "note": null,
@@ -3262,7 +3262,7 @@
     "state": "ok"
    }
   },
-  "updated_at": "2026-12-26T02:36:45Z"
+  "updated_at": "2026-12-28T22:44:14Z"
  },
  "series_index": [
   "br.cot.brl",
