@@ -342,9 +342,16 @@
      408877.0,
      2.4457232859759783e-06,
      4.8986556079306976e-06
+    ],
+    [
+     "2026-12-29",
+     1.0,
+     476618.0,
+     2.0981163111758265e-06,
+     4.928000646958033e-06
     ]
    ],
-   "last_success": "2026-12-26T02:28:36Z"
+   "last_success": "2026-12-29T04:18:06Z"
   },
   "(Copom OR \"Selic rate\")": {
    "country": "BR",
@@ -459,9 +466,16 @@
      408877.0,
      0.00012962333415672683,
      9.498367617223572e-05
+    ],
+    [
+     "2026-12-29",
+     63.0,
+     476618.0,
+     0.00013218132760407707,
+     9.540103816546962e-05
     ]
    ],
-   "last_success": "2026-12-26T02:34:13Z"
+   "last_success": "2026-12-29T04:24:12Z"
   },
   "Banxico \"interest rate\"": {
    "country": "MX",
@@ -866,10 +880,16 @@
      493479.0,
      3.444928760899653e-05,
      2.7483956271560755e-05
+    ],
+    [
+     "2026-12-29",
+     20.0,
+     476618.0,
+     4.1962326223516525e-05,
+     2.7470444632017348e-05
     ]
    ],
-   "last_success": "2026-12-23T02:30:41Z",
-   "error": "RuntimeError: GDELT kept returning its rate-limit notice"
+   "last_success": "2026-12-29T04:21:09Z"
   },
   "Mexico \"midterm elections\"": {
    "country": "MX",
@@ -893,6 +913,6 @@
    "error": "RuntimeError: GDELT kept returning its rate-limit notice"
   }
  },
- "updated_at": "2026-12-26T02:36:45Z",
+ "updated_at": "2026-12-29T04:26:39Z",
  "definition": "score = share of GDELT-monitored articles matching the event's keywords over the last 30 days / the same share over the last 12 months (1.0 = normal coverage); under-attended = importance 3, score < 0.5, 30+ days away"
 }
