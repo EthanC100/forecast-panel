@@ -1,16 +1,16 @@
 {
- "date": "2026-12-29",
- "generated_at": "2026-12-29T05:02:26Z",
+ "date": "2026-12-30",
+ "generated_at": "2026-12-30T03:49:26Z",
  "snapshot": {
-  "items": 200,
+  "items": 210,
   "counts": {
    "assessment": 4,
    "consensus": 26,
    "data": 26,
    "event": 34,
    "evidence_badge": 7,
-   "headline": 28,
-   "market": 49,
+   "headline": 39,
+   "market": 48,
    "model": 1,
    "policy": 8,
    "positioning": 2,
@@ -52,9 +52,9 @@
    },
    {
     "source": "Assemblée nationale (sitting reports)",
-    "ok": true,
-    "n": 5,
-    "error": null
+    "ok": false,
+    "n": 0,
+    "error": "ParseError: syntax error: line 1, column 0"
    },
    {
     "source": "USTR (press releases)",
@@ -64,9 +64,9 @@
    },
    {
     "source": "GDELT FR",
-    "ok": false,
-    "n": 0,
-    "error": "GDELT kept returning its rate-limit notice"
+    "ok": true,
+    "n": 8,
+    "error": null
    },
    {
     "source": "GDELT BR",
@@ -82,19 +82,19 @@
    },
    {
     "source": "GDELT US",
-    "ok": false,
-    "n": 0,
-    "error": "skipped: GDELT time budget used up"
+    "ok": true,
+    "n": 8,
+    "error": null
    }
   ],
   "notes": [],
-  "prev_date": "2026-12-28"
+  "prev_date": "2026-12-29"
  },
  "status": "failed",
  "mode": "full",
  "verified": false,
  "problems": [
-  "Extraction failed: API error: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiVRwPCRUHbe7umiRbr5V, path: /v1/messages, type: invali"
+  "Extraction failed: API error: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiXEBRoC3GeVXV9uqfrTc, path: /v1/messages, type: invali"
  ],
  "top": [],
  "facts": [],
@@ -159,7 +159,7 @@
   ]
  },
  "report": {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "regions": {
    "BR": {
     "developments": [],
@@ -168,7 +168,7 @@
      {
       "event_id": "ev:2027-01-04-br-focus-survey-bcb",
       "date": "2027-01-04",
-      "days_to": 6,
+      "days_to": 5,
       "title": "Focus survey (BCB)",
       "importance": 1,
       "status": "estimated",
@@ -179,7 +179,7 @@
      {
       "event_id": "ev:2027-01-05-br-presidential-inauguration-5-jan-not-1-jan",
       "date": "2027-01-05",
-      "days_to": 7,
+      "days_to": 6,
       "title": "Presidential inauguration (5 Jan, not 1 Jan)",
       "importance": 3,
       "status": "confirmed",
@@ -190,7 +190,7 @@
      {
       "event_id": "ev:2027-01-11-br-focus-survey-bcb",
       "date": "2027-01-11",
-      "days_to": 13,
+      "days_to": 12,
       "title": "Focus survey (BCB)",
       "importance": 1,
       "status": "estimated",
@@ -201,7 +201,7 @@
      {
       "event_id": "ev:2027-01-18-br-focus-survey-bcb",
       "date": "2027-01-18",
-      "days_to": 20,
+      "days_to": 19,
       "title": "Focus survey (BCB)",
       "importance": 1,
       "status": "estimated",
@@ -212,7 +212,7 @@
      {
       "event_id": "ev:2027-01-25-br-focus-survey-bcb",
       "date": "2027-01-25",
-      "days_to": 27,
+      "days_to": 26,
       "title": "Focus survey (BCB)",
       "importance": 1,
       "status": "estimated",
@@ -223,7 +223,7 @@
      {
       "event_id": "ev:2027-01-27-br-copom-decision-26-27-jan",
       "date": "2027-01-27",
-      "days_to": 29,
+      "days_to": 28,
       "title": "Copom decision (26-27 Jan)",
       "importance": 3,
       "status": "confirmed",
@@ -248,7 +248,7 @@
      {
       "event_id": "ev:2027-01-01-mx-banxico-survey-of-private-sector-economists",
       "date": "2027-01-01",
-      "days_to": 3,
+      "days_to": 2,
       "title": "Banxico survey of private-sector economists",
       "importance": 1,
       "status": "estimated",
@@ -259,7 +259,7 @@
      {
       "event_id": "ev:2027-01-15-mx-midterms-candidate-registration-and-precampaigns",
       "date": "2027-01-15",
-      "days_to": 17,
+      "days_to": 16,
       "title": "Midterms: candidate registration and precampaigns (January)",
       "importance": 2,
       "status": "estimated",
@@ -297,7 +297,7 @@
      {
       "event_id": "ev:2027-01-27-global-fomc-decision",
       "date": "2027-01-27",
-      "days_to": 29,
+      "days_to": 28,
       "title": "FOMC decision",
       "importance": 3,
       "status": "confirmed",
@@ -308,7 +308,7 @@
      {
       "event_id": "gev:2027-01-27-fomc-rate-decision",
       "date": "2027-01-27",
-      "days_to": 29,
+      "days_to": 28,
       "title": "FOMC rate decision",
       "importance": 2,
       "status": null,
@@ -455,6 +455,6 @@
   "month_usd": 1.359,
   "cap_usd": 15.0,
   "month": "2026-12",
-  "expected_month_usd": 6.78
+  "expected_month_usd": 6.83
  }
 }
