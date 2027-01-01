@@ -1,22 +1,22 @@
 {
- "date": "2026-12-31",
- "generated_at": "2026-12-31T03:57:45Z",
+ "date": "2027-01-01",
+ "generated_at": "2027-01-01T04:07:36Z",
  "snapshot": {
-  "items": 210,
+  "items": 196,
   "counts": {
    "assessment": 4,
-   "consensus": 26,
+   "consensus": 22,
    "data": 26,
-   "event": 34,
+   "event": 35,
    "evidence_badge": 7,
-   "headline": 39,
-   "market": 48,
+   "headline": 31,
+   "market": 46,
    "model": 1,
    "policy": 8,
    "positioning": 2,
    "primer": 4,
    "research": 3,
-   "scenario": 5,
+   "scenario": 4,
    "survey_dispersion": 3
   },
   "headline_sources": [
@@ -64,9 +64,9 @@
    },
    {
     "source": "GDELT FR",
-    "ok": true,
-    "n": 8,
-    "error": null
+    "ok": false,
+    "n": 0,
+    "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=30)"
    },
    {
     "source": "GDELT BR",
@@ -88,13 +88,13 @@
    }
   ],
   "notes": [],
-  "prev_date": "2026-12-30"
+  "prev_date": "2026-12-31"
  },
  "status": "failed",
  "mode": "full",
  "verified": false,
  "problems": [
-  "Extraction failed: API error: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiZ8d7aMc7YHKvGKHSPDW, path: /v1/messages, type: invali"
+  "Extraction failed: API error: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Cib3BdbbDTgW1bSJ4PPLc, path: /v1/messages, type: invali"
  ],
  "top": [],
  "facts": [],
@@ -159,7 +159,7 @@
   ]
  },
  "report": {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "regions": {
    "BR": {
     "developments": [],
@@ -168,7 +168,7 @@
      {
       "event_id": "ev:2027-01-04-br-focus-survey-bcb",
       "date": "2027-01-04",
-      "days_to": 4,
+      "days_to": 3,
       "title": "Focus survey (BCB)",
       "importance": 1,
       "status": "estimated",
@@ -179,7 +179,7 @@
      {
       "event_id": "ev:2027-01-05-br-presidential-inauguration-5-jan-not-1-jan",
       "date": "2027-01-05",
-      "days_to": 5,
+      "days_to": 4,
       "title": "Presidential inauguration (5 Jan, not 1 Jan)",
       "importance": 3,
       "status": "confirmed",
@@ -190,7 +190,7 @@
      {
       "event_id": "ev:2027-01-11-br-focus-survey-bcb",
       "date": "2027-01-11",
-      "days_to": 11,
+      "days_to": 10,
       "title": "Focus survey (BCB)",
       "importance": 1,
       "status": "estimated",
@@ -201,7 +201,7 @@
      {
       "event_id": "ev:2027-01-18-br-focus-survey-bcb",
       "date": "2027-01-18",
-      "days_to": 18,
+      "days_to": 17,
       "title": "Focus survey (BCB)",
       "importance": 1,
       "status": "estimated",
@@ -212,7 +212,7 @@
      {
       "event_id": "ev:2027-01-25-br-focus-survey-bcb",
       "date": "2027-01-25",
-      "days_to": 25,
+      "days_to": 24,
       "title": "Focus survey (BCB)",
       "importance": 1,
       "status": "estimated",
@@ -223,7 +223,7 @@
      {
       "event_id": "ev:2027-01-27-br-copom-decision-26-27-jan",
       "date": "2027-01-27",
-      "days_to": 27,
+      "days_to": 26,
       "title": "Copom decision (26-27 Jan)",
       "importance": 3,
       "status": "confirmed",
@@ -248,7 +248,7 @@
      {
       "event_id": "ev:2027-01-01-mx-banxico-survey-of-private-sector-economists",
       "date": "2027-01-01",
-      "days_to": 1,
+      "days_to": 0,
       "title": "Banxico survey of private-sector economists",
       "importance": 1,
       "status": "estimated",
@@ -259,7 +259,7 @@
      {
       "event_id": "ev:2027-01-15-mx-midterms-candidate-registration-and-precampaigns",
       "date": "2027-01-15",
-      "days_to": 15,
+      "days_to": 14,
       "title": "Midterms: candidate registration and precampaigns (January)",
       "importance": 2,
       "status": "estimated",
@@ -297,7 +297,7 @@
      {
       "event_id": "ev:2027-01-27-global-fomc-decision",
       "date": "2027-01-27",
-      "days_to": 27,
+      "days_to": 26,
       "title": "FOMC decision",
       "importance": 3,
       "status": "confirmed",
@@ -308,7 +308,7 @@
      {
       "event_id": "gev:2027-01-27-fomc-rate-decision",
       "date": "2027-01-27",
-      "days_to": 27,
+      "days_to": 26,
       "title": "FOMC rate decision",
       "importance": 2,
       "status": null,
@@ -417,14 +417,6 @@
    "date": null,
    "source": null
   },
-  "sc:fr-budget-2027": {
-   "label": "France 2027 budget and the Article 47 deadline",
-   "url": "https://ethanc100.github.io/forecast-panel/#scenarios/fr-budget-2027",
-   "kind": "scenario",
-   "country": "FR",
-   "date": null,
-   "source": null
-  },
   "sc:fr-pres-2027": {
    "label": "France 2027 presidential election",
    "url": "https://ethanc100.github.io/forecast-panel/#scenarios/fr-pres-2027",
@@ -452,9 +444,9 @@
  },
  "cost": {
   "today_usd": 0,
-  "month_usd": 1.359,
+  "month_usd": 0.0,
   "cap_usd": 15.0,
-  "month": "2026-12",
-  "expected_month_usd": 6.83
+  "month": "2027-01",
+  "expected_month_usd": 6.34
  }
 }
