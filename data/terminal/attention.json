@@ -217,10 +217,16 @@
      705981.0,
      9.915281006146057e-06,
      3.664535945407816e-06
+    ],
+    [
+     "2027-01-02",
+     7.0,
+     912066.0,
+     7.674883177313922e-06,
+     3.669373829453932e-06
     ]
    ],
-   "last_success": "2026-12-31T02:49:25Z",
-   "error": "RuntimeError: GDELT kept returning its rate-limit notice"
+   "last_success": "2027-01-02T02:50:18Z"
   },
   "Banxico survey analysts": {
    "country": "MX",
@@ -488,10 +494,16 @@
      476618.0,
      0.00013218132760407707,
      9.540103816546962e-05
+    ],
+    [
+     "2027-01-02",
+     86.0,
+     912066.0,
+     9.42914218927139e-05,
+     9.52771894337521e-05
     ]
    ],
-   "last_success": "2026-12-29T04:24:12Z",
-   "error": "RuntimeError: GDELT kept returning its rate-limit notice"
+   "last_success": "2027-01-02T02:55:47Z"
   },
   "Banxico \"interest rate\"": {
    "country": "MX",
@@ -933,9 +945,10 @@
      0.00011835187470582622
     ]
    ],
-   "last_success": "2026-12-31T02:52:13Z"
+   "last_success": "2026-12-31T02:52:13Z",
+   "error": "RuntimeError: GDELT kept returning its rate-limit notice"
   }
  },
- "updated_at": "2027-01-01T02:53:48Z",
+ "updated_at": "2027-01-02T02:58:20Z",
  "definition": "score = share of GDELT-monitored articles matching the event's keywords over the last 30 days / the same share over the last 12 months (1.0 = normal coverage); under-attended = importance 3, score < 0.5, 30+ days away"
 }

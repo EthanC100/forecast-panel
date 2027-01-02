@@ -1,9 +1,9 @@
 {
- "generated_at": "2027-01-02T01:40:27Z",
+ "generated_at": "2027-01-02T02:58:28Z",
  "as_of": "2027-01-02",
  "prices": {
   "gold": {
-   "value": 3588.8999,
+   "value": 3596.7,
    "date": "2026-12-31",
    "series": "gl.gold",
    "source": "Yahoo Finance chart data (COMEX front-month futures)",
@@ -12,16 +12,16 @@
    "frequency": "daily",
    "degraded": null,
    "unit": "USD per troy ounce",
-   "chg_1w_pct": -1.58,
-   "chg_1m_pct": -1.07,
-   "chg_1y_pct": -17.33,
-   "z_1y": -1.85,
+   "chg_1w_pct": -1.37,
+   "chg_1m_pct": -0.85,
+   "chg_1y_pct": -17.15,
+   "z_1y": -1.83,
    "high_1y": 5318.3999,
    "low_1y": 3515.3999,
    "history_from": "2000-08-29"
   },
   "silver": {
-   "value": 42.54,
+   "value": 42.442,
    "date": "2026-12-31",
    "series": "gl.silver",
    "source": "Yahoo Finance chart data (COMEX front-month futures)",
@@ -30,16 +30,16 @@
    "frequency": "daily",
    "degraded": null,
    "unit": "USD per troy ounce",
-   "chg_1w_pct": 0.27,
-   "chg_1m_pct": -0.6,
-   "chg_1y_pct": -39.34,
-   "z_1y": -1.66,
+   "chg_1w_pct": 0.04,
+   "chg_1m_pct": -0.83,
+   "chg_1y_pct": -39.48,
+   "z_1y": -1.67,
    "high_1y": 115.08,
    "low_1y": 40.052,
    "history_from": "2000-08-29"
   },
   "ratio": {
-   "value": 84.4,
+   "value": 84.7,
    "date": "2026-12-31",
    "meaning": "Ounces of silver one ounce of gold buys. It rises when investors prefer gold's safety to silver's industrial demand."
   }
@@ -96,10 +96,10 @@
   {
    "id": "cb_buying",
    "name": "Central-bank gold buying (IMF reporters)",
-   "value": -124.22,
+   "value": -102.4,
    "date": "2026-11-30",
    "unit": "tonnes in the month",
-   "last_12m_tonnes": 163.4,
+   "last_12m_tonnes": 185.3,
    "prior_12m_tonnes": 243.0,
    "chg_1m": null,
    "chg_unit": null,
@@ -108,7 +108,7 @@
    "source_id": "IRFCLDT1_IRFCL56V_FTO",
    "url": "https://api.imf.org/external/sdmx/2.1/data/IMF.STA,IRFCL/.IRFCLDT1_IRFCL56V_FTO..M?startPeriod=1999-01",
    "frequency": "monthly",
-   "reading": "Central banks reporting to the IMF added 163 tonnes in the 12 months to 2026-11, against 243 tonnes in the 12 months before. Official buying is demand that does not depend on interest rates; gold-events finds last month's buying does not help predict next week's move, so read it as background, not a timing signal. The latest months are incomplete until every reporter files, so they understate buying.",
+   "reading": "Central banks reporting to the IMF added 185 tonnes in the 12 months to 2026-11, against 243 tonnes in the 12 months before. Official buying is demand that does not depend on interest rates; gold-events finds last month's buying does not help predict next week's move, so read it as background, not a timing signal. The latest months are incomplete until every reporter files, so they understate buying.",
    "finding_url": "https://github.com/EthanC100/gold-events#findings"
   }
  ],
@@ -415,8 +415,8 @@
     "silver_pct_1m": 11.02,
     "gold_pct_6m": 26.71,
     "silver_pct_6m": 27.07,
-    "gold_pct_24m": 35.89,
-    "silver_pct_24m": 46.99,
+    "gold_pct_24m": 36.19,
+    "silver_pct_24m": 46.66,
     "real_yield_bp_6m": -22.0,
     "dollar_pct_6m": -7.77,
     "cb_tonnes_12m": 259.0
