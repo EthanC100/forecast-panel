@@ -1,60 +1,42 @@
 {
- "generated_at": "2026-12-03T03:59:14Z",
+ "generated_at": "2027-01-02T11:44:06Z",
  "items": [
   {
    "id": "ifi",
    "country": "BR",
    "name": "IFI (Instituição Fiscal Independente, Federal Senate)",
    "note": "Report pages on www12.senado.leg.br sit behind a browser security check; the PDFs in the Senate digital library (www2.senado.leg.br) are open.",
-   "fetched_at": "2026-12-03T03:56:57Z",
-   "title": "Relatório de Acompanhamento Fiscal – Nov/2026",
-   "url": "https://www12.senado.leg.br/ifi/publicacoes-1/relatorio/2026/novembro/relatorio-de-acompanhamento-fiscal-nov-2026",
-   "listed_date": "2026-11",
-   "text_chars": 115981,
-   "truncated": false,
-   "text_hash": "131a86a722f6066cc2a93592ff2fd7b0e5ded14b",
-   "status": "ok",
-   "summary": "The IFI says the 2027 budget (PLOA) meets the spending limit only by fully using it, and that measures announced after submission add R$ 40,1 bilhões in spending and cut revenue by R$ 6,4 bilhões. After offsetting, the primary result for target purposes stays above the centre of the target, but with a smaller margin, and the PLP nº 299/2026 gives only a conditional and partly uncertain gain. The main risks for 2027 are revenue-side (the unconverted Imposto Seletivo MP and the CBS rate), along with a possible extension of the diesel subsidy and weaker growth.",
-   "key_number": {
-    "value": "77.0",
-    "what": "Primary result for fiscal target purposes in 2027 (R$ billion) after offsetting the announced new spending, versus a target centre of R$ 73,2 bilhões"
-   },
-   "date": "2026-11-19",
-   "stance": "more cautious than the government",
-   "verified": true,
-   "problems": []
+   "fetched_at": "2027-01-02T11:35:36Z",
+   "title": "Relatório de Acompanhamento Fiscal – Dez/2026",
+   "url": "https://www12.senado.leg.br/ifi/publicacoes-1/relatorio/2026/dezembro/relatorio-de-acompanhamento-fiscal-dez-2026",
+   "listed_date": "2026-12",
+   "text_chars": 160761,
+   "truncated": true,
+   "text_hash": "f11385ad40c8b653bb8cfac86f2d1db0fd113022",
+   "status": "failed",
+   "verified": false,
+   "problems": [
+    "API error: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CidXoT4bhuyBpP6WUu2KG, path: /v1/messages, type: invali"
+   ]
   },
   {
    "id": "hcfp",
    "country": "FR",
    "name": "HCFP (Haut Conseil des finances publiques)",
    "note": null,
-   "fetched_at": "2026-12-03T03:57:05Z",
-   "title": "Avis n°2026 – 6 Loi de finances de fin de gestion 2026",
-   "url": "https://www.hcfp.fr/liste-avis/avis-ndeg2026-6-loi-de-finances-de-fin-de-gestion-2026",
-   "listed_date": null,
-   "text_chars": 7145,
-   "truncated": false,
-   "text_hash": "1d49a6db16966bc3ab284ea6aaf69043c6664293",
-   "status": "ok",
-   "summary": "The High Council judges the 2026 public finance forecasts in the end-of-year finance bill to be fragile. The government keeps the deficit at -5.4 points of GDP, but the council says this is weakened by recent developments, with risks mostly to the downside, and that the 2026 growth forecast of +0.5% is hard to reach. Debt keeps rising quickly, reaching 119.4 points of GDP, and the council says a sustained consolidation effort is needed without delay.",
-   "key_number": {
-    "value": "-5.4",
-    "what": "Government's forecast of the 2026 public balance in points of GDP, unchanged from the 2027 finance bill but judged fragile by the High Council, which says it would become -5.5 after the expected extra interest on indexed bonds"
-   },
-   "date": "2026-11-04",
-   "stance": "more cautious than the government",
-   "verified": true,
-   "problems": []
+   "fetched_at": "2027-01-02T11:35:52Z",
+   "status": "unavailable",
+   "error": "https://www.hcfp.fr/liste-avis/avis-ndeg2026-5-lois-de-finances-2027: ConnectTimeout: HTTPSConnectionPool(host='www.hcfp.fr', port=443): Max retries exceeded with url: /liste-avis/avis-ndeg2026-5-lois-de-finances-2027 (Caused by ConnectTime",
+   "verified": null
   },
   {
    "id": "ccomptes",
    "country": "FR",
    "name": "Cour des comptes",
    "note": "Annual report on the situation and outlook of the public finances (published 25 June 2026).",
-   "fetched_at": "2026-12-03T03:57:06Z",
+   "fetched_at": "2027-01-02T11:41:59Z",
    "status": "unavailable",
-   "error": "no publication found",
+   "error": "discovery failed: ConnectTimeout: HTTPSConnectionPool(host='www.ccomptes.fr', port=443): Max retries exceeded with url: /fr/publications (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.ccomp",
    "verified": null
   },
   {
@@ -62,30 +44,17 @@
    "country": "MX",
    "name": "México Evalúa",
    "note": null,
-   "fetched_at": "2026-12-03T03:57:08Z",
-   "title": "¿Resico 2027 impulsa a las empresas o aplaza la reforma fiscal?",
-   "url": "https://mexicoevalua.org/resico-2027-impulsa-a-las-empresas-o-aplaza-la-reforma-fiscal/",
-   "listed_date": "2026-11-18",
-   "text_chars": 13618,
-   "truncated": false,
-   "text_hash": "0fad886aa247924a58181ba9e2232b7bb1cb6740",
-   "status": "ok",
-   "summary": "The commentary argues that the proposed 2027 changes to the Resico regime, which raise the income ceiling to 5.00 million pesos for individuals and 50.00 million pesos for companies, simplify compliance and improve liquidity but do not address the structural revenue problem and amount to a partial fix rather than a deep tax reform. It warns that the higher threshold could discourage real formality and firm growth, a hypothesis the author says must be tested rather than assumed.",
-   "key_number": {
-    "value": "50.00",
-    "what": "Proposed annual income ceiling in millions of pesos for companies (personas morales) under Resico, up from 35.00 million"
-   },
-   "date": "2026-01",
-   "stance": "not a comparison",
-   "verified": true,
-   "problems": []
+   "fetched_at": "2027-01-02T11:44:02Z",
+   "status": "unavailable",
+   "error": "discovery failed: HTTPError: 403 Client Error: Forbidden for url: https://www.mexicoevalua.org/feed/",
+   "verified": null
   },
   {
    "id": "imef",
    "country": "MX",
    "name": "IMEF (Instituto Mexicano de Ejecutivos de Finanzas)",
    "note": null,
-   "fetched_at": "2026-12-03T03:57:09Z",
+   "fetched_at": "2027-01-02T11:44:03Z",
    "title": "Información estratégica para líderes financieros: nuevo reporte IMEF",
    "url": "https://www.imef.org.mx/2026/02/19/informacion-clave-para-lideres-financieros/",
    "listed_date": "2026-02-19",
